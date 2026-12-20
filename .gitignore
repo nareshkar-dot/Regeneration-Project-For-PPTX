@@ -3,5 +3,5 @@ __pycache__/
 .venv/
 output/*.pptx
 input/
-.~lock.*#
 workspaces/
+.~lock.*#
