@@ -1,0 +1,1614 @@
+{
+  "external_relationship_count": 0,
+  "missing_internal_targets": [],
+  "relationship_count": 107,
+  "relationship_part_count": 41,
+  "relationships": [
+    {
+      "attributes": {
+        "Id": "rId3",
+        "Target": "docProps/core.xml",
+        "Type": "http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties"
+      },
+      "id": "rId3",
+      "relationship_type": "core-properties",
+      "source_part": "",
+      "source_relationship_part": "_rels/.rels",
+      "target": "docProps/core.xml",
+      "target_mode": "Internal",
+      "target_part": "docProps/core.xml",
+      "type": "http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "docProps/thumbnail.jpeg",
+        "Type": "http://schemas.openxmlformats.org/package/2006/relationships/metadata/thumbnail"
+      },
+      "id": "rId2",
+      "relationship_type": "thumbnail",
+      "source_part": "",
+      "source_relationship_part": "_rels/.rels",
+      "target": "docProps/thumbnail.jpeg",
+      "target_mode": "Internal",
+      "target_part": "docProps/thumbnail.jpeg",
+      "type": "http://schemas.openxmlformats.org/package/2006/relationships/metadata/thumbnail"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "ppt/presentation.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument"
+      },
+      "id": "rId1",
+      "relationship_type": "officeDocument",
+      "source_part": "",
+      "source_relationship_part": "_rels/.rels",
+      "target": "ppt/presentation.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/presentation.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument"
+    },
+    {
+      "attributes": {
+        "Id": "rId4",
+        "Target": "docProps/app.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties"
+      },
+      "id": "rId4",
+      "relationship_type": "extended-properties",
+      "source_part": "",
+      "source_relationship_part": "_rels/.rels",
+      "target": "docProps/app.xml",
+      "target_mode": "Internal",
+      "target_part": "docProps/app.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties"
+    },
+    {
+      "attributes": {
+        "Id": "rId8",
+        "Target": "slides/slide7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId8",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId13",
+        "Target": "slides/slide12.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId13",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide12.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide12.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId18",
+        "Target": "slides/slide17.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId18",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide17.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide17.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId26",
+        "Target": "slides/slide25.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId26",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide25.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide25.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId3",
+        "Target": "slides/slide2.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId3",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide2.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide2.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId21",
+        "Target": "slides/slide20.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId21",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide20.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide20.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId7",
+        "Target": "slides/slide6.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId7",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide6.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide6.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId12",
+        "Target": "slides/slide11.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId12",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide11.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide11.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId17",
+        "Target": "slides/slide16.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId17",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide16.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide16.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId25",
+        "Target": "slides/slide24.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId25",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide24.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide24.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "slides/slide1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId2",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId16",
+        "Target": "slides/slide15.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId16",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide15.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide15.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId20",
+        "Target": "slides/slide19.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId20",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide19.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide19.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId29",
+        "Target": "presProps.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/presProps"
+      },
+      "id": "rId29",
+      "relationship_type": "presProps",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "presProps.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/presProps.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/presProps"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId6",
+        "Target": "slides/slide5.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId6",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide5.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide5.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId11",
+        "Target": "slides/slide10.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId11",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide10.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide10.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId24",
+        "Target": "slides/slide23.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId24",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide23.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide23.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId32",
+        "Target": "tableStyles.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/tableStyles"
+      },
+      "id": "rId32",
+      "relationship_type": "tableStyles",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "tableStyles.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/tableStyles.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/tableStyles"
+    },
+    {
+      "attributes": {
+        "Id": "rId5",
+        "Target": "slides/slide4.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId5",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide4.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide4.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId15",
+        "Target": "slides/slide14.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId15",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide14.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide14.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId23",
+        "Target": "slides/slide22.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId23",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide22.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide22.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId28",
+        "Target": "slides/slide27.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId28",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide27.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide27.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId10",
+        "Target": "slides/slide9.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId10",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide9.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide9.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId19",
+        "Target": "slides/slide18.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId19",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide18.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide18.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId31",
+        "Target": "theme/theme1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme"
+      },
+      "id": "rId31",
+      "relationship_type": "theme",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "theme/theme1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/theme/theme1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme"
+    },
+    {
+      "attributes": {
+        "Id": "rId4",
+        "Target": "slides/slide3.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId4",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide3.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide3.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId9",
+        "Target": "slides/slide8.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId9",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide8.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide8.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId14",
+        "Target": "slides/slide13.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId14",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide13.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide13.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId22",
+        "Target": "slides/slide21.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId22",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide21.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide21.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId27",
+        "Target": "slides/slide26.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+      },
+      "id": "rId27",
+      "relationship_type": "slide",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "slides/slide26.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slides/slide26.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide"
+    },
+    {
+      "attributes": {
+        "Id": "rId30",
+        "Target": "viewProps.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/viewProps"
+      },
+      "id": "rId30",
+      "relationship_type": "viewProps",
+      "source_part": "ppt/presentation.xml",
+      "source_relationship_part": "ppt/_rels/presentation.xml.rels",
+      "target": "viewProps.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/viewProps.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/viewProps"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/slideLayouts/slideLayout1.xml",
+      "source_relationship_part": "ppt/slideLayouts/_rels/slideLayout1.xml.rels",
+      "target": "../slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/slideLayouts/slideLayout10.xml",
+      "source_relationship_part": "ppt/slideLayouts/_rels/slideLayout10.xml.rels",
+      "target": "../slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/slideLayouts/slideLayout11.xml",
+      "source_relationship_part": "ppt/slideLayouts/_rels/slideLayout11.xml.rels",
+      "target": "../slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/slideLayouts/slideLayout2.xml",
+      "source_relationship_part": "ppt/slideLayouts/_rels/slideLayout2.xml.rels",
+      "target": "../slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/slideLayouts/slideLayout3.xml",
+      "source_relationship_part": "ppt/slideLayouts/_rels/slideLayout3.xml.rels",
+      "target": "../slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/slideLayouts/slideLayout4.xml",
+      "source_relationship_part": "ppt/slideLayouts/_rels/slideLayout4.xml.rels",
+      "target": "../slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/slideLayouts/slideLayout5.xml",
+      "source_relationship_part": "ppt/slideLayouts/_rels/slideLayout5.xml.rels",
+      "target": "../slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/slideLayouts/slideLayout6.xml",
+      "source_relationship_part": "ppt/slideLayouts/_rels/slideLayout6.xml.rels",
+      "target": "../slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/slideLayouts/slideLayout7.xml",
+      "source_relationship_part": "ppt/slideLayouts/_rels/slideLayout7.xml.rels",
+      "target": "../slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/slideLayouts/slideLayout8.xml",
+      "source_relationship_part": "ppt/slideLayouts/_rels/slideLayout8.xml.rels",
+      "target": "../slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideMasters/slideMaster1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+      },
+      "id": "rId1",
+      "relationship_type": "slideMaster",
+      "source_part": "ppt/slideLayouts/slideLayout9.xml",
+      "source_relationship_part": "ppt/slideLayouts/_rels/slideLayout9.xml.rels",
+      "target": "../slideMasters/slideMaster1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideMasters/slideMaster1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster"
+    },
+    {
+      "attributes": {
+        "Id": "rId8",
+        "Target": "../slideLayouts/slideLayout8.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId8",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../slideLayouts/slideLayout8.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout8.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId3",
+        "Target": "../slideLayouts/slideLayout3.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId3",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../slideLayouts/slideLayout3.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout3.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId7",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId7",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId12",
+        "Target": "../theme/theme1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme"
+      },
+      "id": "rId12",
+      "relationship_type": "theme",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../theme/theme1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/theme/theme1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../slideLayouts/slideLayout2.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId2",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../slideLayouts/slideLayout2.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout2.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout1.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../slideLayouts/slideLayout1.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout1.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId6",
+        "Target": "../slideLayouts/slideLayout6.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId6",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../slideLayouts/slideLayout6.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout6.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId11",
+        "Target": "../slideLayouts/slideLayout11.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId11",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../slideLayouts/slideLayout11.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout11.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId5",
+        "Target": "../slideLayouts/slideLayout5.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId5",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../slideLayouts/slideLayout5.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout5.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId10",
+        "Target": "../slideLayouts/slideLayout10.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId10",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../slideLayouts/slideLayout10.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout10.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId4",
+        "Target": "../slideLayouts/slideLayout4.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId4",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../slideLayouts/slideLayout4.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout4.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId9",
+        "Target": "../slideLayouts/slideLayout9.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId9",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slideMasters/slideMaster1.xml",
+      "source_relationship_part": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "target": "../slideLayouts/slideLayout9.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout9.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image1.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide1.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide1.xml.rels",
+      "target": "../media/image1.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image1.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide1.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide1.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image7.png",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide10.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide10.xml.rels",
+      "target": "../media/image7.png",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image7.png",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide10.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide10.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId3",
+        "Target": "../media/image9.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId3",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide11.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide11.xml.rels",
+      "target": "../media/image9.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image9.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image8.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide11.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide11.xml.rels",
+      "target": "../media/image8.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image8.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide11.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide11.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image10.png",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide12.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide12.xml.rels",
+      "target": "../media/image10.png",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image10.png",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide12.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide12.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image11.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide13.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide13.xml.rels",
+      "target": "../media/image11.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image11.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide13.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide13.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image12.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide14.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide14.xml.rels",
+      "target": "../media/image12.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image12.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide14.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide14.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image13.png",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide15.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide15.xml.rels",
+      "target": "../media/image13.png",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image13.png",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide15.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide15.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image14.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide16.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide16.xml.rels",
+      "target": "../media/image14.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image14.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide16.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide16.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image15.png",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide17.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide17.xml.rels",
+      "target": "../media/image15.png",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image15.png",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide17.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide17.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image16.png",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide18.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide18.xml.rels",
+      "target": "../media/image16.png",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image16.png",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide18.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide18.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide19.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide19.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide2.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide2.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image17.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide20.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide20.xml.rels",
+      "target": "../media/image17.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image17.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide20.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide20.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image2.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide21.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide21.xml.rels",
+      "target": "../media/image2.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image2.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide21.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide21.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide22.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide22.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image18.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide23.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide23.xml.rels",
+      "target": "../media/image18.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image18.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide23.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide23.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide24.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide24.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image19.png",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide25.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide25.xml.rels",
+      "target": "../media/image19.png",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image19.png",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide25.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide25.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image9.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide26.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide26.xml.rels",
+      "target": "../media/image9.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image9.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide26.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide26.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide27.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide27.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image2.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide3.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide3.xml.rels",
+      "target": "../media/image2.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image2.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide3.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide3.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image3.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide4.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide4.xml.rels",
+      "target": "../media/image3.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image3.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide4.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide4.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide5.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide5.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image4.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide6.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide6.xml.rels",
+      "target": "../media/image4.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image4.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide6.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide6.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide7.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide7.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image5.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide8.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide8.xml.rels",
+      "target": "../media/image5.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image5.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide8.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide8.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image6.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide9.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide9.xml.rels",
+      "target": "../media/image6.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image6.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide9.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide9.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    }
+  ],
+  "undeclared_relationship_references": []
+}

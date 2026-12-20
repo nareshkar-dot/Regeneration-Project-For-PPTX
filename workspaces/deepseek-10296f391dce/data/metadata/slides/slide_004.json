@@ -1,0 +1,774 @@
+{
+  "slide_number": 4,
+  "package_part": "ppt/slides/slide4.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout1.xml",
+  "object_counts": {
+    "shape": 18,
+    "picture": 3,
+    "graphicFrame": 0,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 21,
+  "text_node_count": 16,
+  "text_content": [
+    "mHC: Technical Architecture & Stability",
+    "Technical Innovation",
+    "The mHC architecture introduces geometric manifold constraints to standard residual connections, ensuring that identity mapping remains stable even at extreme model depths.",
+    "100%",
+    "Training Stability",
+    "10T+",
+    "Parameter Scaling",
+    "30%",
+    "Compute Efficiency",
+    "Deep",
+    "Identity Mapping",
+    "Technical Pillars:",
+    "Manifold constraints",
+    "Hyperconnections",
+    "Identity mapping",
+    "Gradient flow"
+  ],
+  "objects": [
+    {
+      "kind": "picture",
+      "object_id": "2",
+      "name": "Image 0",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 0,
+        "width_emu": 9144000,
+        "height_emu": 5143500,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"> <a:xfrm>  <a:off x=\"0\" y=\"0\"/>  <a:ext cx=\"9144000\" cy=\"5143500\"/> </a:xfrm> <a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": {
+        "embed_relationship": "rId1",
+        "linked_relationship": null,
+        "crop": {}
+      },
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "3",
+      "name": "Text 0",
+      "geometry": {
+        "x_emu": 285750,
+        "y_emu": 285750,
+        "width_emu": 8572500,
+        "height_emu": 285750,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"285750\" y=\"285750\"/><a:ext cx=\"8572500\" cy=\"285750\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"88889\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"2000\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"C44848\"/></a:solidFill><a:latin typeface=\"Playfair Display Bold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Playfair Display Bold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Playfair Display Bold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>mHC: Technical Architecture &amp; Stability</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"2000\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "mHC: Technical Architecture & Stability",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"88889\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"2000\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "mHC: Technical Architecture & Stability",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"2000\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"C44848\"/></a:solidFill><a:latin typeface=\"Playfair Display Bold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Playfair Display Bold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Playfair Display Bold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "picture",
+      "object_id": "4",
+      "name": "Image 1",
+      "geometry": {
+        "x_emu": 285750,
+        "y_emu": 828675,
+        "width_emu": 2407444,
+        "height_emu": 3000375,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"> <a:xfrm>  <a:off x=\"285750\" y=\"828675\"/>  <a:ext cx=\"2407444\" cy=\"3000375\"/> </a:xfrm> <a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": {
+        "embed_relationship": "rId2",
+        "linked_relationship": null,
+        "crop": {}
+      },
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "picture",
+      "object_id": "5",
+      "name": "Image 2",
+      "geometry": {
+        "x_emu": 2807494,
+        "y_emu": 828675,
+        "width_emu": 2407444,
+        "height_emu": 3000375,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"> <a:xfrm>  <a:off x=\"2807494\" y=\"828675\"/>  <a:ext cx=\"2407444\" cy=\"3000375\"/> </a:xfrm> <a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": {
+        "embed_relationship": "rId3",
+        "linked_relationship": null,
+        "crop": {}
+      },
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "6",
+      "name": "Shape 1",
+      "geometry": {
+        "x_emu": 5386388,
+        "y_emu": 828675,
+        "width_emu": 3471863,
+        "height_emu": 1114425,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5386388\" y=\"828675\"/><a:ext cx=\"3471863\" cy=\"1114425\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"F9F9F9\"/></a:solidFill><a:ln/></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "7",
+      "name": "Shape 2",
+      "geometry": {
+        "x_emu": 5386388,
+        "y_emu": 828675,
+        "width_emu": 28575,
+        "height_emu": 1114425,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5386388\" y=\"828675\"/><a:ext cx=\"28575\" cy=\"1114425\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"C44848\"/></a:solidFill><a:ln/></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "8",
+      "name": "Text 3",
+      "geometry": {
+        "x_emu": 5557838,
+        "y_emu": 971550,
+        "width_emu": 3157538,
+        "height_emu": 200025,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5557838\" y=\"971550\"/><a:ext cx=\"3157538\" cy=\"200025\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1000\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>Technical Innovation</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1000\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Technical Innovation",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Technical Innovation",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "9",
+      "name": "Text 4",
+      "geometry": {
+        "x_emu": 5557838,
+        "y_emu": 1200150,
+        "width_emu": 3157538,
+        "height_emu": 600075,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5557838\" y=\"1200150\"/><a:ext cx=\"3157538\" cy=\"600075\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"112000\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1110\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>The mHC architecture introduces geometric manifold constraints to standard residual connections, ensuring that identity mapping remains stable even at extreme model depths.</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1110\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "The mHC architecture introduces geometric manifold constraints to standard residual connections, ensuring that identity mapping remains stable even at extreme model depths.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"112000\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1110\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "The mHC architecture introduces geometric manifold constraints to standard residual connections, ensuring that identity mapping remains stable even at extreme model depths.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1110\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "10",
+      "name": "Text 5",
+      "geometry": {
+        "x_emu": 5386388,
+        "y_emu": 2057400,
+        "width_emu": 1678781,
+        "height_emu": 228600,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5386388\" y=\"2057400\"/><a:ext cx=\"1678781\" cy=\"228600\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"106667\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1340\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>100%</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1340\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "100%",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"106667\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1340\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "100%",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1340\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "11",
+      "name": "Text 6",
+      "geometry": {
+        "x_emu": 5386388,
+        "y_emu": 2286000,
+        "width_emu": 1678781,
+        "height_emu": 200025,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5386388\" y=\"2286000\"/><a:ext cx=\"1678781\" cy=\"200025\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1000\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>Training Stability</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1000\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Training Stability",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Training Stability",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "12",
+      "name": "Text 7",
+      "geometry": {
+        "x_emu": 7179469,
+        "y_emu": 2057400,
+        "width_emu": 1678781,
+        "height_emu": 228600,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7179469\" y=\"2057400\"/><a:ext cx=\"1678781\" cy=\"228600\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"106667\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1340\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>10T+</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1340\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "10T+",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"106667\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1340\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "10T+",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1340\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "13",
+      "name": "Text 8",
+      "geometry": {
+        "x_emu": 7179469,
+        "y_emu": 2286000,
+        "width_emu": 1678781,
+        "height_emu": 200025,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7179469\" y=\"2286000\"/><a:ext cx=\"1678781\" cy=\"200025\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1000\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>Parameter Scaling</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1000\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Parameter Scaling",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Parameter Scaling",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "14",
+      "name": "Text 9",
+      "geometry": {
+        "x_emu": 5386388,
+        "y_emu": 2671763,
+        "width_emu": 1678781,
+        "height_emu": 228600,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5386388\" y=\"2671763\"/><a:ext cx=\"1678781\" cy=\"228600\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"106667\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1340\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>30%</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1340\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "30%",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"106667\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1340\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "30%",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1340\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "15",
+      "name": "Text 10",
+      "geometry": {
+        "x_emu": 5386388,
+        "y_emu": 2900363,
+        "width_emu": 1678781,
+        "height_emu": 200025,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5386388\" y=\"2900363\"/><a:ext cx=\"1678781\" cy=\"200025\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1000\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>Compute Efficiency</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1000\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Compute Efficiency",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Compute Efficiency",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "16",
+      "name": "Text 11",
+      "geometry": {
+        "x_emu": 7179469,
+        "y_emu": 2671763,
+        "width_emu": 1678781,
+        "height_emu": 228600,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7179469\" y=\"2671763\"/><a:ext cx=\"1678781\" cy=\"228600\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"106667\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1340\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>Deep</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1340\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Deep",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"106667\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1340\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Deep",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1340\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "17",
+      "name": "Text 12",
+      "geometry": {
+        "x_emu": 7179469,
+        "y_emu": 2900363,
+        "width_emu": 1678781,
+        "height_emu": 200025,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7179469\" y=\"2900363\"/><a:ext cx=\"1678781\" cy=\"200025\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1000\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>Identity Mapping</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1000\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Identity Mapping",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Identity Mapping",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "18",
+      "name": "Text 13",
+      "geometry": {
+        "x_emu": 5386388,
+        "y_emu": 3286125,
+        "width_emu": 3471863,
+        "height_emu": 200025,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5386388\" y=\"3286125\"/><a:ext cx=\"3471863\" cy=\"200025\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1000\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>Technical Pillars:</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1000\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Technical Pillars:",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" indent=\"0\" marL=\"0\"><a:lnSpc><a:spcPct val=\"124444\"/></a:lnSpc><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Technical Pillars:",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1000\" b=\"1\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text SemiBold\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "19",
+      "name": "Text 14",
+      "geometry": {
+        "x_emu": 5557838,
+        "y_emu": 3543300,
+        "width_emu": 1535906,
+        "height_emu": 171450,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5557838\" y=\"3543300\"/><a:ext cx=\"1535906\" cy=\"171450\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" marL=\"127000\" indent=\"-127000\"><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"890\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>Manifold constraints</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"890\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Manifold constraints",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" marL=\"127000\" indent=\"-127000\"><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"890\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Manifold constraints",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"890\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "20",
+      "name": "Text 15",
+      "geometry": {
+        "x_emu": 5557838,
+        "y_emu": 3743325,
+        "width_emu": 1535906,
+        "height_emu": 171450,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5557838\" y=\"3743325\"/><a:ext cx=\"1535906\" cy=\"171450\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" marL=\"127000\" indent=\"-127000\"><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"890\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>Hyperconnections</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"890\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Hyperconnections",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" marL=\"127000\" indent=\"-127000\"><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"890\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Hyperconnections",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"890\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "21",
+      "name": "Text 16",
+      "geometry": {
+        "x_emu": 7322344,
+        "y_emu": 3543300,
+        "width_emu": 1535906,
+        "height_emu": 171450,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7322344\" y=\"3543300\"/><a:ext cx=\"1535906\" cy=\"171450\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" marL=\"127000\" indent=\"-127000\"><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"890\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>Identity mapping</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"890\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Identity mapping",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" marL=\"127000\" indent=\"-127000\"><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"890\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Identity mapping",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"890\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "22",
+      "name": "Text 17",
+      "geometry": {
+        "x_emu": 7322344,
+        "y_emu": 3743325,
+        "width_emu": 1535906,
+        "height_emu": 171450,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7322344\" y=\"3743325\"/><a:ext cx=\"1535906\" cy=\"171450\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\" marL=\"127000\" indent=\"-127000\"><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"890\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr><a:t>Gradient flow</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"890\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Gradient flow",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\" marL=\"127000\" indent=\"-127000\"><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"890\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Gradient flow",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"890\" dirty=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"0\"/><a:ea typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-122\"/><a:cs typeface=\"Markazi Text\" pitchFamily=\"34\" charset=\"-120\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    }
+  ],
+  "fonts": {
+    "typefaces": [
+      "Markazi Text",
+      "Markazi Text SemiBold",
+      "Playfair Display Bold"
+    ],
+    "sizes_hundredth_pt": [
+      "1000",
+      "1110",
+      "1340",
+      "2000",
+      "890"
+    ]
+  },
+  "colors": {
+    "srgb": [
+      "000000",
+      "C44848",
+      "F9F9F9"
+    ],
+    "scheme": []
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": null,
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide4.xml.rels",
+      "source_part": "ppt/slides/slide4.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+      "target": "../media/image-4-1.jpeg",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/media/image-4-1.jpeg",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide4.xml.rels",
+      "source_part": "ppt/slides/slide4.xml",
+      "id": "rId2",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+      "target": "../media/image-4-2.png",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/media/image-4-2.png",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide4.xml.rels",
+      "source_part": "ppt/slides/slide4.xml",
+      "id": "rId3",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+      "target": "../media/image-4-3.png",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/media/image-4-3.png",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide4.xml.rels",
+      "source_part": "ppt/slides/slide4.xml",
+      "id": "rId4",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout1.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout1.xml",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide4.xml.rels",
+      "source_part": "ppt/slides/slide4.xml",
+      "id": "rId5",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/notesSlide",
+      "target": "../notesSlides/notesSlide4.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/notesSlides/notesSlide4.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "70fe819e5cace96b2c87820942ad43e0821c449c8bd281da8b6e3d1f2546a1e7"
+}

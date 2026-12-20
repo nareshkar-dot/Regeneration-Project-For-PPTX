@@ -1,0 +1,646 @@
+{
+  "slide_number": 4,
+  "package_part": "ppt/slides/slide4.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout3.xml",
+  "object_counts": {
+    "shape": 20,
+    "picture": 0,
+    "graphicFrame": 0,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 20,
+  "text_node_count": 12,
+  "text_content": [
+    "Signal processing chain",
+    "Electrodes",
+    "Pre-amp",
+    "Filters",
+    "Gain",
+    "ADC",
+    "Computer",
+    "Pre-amp: differential amplifier with high CMRR",
+    "Filters: band-pass and 50 Hz notch",
+    "ADC: sampling and quantization",
+    "Overall gain: 1,000–10,000× (60–80 dB)",
+    "4"
+  ],
+  "objects": [
+    {
+      "kind": "shape",
+      "object_id": "2",
+      "name": "Text 0",
+      "geometry": {
+        "x_emu": 457200,
+        "y_emu": 320040,
+        "width_emu": 8229600,
+        "height_emu": 731520,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"457200\" y=\"320040\"/><a:ext cx=\"8229600\" cy=\"731520\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr marL=\"0\" indent=\"0\" algn=\"l\"><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"3200\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr><a:t>Signal processing chain</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"3200\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Signal processing chain",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"0\" indent=\"0\" algn=\"l\"><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"3200\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Signal processing chain",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"3200\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "3",
+      "name": "Shape 1",
+      "geometry": {
+        "x_emu": 457200,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"457200\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:schemeClr val=\"bg1\"/></a:solidFill><a:ln w=\"19050\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill><a:prstDash val=\"solid\"/></a:ln></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "4",
+      "name": "Text 2",
+      "geometry": {
+        "x_emu": 457200,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"457200\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr><a:t>Electrodes</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1400\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Electrodes",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Electrodes",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "5",
+      "name": "Shape 3",
+      "geometry": {
+        "x_emu": 1645920,
+        "y_emu": 1600200,
+        "width_emu": 219456,
+        "height_emu": 0,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "line",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"1645920\" y=\"1600200\"/><a:ext cx=\"219456\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"line\"><a:avLst/></a:prstGeom><a:noFill/><a:ln w=\"19050\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill><a:prstDash val=\"solid\"/><a:tailEnd type=\"triangle\"/></a:ln></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "6",
+      "name": "Shape 4",
+      "geometry": {
+        "x_emu": 1865376,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"1865376\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:schemeClr val=\"bg1\"/></a:solidFill><a:ln w=\"19050\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill><a:prstDash val=\"solid\"/></a:ln></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "7",
+      "name": "Text 5",
+      "geometry": {
+        "x_emu": 1865376,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"1865376\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr><a:t>Pre-amp</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1400\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Pre-amp",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Pre-amp",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "8",
+      "name": "Shape 6",
+      "geometry": {
+        "x_emu": 3054096,
+        "y_emu": 1600200,
+        "width_emu": 219456,
+        "height_emu": 0,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "line",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"3054096\" y=\"1600200\"/><a:ext cx=\"219456\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"line\"><a:avLst/></a:prstGeom><a:noFill/><a:ln w=\"19050\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill><a:prstDash val=\"solid\"/><a:tailEnd type=\"triangle\"/></a:ln></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "9",
+      "name": "Shape 7",
+      "geometry": {
+        "x_emu": 3273552,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"3273552\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:schemeClr val=\"bg1\"/></a:solidFill><a:ln w=\"19050\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill><a:prstDash val=\"solid\"/></a:ln></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "10",
+      "name": "Text 8",
+      "geometry": {
+        "x_emu": 3273552,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"3273552\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr><a:t>Filters</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1400\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Filters",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Filters",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "11",
+      "name": "Shape 9",
+      "geometry": {
+        "x_emu": 4462272,
+        "y_emu": 1600200,
+        "width_emu": 219456,
+        "height_emu": 0,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "line",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"4462272\" y=\"1600200\"/><a:ext cx=\"219456\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"line\"><a:avLst/></a:prstGeom><a:noFill/><a:ln w=\"19050\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill><a:prstDash val=\"solid\"/><a:tailEnd type=\"triangle\"/></a:ln></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "12",
+      "name": "Shape 10",
+      "geometry": {
+        "x_emu": 4681728,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"4681728\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:schemeClr val=\"bg1\"/></a:solidFill><a:ln w=\"19050\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill><a:prstDash val=\"solid\"/></a:ln></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "13",
+      "name": "Text 11",
+      "geometry": {
+        "x_emu": 4681728,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"4681728\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr><a:t>Gain</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1400\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Gain",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Gain",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "14",
+      "name": "Shape 12",
+      "geometry": {
+        "x_emu": 5870448,
+        "y_emu": 1600200,
+        "width_emu": 219456,
+        "height_emu": 0,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "line",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5870448\" y=\"1600200\"/><a:ext cx=\"219456\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"line\"><a:avLst/></a:prstGeom><a:noFill/><a:ln w=\"19050\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill><a:prstDash val=\"solid\"/><a:tailEnd type=\"triangle\"/></a:ln></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "15",
+      "name": "Shape 13",
+      "geometry": {
+        "x_emu": 6089904,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"6089904\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:schemeClr val=\"bg1\"/></a:solidFill><a:ln w=\"19050\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill><a:prstDash val=\"solid\"/></a:ln></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "16",
+      "name": "Text 14",
+      "geometry": {
+        "x_emu": 6089904,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"6089904\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr><a:t>ADC</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1400\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "ADC",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "ADC",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "17",
+      "name": "Shape 15",
+      "geometry": {
+        "x_emu": 7278624,
+        "y_emu": 1600200,
+        "width_emu": 219456,
+        "height_emu": 0,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "line",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7278624\" y=\"1600200\"/><a:ext cx=\"219456\" cy=\"0\"/></a:xfrm><a:prstGeom prst=\"line\"><a:avLst/></a:prstGeom><a:noFill/><a:ln w=\"19050\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill><a:prstDash val=\"solid\"/><a:tailEnd type=\"triangle\"/></a:ln></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "18",
+      "name": "Shape 16",
+      "geometry": {
+        "x_emu": 7498080,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7498080\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:schemeClr val=\"bg1\"/></a:solidFill><a:ln w=\"19050\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill><a:prstDash val=\"solid\"/></a:ln></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "19",
+      "name": "Text 17",
+      "geometry": {
+        "x_emu": 7498080,
+        "y_emu": 1280160,
+        "width_emu": 1188720,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7498080\" y=\"1280160\"/><a:ext cx=\"1188720\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr><a:t>Computer</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1400\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Computer",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"0\" indent=\"0\" algn=\"ctr\"><a:buNone/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Computer",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1400\" b=\"1\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "20",
+      "name": "Text 18",
+      "geometry": {
+        "x_emu": 457200,
+        "y_emu": 2377440,
+        "width_emu": 4754880,
+        "height_emu": 2194560,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"457200\" y=\"2377440\"/><a:ext cx=\"4754880\" cy=\"2194560\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" rtlCol=\"0\" anchor=\"t\"/><a:lstStyle/><a:p><a:pPr marL=\"342900\" indent=\"-342900\"><a:spcAft><a:spcPts val=\"800\"/></a:spcAft><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1800\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr><a:t>Pre-amp: differential amplifier with high CMRR</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1800\" dirty=\"0\"/></a:p><a:p><a:pPr marL=\"342900\" indent=\"-342900\"><a:spcAft><a:spcPts val=\"800\"/></a:spcAft><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1800\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr><a:t>Filters: band-pass and 50 Hz notch</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1800\" dirty=\"0\"/></a:p><a:p><a:pPr marL=\"342900\" indent=\"-342900\"><a:spcAft><a:spcPts val=\"800\"/></a:spcAft><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1800\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr><a:t>ADC: sampling and quantization</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1800\" dirty=\"0\"/></a:p><a:p><a:pPr marL=\"342900\" indent=\"-342900\"><a:spcAft><a:spcPts val=\"800\"/></a:spcAft><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-US\" sz=\"1800\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr><a:t>Overall gain: 1,000–10,000× (60–80 dB)</a:t></a:r><a:endParaRPr lang=\"en-US\" sz=\"1800\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Pre-amp: differential amplifier with high CMRR",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"342900\" indent=\"-342900\"><a:spcAft><a:spcPts val=\"800\"/></a:spcAft><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1800\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Pre-amp: differential amplifier with high CMRR",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1800\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr>"
+            }
+          ]
+        },
+        {
+          "text": "Filters: band-pass and 50 Hz notch",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"342900\" indent=\"-342900\"><a:spcAft><a:spcPts val=\"800\"/></a:spcAft><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1800\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Filters: band-pass and 50 Hz notch",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1800\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr>"
+            }
+          ]
+        },
+        {
+          "text": "ADC: sampling and quantization",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"342900\" indent=\"-342900\"><a:spcAft><a:spcPts val=\"800\"/></a:spcAft><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1800\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "ADC: sampling and quantization",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1800\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr>"
+            }
+          ]
+        },
+        {
+          "text": "Overall gain: 1,000–10,000× (60–80 dB)",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"342900\" indent=\"-342900\"><a:spcAft><a:spcPts val=\"800\"/></a:spcAft><a:buSzPct val=\"100000\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1800\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Overall gain: 1,000–10,000× (60–80 dB)",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" sz=\"1800\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "25",
+      "name": "Slide Number Placeholder 0",
+      "geometry": {
+        "x_emu": 8229600,
+        "y_emu": 4754880,
+        "width_emu": 457200,
+        "height_emu": 274320,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"8229600\" y=\"4754880\"/><a:ext cx=\"457200\" cy=\"274320\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:extLst><a:ext uri=\"{C572A759-6A51-4108-AA02-DFA0A04FC94B}\"><ma14:wrappingTextBoxFlag xmlns:ma14=\"http://schemas.microsoft.com/office/mac/drawingml/2011/main\" xmlns=\"\" val=\"0\"/></a:ext></a:extLst></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr/><a:lstStyle><a:lvl1pPr><a:defRPr sz=\"1000\"><a:solidFill><a:schemeClr val=\"tx1\"/></a:solidFill></a:defRPr></a:lvl1pPr></a:lstStyle><a:p><a:pPr algn=\"r\"/><a:fld id=\"{F7021451-1387-4CA6-816F-3879F97B5CBC}\" type=\"slidenum\"><a:rPr lang=\"en-US\" b=\"0\"/><a:t>4</a:t></a:fld><a:endParaRPr lang=\"en-US\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "4",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"r\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\"/>",
+          "runs": [
+            {
+              "kind": "fld",
+              "text": "4",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" b=\"0\"/>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    }
+  ],
+  "fonts": {
+    "typefaces": [],
+    "sizes_hundredth_pt": [
+      "1000",
+      "1400",
+      "1800",
+      "3200"
+    ]
+  },
+  "colors": {
+    "srgb": [],
+    "scheme": [
+      "bg1",
+      "tx1"
+    ]
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": null,
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide4.xml.rels",
+      "source_part": "ppt/slides/slide4.xml",
+      "id": "rId2",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/notesSlide",
+      "target": "../notesSlides/notesSlide4.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/notesSlides/notesSlide4.xml",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide4.xml.rels",
+      "source_part": "ppt/slides/slide4.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout3.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout3.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "d5319781f5aca10f402bbe5e9d2581660255872c94b29ecbe22857fe29c5fe0d"
+}

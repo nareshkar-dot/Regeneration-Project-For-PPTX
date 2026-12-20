@@ -1,0 +1,161 @@
+{
+  "counts": {
+    "slides": 3,
+    "masters": 1,
+    "layouts": 11,
+    "themes": 1,
+    "media_parts": 1,
+    "chart_parts": 1,
+    "tables": 1,
+    "graphic_frames": 2,
+    "smartart_parts": 0,
+    "ole_parts": 0,
+    "embedding_parts": 1,
+    "embedded_workbook_parts": 1,
+    "notes_slides": 0,
+    "external_relationships": 0,
+    "animation_slides": 0,
+    "transition_slides": 0,
+    "embedded_fonts": 0,
+    "custom_xml_parts": 0,
+    "activex_parts": 0,
+    "vba_parts": 0,
+    "three_d_markup_present": true,
+    "ink_markup_present": false
+  },
+  "features": [
+    {
+      "feature": "slides",
+      "detected": true,
+      "count_or_flag": 3,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "masters",
+      "detected": true,
+      "count_or_flag": 1,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "layouts",
+      "detected": true,
+      "count_or_flag": 11,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "themes",
+      "detected": true,
+      "count_or_flag": 1,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "media_parts",
+      "detected": true,
+      "count_or_flag": 1,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "chart_parts",
+      "detected": true,
+      "count_or_flag": 1,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "tables",
+      "detected": true,
+      "count_or_flag": 1,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "graphic_frames",
+      "detected": true,
+      "count_or_flag": 2,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "smartart_parts",
+      "detected": false,
+      "count_or_flag": 0,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "ole_parts",
+      "detected": false,
+      "count_or_flag": 0,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "embedding_parts",
+      "detected": true,
+      "count_or_flag": 1,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "embedded_workbook_parts",
+      "detected": true,
+      "count_or_flag": 1,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "notes_slides",
+      "detected": false,
+      "count_or_flag": 0,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "external_relationships",
+      "detected": false,
+      "count_or_flag": 0,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "animation_slides",
+      "detected": false,
+      "count_or_flag": 0,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "transition_slides",
+      "detected": false,
+      "count_or_flag": 0,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "embedded_fonts",
+      "detected": false,
+      "count_or_flag": 0,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "custom_xml_parts",
+      "detected": false,
+      "count_or_flag": 0,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "activex_parts",
+      "detected": false,
+      "count_or_flag": 0,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "vba_parts",
+      "detected": false,
+      "count_or_flag": 0,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "three_d_markup_present",
+      "detected": true,
+      "count_or_flag": true,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    },
+    {
+      "feature": "ink_markup_present",
+      "detected": false,
+      "count_or_flag": false,
+      "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+    }
+  ],
+  "all_detected_features_preserved_by_package_copy": true
+}

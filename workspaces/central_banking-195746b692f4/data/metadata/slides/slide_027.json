@@ -1,0 +1,340 @@
+{
+  "slide_number": 27,
+  "package_part": "ppt/slides/slide27.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout7.xml",
+  "object_counts": {
+    "shape": 7,
+    "picture": 0,
+    "graphicFrame": 0,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 7,
+  "text_node_count": 11,
+  "text_content": [
+    "CLOSING TAKEAWAYS",
+    "▪  ",
+    "The job is four jobs, not one. Setting the policy rate is the visible part, but lender of last resort, bank supervision and currency issuance are the functions that make the first one credible. The ECB alone supervises 114 banks holding EUR 27.75 trillion of assets.",
+    "▪  ",
+    "The framework is younger than it looks. Numerical inflation targeting began in New Zealand in 1990 and the Federal Reserve only made its 2 percent target explicit in 2012. The 2021 to 2023 episode was the first serious stress test of that framework.",
+    "▪  ",
+    "The tightening cycle was extraordinary by any recent standard. Eleven Federal Reserve increases to 5.5 percent, Bank Rate from 0.1 to 5.25 percent, and an ECB deposit rate that swung 4.5 points from minus 0.5 to 4 percent, against inflation peaks of 9.1, 10.6 and 11.1 percent.",
+    "▪  ",
+    "Two things are unresolved. The balance sheet is far smaller than its 2022 peak and far larger than its pre 2008 level, with no agreement on where it should settle. And independence, delegated in the 1990s on the argument that credibility lowers inflation, is being argued about again on exactly the same evidence.",
+    "Every figure and photograph in this deck is recorded in decks/central_banking/manifest.csv, with the licence and credit for each image and the underlying data source for each chart. Figures that are approximations rather than published headlines are flagged in the relevant chart footer.",
+    "InfoBayAI Limited · Prepared for Datacluster Labs · September 2026 · Sample training-dataset deliverable."
+  ],
+  "objects": [
+    {
+      "kind": "shape",
+      "object_id": "2",
+      "name": "Rectangle 1",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 0,
+        "width_emu": 12191695,
+        "height_emu": 6858000,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"12191695\" cy=\"6858000\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"0E2A47\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "3",
+      "name": "Rectangle 2",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 1188720,
+        "width_emu": 12191695,
+        "height_emu": 38100,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"1188720\"/><a:ext cx=\"12191695\" cy=\"38100\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "4",
+      "name": "TextBox 3",
+      "geometry": {
+        "x_emu": 548640,
+        "y_emu": 502920,
+        "width_emu": 9144000,
+        "height_emu": 548640,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"548640\" y=\"502920\"/><a:ext cx=\"9144000\" cy=\"548640\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"2800\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr><a:t>CLOSING TAKEAWAYS</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "CLOSING TAKEAWAYS",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "CLOSING TAKEAWAYS",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"2800\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "5",
+      "name": "TextBox 4",
+      "geometry": {
+        "x_emu": 594360,
+        "y_emu": 1508760,
+        "width_emu": 10881360,
+        "height_emu": 3566160,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"594360\" y=\"1508760\"/><a:ext cx=\"10881360\" cy=\"3566160\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr><a:lnSpc><a:spcPct val=\"125000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1600\"/></a:spcAft></a:pPr><a:r><a:rPr sz=\"1400\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>▪  </a:t></a:r><a:r><a:rPr sz=\"1400\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>The job is four jobs, not one. Setting the policy rate is the visible part, but lender of last resort, bank supervision and currency issuance are the functions that make the first one credible. The ECB alone supervises 114 banks holding EUR 27.75 trillion of assets.</a:t></a:r></a:p><a:p><a:pPr><a:lnSpc><a:spcPct val=\"125000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1600\"/></a:spcAft></a:pPr><a:r><a:rPr sz=\"1400\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>▪  </a:t></a:r><a:r><a:rPr sz=\"1400\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>The framework is younger than it looks. Numerical inflation targeting began in New Zealand in 1990 and the Federal Reserve only made its 2 percent target explicit in 2012. The 2021 to 2023 episode was the first serious stress test of that framework.</a:t></a:r></a:p><a:p><a:pPr><a:lnSpc><a:spcPct val=\"125000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1600\"/></a:spcAft></a:pPr><a:r><a:rPr sz=\"1400\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>▪  </a:t></a:r><a:r><a:rPr sz=\"1400\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>The tightening cycle was extraordinary by any recent standard. Eleven Federal Reserve increases to 5.5 percent, Bank Rate from 0.1 to 5.25 percent, and an ECB deposit rate that swung 4.5 points from minus 0.5 to 4 percent, against inflation peaks of 9.1, 10.6 and 11.1 percent.</a:t></a:r></a:p><a:p><a:pPr><a:lnSpc><a:spcPct val=\"125000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1600\"/></a:spcAft></a:pPr><a:r><a:rPr sz=\"1400\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>▪  </a:t></a:r><a:r><a:rPr sz=\"1400\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>Two things are unresolved. The balance sheet is far smaller than its 2022 peak and far larger than its pre 2008 level, with no agreement on where it should settle. And independence, delegated in the 1990s on the argument that credibility lowers inflation, is being argued about again on exactly the same evidence.</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "▪  The job is four jobs, not one. Setting the policy rate is the visible part, but lender of last resort, bank supervision and currency issuance are the functions that make the first one credible. The ECB alone supervises 114 banks holding EUR 27.75 trillion of assets.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:lnSpc><a:spcPct val=\"125000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1600\"/></a:spcAft></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "▪  ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1400\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            },
+            {
+              "kind": "r",
+              "text": "The job is four jobs, not one. Setting the policy rate is the visible part, but lender of last resort, bank supervision and currency issuance are the functions that make the first one credible. The ECB alone supervises 114 banks holding EUR 27.75 trillion of assets.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1400\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        },
+        {
+          "text": "▪  The framework is younger than it looks. Numerical inflation targeting began in New Zealand in 1990 and the Federal Reserve only made its 2 percent target explicit in 2012. The 2021 to 2023 episode was the first serious stress test of that framework.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:lnSpc><a:spcPct val=\"125000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1600\"/></a:spcAft></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "▪  ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1400\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            },
+            {
+              "kind": "r",
+              "text": "The framework is younger than it looks. Numerical inflation targeting began in New Zealand in 1990 and the Federal Reserve only made its 2 percent target explicit in 2012. The 2021 to 2023 episode was the first serious stress test of that framework.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1400\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        },
+        {
+          "text": "▪  The tightening cycle was extraordinary by any recent standard. Eleven Federal Reserve increases to 5.5 percent, Bank Rate from 0.1 to 5.25 percent, and an ECB deposit rate that swung 4.5 points from minus 0.5 to 4 percent, against inflation peaks of 9.1, 10.6 and 11.1 percent.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:lnSpc><a:spcPct val=\"125000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1600\"/></a:spcAft></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "▪  ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1400\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            },
+            {
+              "kind": "r",
+              "text": "The tightening cycle was extraordinary by any recent standard. Eleven Federal Reserve increases to 5.5 percent, Bank Rate from 0.1 to 5.25 percent, and an ECB deposit rate that swung 4.5 points from minus 0.5 to 4 percent, against inflation peaks of 9.1, 10.6 and 11.1 percent.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1400\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        },
+        {
+          "text": "▪  Two things are unresolved. The balance sheet is far smaller than its 2022 peak and far larger than its pre 2008 level, with no agreement on where it should settle. And independence, delegated in the 1990s on the argument that credibility lowers inflation, is being argued about again on exactly the same evidence.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:lnSpc><a:spcPct val=\"125000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1600\"/></a:spcAft></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "▪  ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1400\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            },
+            {
+              "kind": "r",
+              "text": "Two things are unresolved. The balance sheet is far smaller than its 2022 peak and far larger than its pre 2008 level, with no agreement on where it should settle. And independence, delegated in the 1990s on the argument that credibility lowers inflation, is being argued about again on exactly the same evidence.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1400\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "6",
+      "name": "Rectangle 5",
+      "geometry": {
+        "x_emu": 594360,
+        "y_emu": 5257800,
+        "width_emu": 10881360,
+        "height_emu": 868680,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"594360\" y=\"5257800\"/><a:ext cx=\"10881360\" cy=\"868680\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"2B5C8A\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "7",
+      "name": "TextBox 6",
+      "geometry": {
+        "x_emu": 822960,
+        "y_emu": 5376672,
+        "width_emu": 10424160,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"822960\" y=\"5376672\"/><a:ext cx=\"10424160\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"115000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1080\" b=\"0\" i=\"1\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>Every figure and photograph in this deck is recorded in decks/central_banking/manifest.csv, with the licence and credit for each image and the underlying data source for each chart. Figures that are approximations rather than published headlines are flagged in the relevant chart footer.</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Every figure and photograph in this deck is recorded in decks/central_banking/manifest.csv, with the licence and credit for each image and the underlying data source for each chart. Figures that are approximations rather than published headlines are flagged in the relevant chart footer.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"115000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Every figure and photograph in this deck is recorded in decks/central_banking/manifest.csv, with the licence and credit for each image and the underlying data source for each chart. Figures that are approximations rather than published headlines are flagged in the relevant chart footer.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1080\" b=\"0\" i=\"1\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "8",
+      "name": "TextBox 7",
+      "geometry": {
+        "x_emu": 594360,
+        "y_emu": 6400800,
+        "width_emu": 10881360,
+        "height_emu": 365760,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"594360\" y=\"6400800\"/><a:ext cx=\"10881360\" cy=\"365760\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1000\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"E4E7EB\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>InfoBayAI Limited · Prepared for Datacluster Labs · September 2026 · Sample training-dataset deliverable.</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "InfoBayAI Limited · Prepared for Datacluster Labs · September 2026 · Sample training-dataset deliverable.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "InfoBayAI Limited · Prepared for Datacluster Labs · September 2026 · Sample training-dataset deliverable.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1000\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"E4E7EB\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    }
+  ],
+  "fonts": {
+    "typefaces": [
+      "Calibri",
+      "Georgia"
+    ],
+    "sizes_hundredth_pt": [
+      "1000",
+      "1080",
+      "1400",
+      "2800"
+    ]
+  },
+  "colors": {
+    "srgb": [
+      "0E2A47",
+      "2B5C8A",
+      "B08D57",
+      "E4E7EB",
+      "F6F6F4"
+    ],
+    "scheme": [
+      "accent1",
+      "lt1"
+    ]
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": null,
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide27.xml.rels",
+      "source_part": "ppt/slides/slide27.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "7ff31e16ed20f1fe4b344190a2b5444effc157f3342f1d2f7ea107ff71aa4e1e"
+}

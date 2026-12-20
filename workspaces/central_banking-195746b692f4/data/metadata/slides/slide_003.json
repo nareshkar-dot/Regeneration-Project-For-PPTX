@@ -1,0 +1,251 @@
+{
+  "slide_number": 3,
+  "package_part": "ppt/slides/slide3.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout7.xml",
+  "object_counts": {
+    "shape": 5,
+    "picture": 1,
+    "graphicFrame": 0,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 6,
+  "text_node_count": 3,
+  "text_content": [
+    "01",
+    "THE MANDATE",
+    "What a central bank is actually for, and where the institution came from"
+  ],
+  "objects": [
+    {
+      "kind": "picture",
+      "object_id": "2",
+      "name": "Picture 1",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 0,
+        "width_emu": 12191695,
+        "height_emu": 6858000,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"12191695\" cy=\"6858000\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": {
+        "embed_relationship": "rId2",
+        "linked_relationship": null,
+        "crop": {
+          "t": "6178",
+          "b": "6178"
+        }
+      },
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "3",
+      "name": "Rectangle 2",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 0,
+        "width_emu": 12191695,
+        "height_emu": 6858000,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"12191695\" cy=\"6858000\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:gradFill rotWithShape=\"1\"><a:gsLst><a:gs pos=\"0\"><a:srgbClr val=\"0E2A47\"><a:alpha val=\"45000\"/></a:srgbClr></a:gs><a:gs pos=\"100000\"><a:srgbClr val=\"0E2A47\"><a:alpha val=\"88000\"/></a:srgbClr></a:gs></a:gsLst><a:lin ang=\"16200000\" scaled=\"0\"/></a:gradFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "4",
+      "name": "Rectangle 3",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 3246120,
+        "width_emu": 1463040,
+        "height_emu": 63500,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"3246120\"/><a:ext cx=\"1463040\" cy=\"63500\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "5",
+      "name": "TextBox 4",
+      "geometry": {
+        "x_emu": 685800,
+        "y_emu": 2331720,
+        "width_emu": 2194560,
+        "height_emu": 1097280,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"685800\" y=\"2331720\"/><a:ext cx=\"2194560\" cy=\"1097280\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"6600\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr><a:t>01</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "01",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "01",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"6600\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "6",
+      "name": "TextBox 5",
+      "geometry": {
+        "x_emu": 713232,
+        "y_emu": 3429000,
+        "width_emu": 10058400,
+        "height_emu": 914400,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"713232\" y=\"3429000\"/><a:ext cx=\"10058400\" cy=\"914400\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"3800\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr><a:t>THE MANDATE</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "THE MANDATE",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "THE MANDATE",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"3800\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "7",
+      "name": "TextBox 6",
+      "geometry": {
+        "x_emu": 731520,
+        "y_emu": 4160520,
+        "width_emu": 9875520,
+        "height_emu": 548640,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"731520\" y=\"4160520\"/><a:ext cx=\"9875520\" cy=\"548640\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1600\" b=\"0\" i=\"1\"><a:solidFill><a:srgbClr val=\"E4E7EB\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>What a central bank is actually for, and where the institution came from</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "What a central bank is actually for, and where the institution came from",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "What a central bank is actually for, and where the institution came from",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1600\" b=\"0\" i=\"1\"><a:solidFill><a:srgbClr val=\"E4E7EB\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    }
+  ],
+  "fonts": {
+    "typefaces": [
+      "Calibri",
+      "Georgia"
+    ],
+    "sizes_hundredth_pt": [
+      "1600",
+      "3800",
+      "6600"
+    ]
+  },
+  "colors": {
+    "srgb": [
+      "0E2A47",
+      "B08D57",
+      "E4E7EB",
+      "F6F6F4"
+    ],
+    "scheme": [
+      "accent1",
+      "lt1"
+    ]
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": null,
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide3.xml.rels",
+      "source_part": "ppt/slides/slide3.xml",
+      "id": "rId2",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+      "target": "../media/image2.jpg",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/media/image2.jpg",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide3.xml.rels",
+      "source_part": "ppt/slides/slide3.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "36f3c0fa6f97a2a5de30b9fa1008b024ab89aa77b512f0d81b77a0a37bdb6dd0"
+}

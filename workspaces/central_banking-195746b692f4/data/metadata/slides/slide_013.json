@@ -1,0 +1,789 @@
+{
+  "slide_number": 13,
+  "package_part": "ppt/slides/slide13.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout7.xml",
+  "object_counts": {
+    "shape": 21,
+    "picture": 1,
+    "graphicFrame": 0,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 22,
+  "text_node_count": 16,
+  "text_content": [
+    "SECTION 02",
+    "When the rate runs out of room",
+    "Dec 2008",
+    "Fed cut to a 0 to 0.25 range",
+    "3 rounds",
+    "of large scale asset purchases",
+    "56%",
+    "of euro area GDP at the 2022 peak",
+    "▪  ",
+    "The 2008 crisis is covered in depth in a separate deck, so it appears here as one episode with one lasting consequence. On 16 December 2008 the Federal Open Market Committee cut its target range to 0 to 0.25 percent, and the conventional tool was exhausted.",
+    "▪  ",
+    "What followed was quantitative easing: three rounds of large scale purchases of Treasuries and mortgage backed securities, aimed at pushing down longer term yields once the short rate could go no lower. The technique was repeated at much greater scale in 2020.",
+    "▪  ",
+    "The lasting change is that the size and composition of the balance sheet is now a policy instrument in its own right. At the 2022 peak the Eurosystem held monetary policy assets equal to roughly 56 percent of euro area GDP, a position with no real historical precedent.",
+    "Sources: Federal Reserve Board monetary policy report figure data, February 2015, on the December 2008 decision; Federal Reserve Bank of St Louis on the three rounds of asset purchases; Isabel Schnabel, ECB, \"Back to normal? Balance sheet size and interest rate control\", 27 March 2023.",
+    "13"
+  ],
+  "objects": [
+    {
+      "kind": "shape",
+      "object_id": "2",
+      "name": "Rectangle 1",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 0,
+        "width_emu": 12191695,
+        "height_emu": 6858000,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"12191695\" cy=\"6858000\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "3",
+      "name": "Rectangle 2",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 0,
+        "width_emu": 12191695,
+        "height_emu": 1078992,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"12191695\" cy=\"1078992\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"0E2A47\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "4",
+      "name": "Rectangle 3",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 1078992,
+        "width_emu": 12191695,
+        "height_emu": 38100,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"1078992\"/><a:ext cx=\"12191695\" cy=\"38100\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "5",
+      "name": "TextBox 4",
+      "geometry": {
+        "x_emu": 502920,
+        "y_emu": 164592,
+        "width_emu": 3657600,
+        "height_emu": 274320,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"502920\" y=\"164592\"/><a:ext cx=\"3657600\" cy=\"274320\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1100\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>SECTION 02</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "SECTION 02",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "SECTION 02",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1100\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "6",
+      "name": "TextBox 5",
+      "geometry": {
+        "x_emu": 502920,
+        "y_emu": 420624,
+        "width_emu": 10881360,
+        "height_emu": 603504,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"502920\" y=\"420624\"/><a:ext cx=\"10881360\" cy=\"603504\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"2300\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr><a:t>When the rate runs out of room</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "When the rate runs out of room",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "When the rate runs out of room",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"2300\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "picture",
+      "object_id": "7",
+      "name": "Picture 6",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 1078992,
+        "width_emu": 4160520,
+        "height_emu": 5779008,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"1078992\"/><a:ext cx=\"4160520\" cy=\"5779008\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": {
+        "embed_relationship": "rId2",
+        "linked_relationship": null,
+        "crop": {
+          "l": "23002",
+          "r": "23002"
+        }
+      },
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "8",
+      "name": "Rectangle 7",
+      "geometry": {
+        "x_emu": 4160520,
+        "y_emu": 1078992,
+        "width_emu": 38100,
+        "height_emu": 5779008,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"4160520\" y=\"1078992\"/><a:ext cx=\"38100\" cy=\"5779008\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "9",
+      "name": "Rectangle 8",
+      "geometry": {
+        "x_emu": 4617720,
+        "y_emu": 1389888,
+        "width_emu": 2247290,
+        "height_emu": 868680,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"4617720\" y=\"1389888\"/><a:ext cx=\"2247290\" cy=\"868680\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"E4E7EB\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "10",
+      "name": "Rectangle 9",
+      "geometry": {
+        "x_emu": 4617720,
+        "y_emu": 1389888,
+        "width_emu": 54864,
+        "height_emu": 868680,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"4617720\" y=\"1389888\"/><a:ext cx=\"54864\" cy=\"868680\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "11",
+      "name": "TextBox 10",
+      "geometry": {
+        "x_emu": 4782312,
+        "y_emu": 1453896,
+        "width_emu": 1972970,
+        "height_emu": 384048,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"4782312\" y=\"1453896\"/><a:ext cx=\"1972970\" cy=\"384048\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1900\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"0E2A47\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr><a:t>Dec 2008</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Dec 2008",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Dec 2008",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1900\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"0E2A47\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "12",
+      "name": "TextBox 11",
+      "geometry": {
+        "x_emu": 4782312,
+        "y_emu": 1865376,
+        "width_emu": 1972970,
+        "height_emu": 365760,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"4782312\" y=\"1865376\"/><a:ext cx=\"1972970\" cy=\"365760\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"960\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>Fed cut to a 0 to 0.25 range</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Fed cut to a 0 to 0.25 range",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Fed cut to a 0 to 0.25 range",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"960\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "13",
+      "name": "Rectangle 12",
+      "geometry": {
+        "x_emu": 7029602,
+        "y_emu": 1389888,
+        "width_emu": 2247290,
+        "height_emu": 868680,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7029602\" y=\"1389888\"/><a:ext cx=\"2247290\" cy=\"868680\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"E4E7EB\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "14",
+      "name": "Rectangle 13",
+      "geometry": {
+        "x_emu": 7029602,
+        "y_emu": 1389888,
+        "width_emu": 54864,
+        "height_emu": 868680,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7029602\" y=\"1389888\"/><a:ext cx=\"54864\" cy=\"868680\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "15",
+      "name": "TextBox 14",
+      "geometry": {
+        "x_emu": 7194194,
+        "y_emu": 1453896,
+        "width_emu": 1972970,
+        "height_emu": 384048,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7194194\" y=\"1453896\"/><a:ext cx=\"1972970\" cy=\"384048\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1900\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"0E2A47\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr><a:t>3 rounds</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "3 rounds",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "3 rounds",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1900\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"0E2A47\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "16",
+      "name": "TextBox 15",
+      "geometry": {
+        "x_emu": 7194194,
+        "y_emu": 1865376,
+        "width_emu": 1972970,
+        "height_emu": 365760,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"7194194\" y=\"1865376\"/><a:ext cx=\"1972970\" cy=\"365760\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"960\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>of large scale asset purchases</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "of large scale asset purchases",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "of large scale asset purchases",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"960\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "17",
+      "name": "Rectangle 16",
+      "geometry": {
+        "x_emu": 9441484,
+        "y_emu": 1389888,
+        "width_emu": 2247290,
+        "height_emu": 868680,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"9441484\" y=\"1389888\"/><a:ext cx=\"2247290\" cy=\"868680\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"E4E7EB\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "18",
+      "name": "Rectangle 17",
+      "geometry": {
+        "x_emu": 9441484,
+        "y_emu": 1389888,
+        "width_emu": 54864,
+        "height_emu": 868680,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"9441484\" y=\"1389888\"/><a:ext cx=\"54864\" cy=\"868680\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "19",
+      "name": "TextBox 18",
+      "geometry": {
+        "x_emu": 9606076,
+        "y_emu": 1453896,
+        "width_emu": 1972970,
+        "height_emu": 384048,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"9606076\" y=\"1453896\"/><a:ext cx=\"1972970\" cy=\"384048\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1900\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"0E2A47\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr><a:t>56%</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "56%",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "56%",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1900\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"0E2A47\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "20",
+      "name": "TextBox 19",
+      "geometry": {
+        "x_emu": 9606076,
+        "y_emu": 1865376,
+        "width_emu": 1972970,
+        "height_emu": 365760,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"9606076\" y=\"1865376\"/><a:ext cx=\"1972970\" cy=\"365760\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"960\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>of euro area GDP at the 2022 peak</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "of euro area GDP at the 2022 peak",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "of euro area GDP at the 2022 peak",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"960\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "21",
+      "name": "TextBox 20",
+      "geometry": {
+        "x_emu": 4617720,
+        "y_emu": 2468880,
+        "width_emu": 7071055,
+        "height_emu": 3931920,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"4617720\" y=\"2468880\"/><a:ext cx=\"7071055\" cy=\"3931920\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1100\"/></a:spcAft></a:pPr><a:r><a:rPr sz=\"1260\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>▪  </a:t></a:r><a:r><a:rPr sz=\"1260\"><a:solidFill><a:srgbClr val=\"181E28\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>The 2008 crisis is covered in depth in a separate deck, so it appears here as one episode with one lasting consequence. On 16 December 2008 the Federal Open Market Committee cut its target range to 0 to 0.25 percent, and the conventional tool was exhausted.</a:t></a:r></a:p><a:p><a:pPr><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1100\"/></a:spcAft></a:pPr><a:r><a:rPr sz=\"1260\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>▪  </a:t></a:r><a:r><a:rPr sz=\"1260\"><a:solidFill><a:srgbClr val=\"181E28\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>What followed was quantitative easing: three rounds of large scale purchases of Treasuries and mortgage backed securities, aimed at pushing down longer term yields once the short rate could go no lower. The technique was repeated at much greater scale in 2020.</a:t></a:r></a:p><a:p><a:pPr><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1100\"/></a:spcAft></a:pPr><a:r><a:rPr sz=\"1260\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>▪  </a:t></a:r><a:r><a:rPr sz=\"1260\"><a:solidFill><a:srgbClr val=\"181E28\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>The lasting change is that the size and composition of the balance sheet is now a policy instrument in its own right. At the 2022 peak the Eurosystem held monetary policy assets equal to roughly 56 percent of euro area GDP, a position with no real historical precedent.</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "▪  The 2008 crisis is covered in depth in a separate deck, so it appears here as one episode with one lasting consequence. On 16 December 2008 the Federal Open Market Committee cut its target range to 0 to 0.25 percent, and the conventional tool was exhausted.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1100\"/></a:spcAft></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "▪  ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1260\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            },
+            {
+              "kind": "r",
+              "text": "The 2008 crisis is covered in depth in a separate deck, so it appears here as one episode with one lasting consequence. On 16 December 2008 the Federal Open Market Committee cut its target range to 0 to 0.25 percent, and the conventional tool was exhausted.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1260\"><a:solidFill><a:srgbClr val=\"181E28\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        },
+        {
+          "text": "▪  What followed was quantitative easing: three rounds of large scale purchases of Treasuries and mortgage backed securities, aimed at pushing down longer term yields once the short rate could go no lower. The technique was repeated at much greater scale in 2020.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1100\"/></a:spcAft></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "▪  ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1260\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            },
+            {
+              "kind": "r",
+              "text": "What followed was quantitative easing: three rounds of large scale purchases of Treasuries and mortgage backed securities, aimed at pushing down longer term yields once the short rate could go no lower. The technique was repeated at much greater scale in 2020.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1260\"><a:solidFill><a:srgbClr val=\"181E28\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        },
+        {
+          "text": "▪  The lasting change is that the size and composition of the balance sheet is now a policy instrument in its own right. At the 2022 peak the Eurosystem held monetary policy assets equal to roughly 56 percent of euro area GDP, a position with no real historical precedent.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:lnSpc><a:spcPct val=\"120000\"/></a:lnSpc><a:spcAft><a:spcPts val=\"1100\"/></a:spcAft></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "▪  ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1260\" b=\"1\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            },
+            {
+              "kind": "r",
+              "text": "The lasting change is that the size and composition of the balance sheet is now a policy instrument in its own right. At the 2022 peak the Eurosystem held monetary policy assets equal to roughly 56 percent of euro area GDP, a position with no real historical precedent.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1260\"><a:solidFill><a:srgbClr val=\"181E28\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "22",
+      "name": "TextBox 21",
+      "geometry": {
+        "x_emu": 502920,
+        "y_emu": 6528816,
+        "width_emu": 9692640,
+        "height_emu": 292608,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"502920\" y=\"6528816\"/><a:ext cx=\"9692640\" cy=\"292608\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"819\" b=\"0\" i=\"1\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>Sources: Federal Reserve Board monetary policy report figure data, February 2015, on the December 2008 decision; Federal Reserve Bank of St Louis on the three rounds of asset purchases; Isabel Schnabel, ECB, \"Back to normal? Balance sheet size and interest rate control\", 27 March 2023.</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Sources: Federal Reserve Board monetary policy report figure data, February 2015, on the December 2008 decision; Federal Reserve Bank of St Louis on the three rounds of asset purchases; Isabel Schnabel, ECB, \"Back to normal? Balance sheet size and interest rate control\", 27 March 2023.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Sources: Federal Reserve Board monetary policy report figure data, February 2015, on the December 2008 decision; Federal Reserve Bank of St Louis on the three rounds of asset purchases; Isabel Schnabel, ECB, \"Back to normal? Balance sheet size and interest rate control\", 27 March 2023.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"819\" b=\"0\" i=\"1\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "23",
+      "name": "TextBox 22",
+      "geometry": {
+        "x_emu": 11430000,
+        "y_emu": 6510528,
+        "width_emu": 594360,
+        "height_emu": 292608,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"11430000\" y=\"6510528\"/><a:ext cx=\"594360\" cy=\"292608\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"r\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1000\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>13</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "13",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"r\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "13",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1000\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    }
+  ],
+  "fonts": {
+    "typefaces": [
+      "Calibri",
+      "Georgia"
+    ],
+    "sizes_hundredth_pt": [
+      "1000",
+      "1100",
+      "1260",
+      "1900",
+      "2300",
+      "819",
+      "960"
+    ]
+  },
+  "colors": {
+    "srgb": [
+      "0E2A47",
+      "181E28",
+      "5C6774",
+      "B08D57",
+      "E4E7EB",
+      "F6F6F4"
+    ],
+    "scheme": [
+      "accent1",
+      "lt1"
+    ]
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": null,
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide13.xml.rels",
+      "source_part": "ppt/slides/slide13.xml",
+      "id": "rId2",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+      "target": "../media/image11.jpg",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/media/image11.jpg",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide13.xml.rels",
+      "source_part": "ppt/slides/slide13.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "c66e0ca7a0ad53cf5df858973c81844a66de996f90d3f52e6c7ec4d5c215e91a"
+}

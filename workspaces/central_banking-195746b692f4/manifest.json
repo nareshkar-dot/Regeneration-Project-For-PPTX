@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "engine": "pptx-reverse-engineering-engine",
+  "source": {
+    "filename": "central_banking.pptx",
+    "stored_path": "input/original.pptx",
+    "sha256": "195746b692f4308aa448e00d2c86f2b8fee57c49bc094226547e758db1561a08"
+  },
+  "workspace": ".",
+  "extraction": {
+    "slide_count": 27,
+    "slide_size": {
+      "width_emu": 12192000,
+      "height_emu": 6858000,
+      "width_inches": 13.333333333333334,
+      "height_inches": 7.5,
+      "aspect_ratio": 1.77777778,
+      "type": null
+    },
+    "package_part_count": 108,
+    "media_count": 19,
+    "relationship_count": 107,
+    "missing_internal_relationships": 0,
+    "feature_counts": {
+      "slides": 27,
+      "masters": 1,
+      "layouts": 11,
+      "themes": 1,
+      "media_parts": 19,
+      "chart_parts": 0,
+      "tables": 0,
+      "graphic_frames": 0,
+      "smartart_parts": 0,
+      "ole_parts": 0,
+      "embedding_parts": 0,
+      "embedded_workbook_parts": 0,
+      "notes_slides": 0,
+      "external_relationships": 0,
+      "animation_slides": 0,
+      "transition_slides": 0,
+      "embedded_fonts": 0,
+      "custom_xml_parts": 0,
+      "activex_parts": 0,
+      "vba_parts": 0,
+      "three_d_markup_present": true,
+      "ink_markup_present": false
+    }
+  },
+  "generation": {
+    "generated_slide_modules": 27,
+    "source_project": ".",
+    "engine_copy": "src/pptx_engine",
+    "build": {
+      "status": "passed",
+      "output": "output/recreated.pptx",
+      "sha256": "195746b692f4308aa448e00d2c86f2b8fee57c49bc094226547e758db1561a08",
+      "byte_identical_to_input": true,
+      "strategy": "exact OOXML package preservation; no unsupported parts are reserialized"
+    }
+  },
+  "validation": {
+    "status": "passed",
+    "report": "output/validation/index.html",
+    "metrics": "output/validation/metrics.json",
+    "slide_count": 27,
+    "pixel_identical_pages": 27,
+    "ssim_mean": 1.0,
+    "package_byte_identical": true
+  }
+}

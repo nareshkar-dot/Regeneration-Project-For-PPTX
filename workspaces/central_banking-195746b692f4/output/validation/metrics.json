@@ -1,0 +1,2339 @@
+{
+  "summary": {
+    "passed": true,
+    "slide_count": 27,
+    "slide_order_matches": true,
+    "package_parts_source": 108,
+    "package_parts_matched": 108,
+    "package_sha256_source": "195746b692f4308aa448e00d2c86f2b8fee57c49bc094226547e758db1561a08",
+    "package_sha256_recreated": "195746b692f4308aa448e00d2c86f2b8fee57c49bc094226547e758db1561a08",
+    "package_byte_identical": true,
+    "ssim_mean": 1.0,
+    "ssim_min": 1.0,
+    "pixel_identical_pages": 27,
+    "structurally_identical_pages": 27,
+    "missing_relationship_targets": 0,
+    "source_page_count": 27,
+    "recreated_page_count": 27,
+    "native_object_counts": {
+      "connector": 0,
+      "graphicFrame": 0,
+      "group": 0,
+      "picture": 21,
+      "shape": 350
+    },
+    "font_sizes_hundredth_pt_unique": [
+      "819",
+      "930",
+      "960",
+      "1000",
+      "1050",
+      "1080",
+      "1100",
+      "1150",
+      "1220",
+      "1240",
+      "1260",
+      "1300",
+      "1350",
+      "1400",
+      "1500",
+      "1600",
+      "1700",
+      "1900",
+      "2300",
+      "2600",
+      "2700",
+      "2800",
+      "3000",
+      "3800",
+      "4400",
+      "6600"
+    ],
+    "renderer": {
+      "name": "LibreOffice",
+      "rasterizer": "Poppler pdftoppm",
+      "dpi": 96,
+      "opencv_version": "5.1.0",
+      "scikit_image_version": "0.26.0",
+      "numpy_version": "2.5.5"
+    }
+  },
+  "package_comparison": {
+    "source_sha256": "195746b692f4308aa448e00d2c86f2b8fee57c49bc094226547e758db1561a08",
+    "recreated_sha256": "195746b692f4308aa448e00d2c86f2b8fee57c49bc094226547e758db1561a08",
+    "package_sha256_identical": true,
+    "part_count_source": 108,
+    "part_count_recreated": 108,
+    "missing_parts": [],
+    "extra_parts": [],
+    "changed_parts": [],
+    "all_parts_byte_identical": true
+  },
+  "relationship_integrity": {
+    "source": {
+      "relationship_parts_checked": 41,
+      "missing_targets": [],
+      "external_relationship_count": 0,
+      "ole_object_relationship_count": 0,
+      "passed": true
+    },
+    "recreated": {
+      "relationship_parts_checked": 41,
+      "missing_targets": [],
+      "external_relationship_count": 0,
+      "ole_object_relationship_count": 0,
+      "passed": true
+    }
+  },
+  "structural_editability": {
+    "native_objects_detected": {
+      "connector": 0,
+      "graphicFrame": 0,
+      "group": 0,
+      "picture": 21,
+      "shape": 350
+    },
+    "editable_text_nodes": 298,
+    "picture_crops_and_transforms_compared": 21,
+    "tables": 0,
+    "chart_parts": 0,
+    "all_package_parts_match": true,
+    "all_slide_object_signatures_match": true
+  },
+  "source": {
+    "filename": "original.pptx",
+    "sha256": "195746b692f4308aa448e00d2c86f2b8fee57c49bc094226547e758db1561a08"
+  },
+  "recreated": {
+    "filename": "recreated.pptx",
+    "sha256": "195746b692f4308aa448e00d2c86f2b8fee57c49bc094226547e758db1561a08"
+  },
+  "feature_inventory": {
+    "counts": {
+      "slide_count": 27,
+      "chart_parts": 0,
+      "tables": 0,
+      "smartart_parts": 0,
+      "media_parts": 19,
+      "ole_object_relationships": 0,
+      "embedding_parts": 0,
+      "embedded_workbook_parts": 0,
+      "notes_slide_parts": 0,
+      "master_parts": 1,
+      "layout_parts": 11,
+      "theme_parts": 1,
+      "animation_slides": 0,
+      "transition_slides": 0,
+      "external_relationships": 0,
+      "custom_xml_parts": 0,
+      "activex_parts": 0,
+      "embedded_font_parts": 0
+    },
+    "features": [
+      {
+        "feature": "slide_count",
+        "count": 27,
+        "detected": true,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "chart_parts",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "tables",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "smartart_parts",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "media_parts",
+        "count": 19,
+        "detected": true,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "ole_object_relationships",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "embedding_parts",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "embedded_workbook_parts",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "notes_slide_parts",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "master_parts",
+        "count": 1,
+        "detected": true,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "layout_parts",
+        "count": 11,
+        "detected": true,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "theme_parts",
+        "count": 1,
+        "detected": true,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "animation_slides",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "transition_slides",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "external_relationships",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "custom_xml_parts",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "activex_parts",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      },
+      {
+        "feature": "embedded_font_parts",
+        "count": 0,
+        "detected": false,
+        "preservation": "Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships."
+      }
+    ],
+    "relationship_integrity": {
+      "relationship_parts_checked": 41,
+      "missing_targets": [],
+      "external_relationship_count": 0,
+      "ole_object_relationship_count": 0,
+      "passed": true
+    }
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "original_render": "renders/original/slide_001.png",
+      "recreated_render": "renders/recreated/slide_001.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_001_difference.png"
+      },
+      "structural": {
+        "slide": 1,
+        "source_part": "ppt/slides/slide1.xml",
+        "recreated_part": "ppt/slides/slide1.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 6
+        },
+        "text_node_count": 6,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 1",
+            "id": "2",
+            "x_emu": 0,
+            "y_emu": 0,
+            "cx_emu": 12191695,
+            "cy_emu": 6858000,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "l": "3375",
+              "r": "3375"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "1050",
+          "1300",
+          "1700",
+          "4400"
+        ],
+        "color_value_count": 17,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 2,
+      "original_render": "renders/original/slide_002.png",
+      "recreated_render": "renders/recreated/slide_002.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_002_difference.png"
+      },
+      "structural": {
+        "slide": 2,
+        "source_part": "ppt/slides/slide2.xml",
+        "recreated_part": "ppt/slides/slide2.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 0,
+          "shape": 27
+        },
+        "text_node_count": 20,
+        "image_count": 0,
+        "crop_data": [],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "1000",
+          "1050",
+          "1150",
+          "1500",
+          "1700",
+          "2600",
+          "2700"
+        ],
+        "color_value_count": 60,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 3,
+      "original_render": "renders/original/slide_003.png",
+      "recreated_render": "renders/recreated/slide_003.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_003_difference.png"
+      },
+      "structural": {
+        "slide": 3,
+        "source_part": "ppt/slides/slide3.xml",
+        "recreated_part": "ppt/slides/slide3.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 5
+        },
+        "text_node_count": 3,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 1",
+            "id": "2",
+            "x_emu": 0,
+            "y_emu": 0,
+            "cx_emu": 12191695,
+            "cy_emu": 6858000,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "t": "6178",
+              "b": "6178"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "1600",
+          "3800",
+          "6600"
+        ],
+        "color_value_count": 14,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 4,
+      "original_render": "renders/original/slide_004.png",
+      "recreated_render": "renders/recreated/slide_004.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_004_difference.png"
+      },
+      "structural": {
+        "slide": 4,
+        "source_part": "ppt/slides/slide4.xml",
+        "recreated_part": "ppt/slides/slide4.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 21
+        },
+        "text_node_count": 16,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 8031175,
+            "y_emu": 1078992,
+            "cx_emu": 4160520,
+            "cy_emu": 5779008,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "l": "30038",
+              "r": "30038"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "960",
+          "1000",
+          "1100",
+          "1260",
+          "1900",
+          "2300"
+        ],
+        "color_value_count": 66,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 5,
+      "original_render": "renders/original/slide_005.png",
+      "recreated_render": "renders/recreated/slide_005.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_005_difference.png"
+      },
+      "structural": {
+        "slide": 5,
+        "source_part": "ppt/slides/slide5.xml",
+        "recreated_part": "ppt/slides/slide5.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 0,
+          "shape": 13
+        },
+        "text_node_count": 22,
+        "image_count": 0,
+        "crop_data": [],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "1000",
+          "1100",
+          "1220",
+          "1500",
+          "2300"
+        ],
+        "color_value_count": 47,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 6,
+      "original_render": "renders/original/slide_006.png",
+      "recreated_render": "renders/recreated/slide_006.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_006_difference.png"
+      },
+      "structural": {
+        "slide": 6,
+        "source_part": "ppt/slides/slide6.xml",
+        "recreated_part": "ppt/slides/slide6.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 21
+        },
+        "text_node_count": 16,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 0,
+            "y_emu": 1078992,
+            "cx_emu": 4160520,
+            "cy_emu": 5779008,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "l": "22904",
+              "r": "22904"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "960",
+          "1000",
+          "1100",
+          "1260",
+          "1900",
+          "2300"
+        ],
+        "color_value_count": 66,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 7,
+      "original_render": "renders/original/slide_007.png",
+      "recreated_render": "renders/recreated/slide_007.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_007_difference.png"
+      },
+      "structural": {
+        "slide": 7,
+        "source_part": "ppt/slides/slide7.xml",
+        "recreated_part": "ppt/slides/slide7.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 0,
+          "shape": 32
+        },
+        "text_node_count": 17,
+        "image_count": 0,
+        "crop_data": [],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "1000",
+          "1100",
+          "1300",
+          "2300",
+          "3000"
+        ],
+        "color_value_count": 92,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 8,
+      "original_render": "renders/original/slide_008.png",
+      "recreated_render": "renders/recreated/slide_008.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_008_difference.png"
+      },
+      "structural": {
+        "slide": 8,
+        "source_part": "ppt/slides/slide8.xml",
+        "recreated_part": "ppt/slides/slide8.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 5
+        },
+        "text_node_count": 3,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 1",
+            "id": "2",
+            "x_emu": 0,
+            "y_emu": 0,
+            "cx_emu": 12191695,
+            "cy_emu": 6858000,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "t": "459",
+              "b": "459"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "1600",
+          "3800",
+          "6600"
+        ],
+        "color_value_count": 14,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 9,
+      "original_render": "renders/original/slide_009.png",
+      "recreated_render": "renders/recreated/slide_009.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_009_difference.png"
+      },
+      "structural": {
+        "slide": 9,
+        "source_part": "ppt/slides/slide9.xml",
+        "recreated_part": "ppt/slides/slide9.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 21
+        },
+        "text_node_count": 16,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 8031175,
+            "y_emu": 1078992,
+            "cx_emu": 4160520,
+            "cy_emu": 5779008,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "l": "23002",
+              "r": "23002"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "960",
+          "1000",
+          "1100",
+          "1260",
+          "1900",
+          "2300"
+        ],
+        "color_value_count": 66,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 10,
+      "original_render": "renders/original/slide_010.png",
+      "recreated_render": "renders/recreated/slide_010.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_010_difference.png"
+      },
+      "structural": {
+        "slide": 10,
+        "source_part": "ppt/slides/slide10.xml",
+        "recreated_part": "ppt/slides/slide10.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 8
+        },
+        "text_node_count": 5,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 2172393,
+            "y_emu": 1234440,
+            "cx_emu": 7816734,
+            "cy_emu": 4160519,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {}
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "1000",
+          "1100",
+          "1260",
+          "2300"
+        ],
+        "color_value_count": 20,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 11,
+      "original_render": "renders/original/slide_011.png",
+      "recreated_render": "renders/recreated/slide_011.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_011_difference.png"
+      },
+      "structural": {
+        "slide": 11,
+        "source_part": "ppt/slides/slide11.xml",
+        "recreated_part": "ppt/slides/slide11.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 2,
+          "shape": 11
+        },
+        "text_node_count": 12,
+        "image_count": 2,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 502920,
+            "y_emu": 1325880,
+            "cx_emu": 3246120,
+            "cy_emu": 2331720,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "l": "3616",
+              "r": "3616"
+            }
+          },
+          {
+            "name": "Picture 8",
+            "id": "9",
+            "x_emu": 3977640,
+            "y_emu": 1325880,
+            "cx_emu": 3246120,
+            "cy_emu": 2331720,
+            "rotation": null,
+            "embed_relationship": "rId3",
+            "linked_relationship": null,
+            "crop": {
+              "l": "5514",
+              "r": "5514"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "930",
+          "1000",
+          "1100",
+          "1220",
+          "2300"
+        ],
+        "color_value_count": 32,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 12,
+      "original_render": "renders/original/slide_012.png",
+      "recreated_render": "renders/recreated/slide_012.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_012_difference.png"
+      },
+      "structural": {
+        "slide": 12,
+        "source_part": "ppt/slides/slide12.xml",
+        "recreated_part": "ppt/slides/slide12.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 9
+        },
+        "text_node_count": 8,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 457200,
+            "y_emu": 1307592,
+            "cx_emu": 7223760,
+            "cy_emu": 3786648,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {}
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "1000",
+          "1100",
+          "1240",
+          "2300"
+        ],
+        "color_value_count": 31,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 13,
+      "original_render": "renders/original/slide_013.png",
+      "recreated_render": "renders/recreated/slide_013.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_013_difference.png"
+      },
+      "structural": {
+        "slide": 13,
+        "source_part": "ppt/slides/slide13.xml",
+        "recreated_part": "ppt/slides/slide13.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 21
+        },
+        "text_node_count": 16,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 0,
+            "y_emu": 1078992,
+            "cx_emu": 4160520,
+            "cy_emu": 5779008,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "l": "23002",
+              "r": "23002"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "960",
+          "1000",
+          "1100",
+          "1260",
+          "1900",
+          "2300"
+        ],
+        "color_value_count": 66,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 14,
+      "original_render": "renders/original/slide_014.png",
+      "recreated_render": "renders/recreated/slide_014.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_014_difference.png"
+      },
+      "structural": {
+        "slide": 14,
+        "source_part": "ppt/slides/slide14.xml",
+        "recreated_part": "ppt/slides/slide14.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 5
+        },
+        "text_node_count": 3,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 1",
+            "id": "2",
+            "x_emu": 0,
+            "y_emu": 0,
+            "cx_emu": 12191695,
+            "cy_emu": 6858000,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "t": "12476",
+              "b": "12476"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "1600",
+          "3800",
+          "6600"
+        ],
+        "color_value_count": 14,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 15,
+      "original_render": "renders/original/slide_015.png",
+      "recreated_render": "renders/recreated/slide_015.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_015_difference.png"
+      },
+      "structural": {
+        "slide": 15,
+        "source_part": "ppt/slides/slide15.xml",
+        "recreated_part": "ppt/slides/slide15.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 8
+        },
+        "text_node_count": 5,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 2245281,
+            "y_emu": 1234440,
+            "cx_emu": 7670958,
+            "cy_emu": 4160519,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {}
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "1000",
+          "1100",
+          "1260",
+          "2300"
+        ],
+        "color_value_count": 20,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 16,
+      "original_render": "renders/original/slide_016.png",
+      "recreated_render": "renders/recreated/slide_016.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_016_difference.png"
+      },
+      "structural": {
+        "slide": 16,
+        "source_part": "ppt/slides/slide16.xml",
+        "recreated_part": "ppt/slides/slide16.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 21
+        },
+        "text_node_count": 16,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 8031175,
+            "y_emu": 1078992,
+            "cx_emu": 4160520,
+            "cy_emu": 5779008,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "l": "29793",
+              "r": "29793"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "960",
+          "1000",
+          "1100",
+          "1260",
+          "1900",
+          "2300"
+        ],
+        "color_value_count": 66,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 17,
+      "original_render": "renders/original/slide_017.png",
+      "recreated_render": "renders/recreated/slide_017.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_017_difference.png"
+      },
+      "structural": {
+        "slide": 17,
+        "source_part": "ppt/slides/slide17.xml",
+        "recreated_part": "ppt/slides/slide17.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 9
+        },
+        "text_node_count": 7,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 457200,
+            "y_emu": 1307592,
+            "cx_emu": 7223760,
+            "cy_emu": 3792474,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {}
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "1000",
+          "1100",
+          "1240",
+          "2300"
+        ],
+        "color_value_count": 29,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 18,
+      "original_render": "renders/original/slide_018.png",
+      "recreated_render": "renders/recreated/slide_018.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_018_difference.png"
+      },
+      "structural": {
+        "slide": 18,
+        "source_part": "ppt/slides/slide18.xml",
+        "recreated_part": "ppt/slides/slide18.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 8
+        },
+        "text_node_count": 5,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 2240280,
+            "y_emu": 1234440,
+            "cx_emu": 7680960,
+            "cy_emu": 4160520,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {}
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "1000",
+          "1100",
+          "1260",
+          "2300"
+        ],
+        "color_value_count": 20,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 19,
+      "original_render": "renders/original/slide_019.png",
+      "recreated_render": "renders/recreated/slide_019.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_019_difference.png"
+      },
+      "structural": {
+        "slide": 19,
+        "source_part": "ppt/slides/slide19.xml",
+        "recreated_part": "ppt/slides/slide19.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 0,
+          "shape": 13
+        },
+        "text_node_count": 22,
+        "image_count": 0,
+        "crop_data": [],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "1000",
+          "1100",
+          "1220",
+          "1500",
+          "2300"
+        ],
+        "color_value_count": 47,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 20,
+      "original_render": "renders/original/slide_020.png",
+      "recreated_render": "renders/recreated/slide_020.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_020_difference.png"
+      },
+      "structural": {
+        "slide": 20,
+        "source_part": "ppt/slides/slide20.xml",
+        "recreated_part": "ppt/slides/slide20.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 5
+        },
+        "text_node_count": 3,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 1",
+            "id": "2",
+            "x_emu": 0,
+            "y_emu": 0,
+            "cx_emu": 12191695,
+            "cy_emu": 6858000,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "t": "12499",
+              "b": "12499"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "1600",
+          "3800",
+          "6600"
+        ],
+        "color_value_count": 14,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 21,
+      "original_render": "renders/original/slide_021.png",
+      "recreated_render": "renders/recreated/slide_021.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_021_difference.png"
+      },
+      "structural": {
+        "slide": 21,
+        "source_part": "ppt/slides/slide21.xml",
+        "recreated_part": "ppt/slides/slide21.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 21
+        },
+        "text_node_count": 16,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 0,
+            "y_emu": 1078992,
+            "cx_emu": 4160520,
+            "cy_emu": 5779008,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "l": "26897",
+              "r": "26897"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "960",
+          "1000",
+          "1100",
+          "1260",
+          "1900",
+          "2300"
+        ],
+        "color_value_count": 66,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 22,
+      "original_render": "renders/original/slide_022.png",
+      "recreated_render": "renders/recreated/slide_022.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_022_difference.png"
+      },
+      "structural": {
+        "slide": 22,
+        "source_part": "ppt/slides/slide22.xml",
+        "recreated_part": "ppt/slides/slide22.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 0,
+          "shape": 13
+        },
+        "text_node_count": 22,
+        "image_count": 0,
+        "crop_data": [],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "1000",
+          "1100",
+          "1220",
+          "1500",
+          "2300"
+        ],
+        "color_value_count": 47,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 23,
+      "original_render": "renders/original/slide_023.png",
+      "recreated_render": "renders/recreated/slide_023.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_023_difference.png"
+      },
+      "structural": {
+        "slide": 23,
+        "source_part": "ppt/slides/slide23.xml",
+        "recreated_part": "ppt/slides/slide23.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 6
+        },
+        "text_node_count": 4,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 1",
+            "id": "2",
+            "x_emu": 0,
+            "y_emu": 0,
+            "cx_emu": 12191695,
+            "cy_emu": 6858000,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "t": "12408",
+              "b": "12408"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "1000",
+          "1350",
+          "2600"
+        ],
+        "color_value_count": 15,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 24,
+      "original_render": "renders/original/slide_024.png",
+      "recreated_render": "renders/recreated/slide_024.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_024_difference.png"
+      },
+      "structural": {
+        "slide": 24,
+        "source_part": "ppt/slides/slide24.xml",
+        "recreated_part": "ppt/slides/slide24.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 0,
+          "shape": 5
+        },
+        "text_node_count": 3,
+        "image_count": 0,
+        "crop_data": [],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "1600",
+          "3800",
+          "6600"
+        ],
+        "color_value_count": 13,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 25,
+      "original_render": "renders/original/slide_025.png",
+      "recreated_render": "renders/recreated/slide_025.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_025_difference.png"
+      },
+      "structural": {
+        "slide": 25,
+        "source_part": "ppt/slides/slide25.xml",
+        "recreated_part": "ppt/slides/slide25.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 8
+        },
+        "text_node_count": 5,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 2118360,
+            "y_emu": 1234440,
+            "cx_emu": 7924800,
+            "cy_emu": 4160520,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {}
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "1000",
+          "1100",
+          "1260",
+          "2300"
+        ],
+        "color_value_count": 20,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 26,
+      "original_render": "renders/original/slide_026.png",
+      "recreated_render": "renders/recreated/slide_026.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_026_difference.png"
+      },
+      "structural": {
+        "slide": 26,
+        "source_part": "ppt/slides/slide26.xml",
+        "recreated_part": "ppt/slides/slide26.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 1,
+          "shape": 21
+        },
+        "text_node_count": 16,
+        "image_count": 1,
+        "crop_data": [
+          {
+            "name": "Picture 6",
+            "id": "7",
+            "x_emu": 8031175,
+            "y_emu": 1078992,
+            "cx_emu": 4160520,
+            "cy_emu": 5779008,
+            "rotation": null,
+            "embed_relationship": "rId2",
+            "linked_relationship": null,
+            "crop": {
+              "l": "26995",
+              "r": "26995"
+            }
+          }
+        ],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "819",
+          "960",
+          "1000",
+          "1100",
+          "1260",
+          "1900",
+          "2300"
+        ],
+        "color_value_count": 66,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    },
+    {
+      "slide": 27,
+      "original_render": "renders/original/slide_027.png",
+      "recreated_render": "renders/recreated/slide_027.png",
+      "visual": {
+        "dimensions_match": true,
+        "original_dimensions_px": [
+          1281,
+          720
+        ],
+        "recreated_dimensions_px": [
+          1281,
+          720
+        ],
+        "ssim": 1.0,
+        "mean_absolute_error_0_255": 0.0,
+        "changed_pixel_count": 0,
+        "changed_pixel_fraction": 0.0,
+        "pixel_identical": true,
+        "difference_heatmap": "heatmaps/slide_027_difference.png"
+      },
+      "structural": {
+        "slide": 27,
+        "source_part": "ppt/slides/slide27.xml",
+        "recreated_part": "ppt/slides/slide27.xml",
+        "checks": {
+          "object_positions_dimensions_rotation": true,
+          "text_content_and_run_formatting": true,
+          "font_families_sizes_weights": true,
+          "colors_fills_lines_and_geometry": true,
+          "image_placement_and_crop": true,
+          "object_types_and_counts": true,
+          "tables_animations_transitions": true,
+          "slide_relationships": true
+        },
+        "all_structural_checks_passed": true,
+        "object_counts": {
+          "connector": 0,
+          "graphicFrame": 0,
+          "group": 0,
+          "picture": 0,
+          "shape": 7
+        },
+        "text_node_count": 11,
+        "image_count": 0,
+        "crop_data": [],
+        "font_families": [
+          "Calibri",
+          "Georgia"
+        ],
+        "font_size_hundredth_pt_values": [
+          "1000",
+          "1080",
+          "1400",
+          "2800"
+        ],
+        "color_value_count": 26,
+        "detected_issues": [],
+        "correction_status": "No correction needed; source OOXML structures match exactly"
+      },
+      "detected_issues": [],
+      "correction_status": "No correction needed; exact source-package preservation produced no detectable difference.",
+      "all_checks_passed": true
+    }
+  ],
+  "limitations": [
+    "The pipeline uses exact OOXML package preservation; it does not semantically reconstruct every detected feature.",
+    "Detected charts, tables, notes, media, animations, transitions, embedded objects, or extension parts are preserved as source package components; editability is inherited from the source file.",
+    "Visual comparisons are tied to the recorded LibreOffice/Poppler renderer and settings."
+  ],
+  "correction_summary": "No differences detected; no correction needed."
+}

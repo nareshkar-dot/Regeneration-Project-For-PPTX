@@ -1,0 +1,12 @@
+test_extraction_command_runs_from_outside_project_directory (test_main_cli.MainCliTests.test_extraction_command_runs_from_outside_project_directory) ... ok
+test_help_lists_all_documented_commands (test_main_cli.MainCliTests.test_help_lists_all_documented_commands) ... ok
+test_every_slide_has_a_module_and_matching_metadata (test_source_project.SourceProjectTests.test_every_slide_has_a_module_and_matching_metadata) ... ok
+test_phase_four_deck_passed_package_and_render_validation (test_source_project.SourceProjectTests.test_phase_four_deck_passed_package_and_render_validation) ... ok
+test_reusable_native_constructors_are_present_and_parse (test_source_project.SourceProjectTests.test_reusable_native_constructors_are_present_and_parse) ... ok
+test_slide_dimensions_and_order_are_retained_in_metadata (test_source_project.SourceProjectTests.test_slide_dimensions_and_order_are_retained_in_metadata) ... ok
+test_source_deck_and_media_are_bundled_and_verified (test_source_project.SourceProjectTests.test_source_deck_and_media_are_bundled_and_verified) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.583s
+
+OK

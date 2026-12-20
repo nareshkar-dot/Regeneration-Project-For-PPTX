@@ -1,0 +1,346 @@
+{
+  "slide_number": 15,
+  "package_part": "ppt/slides/slide15.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout7.xml",
+  "object_counts": {
+    "shape": 8,
+    "picture": 1,
+    "graphicFrame": 0,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 9,
+  "text_node_count": 5,
+  "text_content": [
+    "SECTION 03",
+    "Three central banks aim at 2 percent, and in 2022 all three were far away",
+    "This is the gap that produced the fastest tightening cycle in four decades. US CPI inflation peaked at 9.1 percent in June 2022, a forty year high. Euro area HICP inflation reached an all time high of 10.6 percent that October, and UK CPI inflation hit 11.1 percent in the same month, which the Office for National Statistics puts at the highest rate since 1981. Against a 2 percent target these are not overshoots, they are multiples.",
+    "Sources: CBS News on the US CPI peak; Eurostat based euro area HICP series; UK Parliament Commons Library briefings CBP 11102 and CBP 11231 citing ONS estimates.",
+    "15"
+  ],
+  "objects": [
+    {
+      "kind": "shape",
+      "object_id": "2",
+      "name": "Rectangle 1",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 0,
+        "width_emu": 12191695,
+        "height_emu": 6858000,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"12191695\" cy=\"6858000\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "3",
+      "name": "Rectangle 2",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 0,
+        "width_emu": 12191695,
+        "height_emu": 1078992,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"12191695\" cy=\"1078992\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"0E2A47\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "4",
+      "name": "Rectangle 3",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 1078992,
+        "width_emu": 12191695,
+        "height_emu": 38100,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"1078992\"/><a:ext cx=\"12191695\" cy=\"38100\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "5",
+      "name": "TextBox 4",
+      "geometry": {
+        "x_emu": 502920,
+        "y_emu": 164592,
+        "width_emu": 3657600,
+        "height_emu": 274320,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"502920\" y=\"164592\"/><a:ext cx=\"3657600\" cy=\"274320\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1100\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>SECTION 03</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "SECTION 03",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "SECTION 03",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1100\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "6",
+      "name": "TextBox 5",
+      "geometry": {
+        "x_emu": 502920,
+        "y_emu": 420624,
+        "width_emu": 10881360,
+        "height_emu": 603504,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"502920\" y=\"420624\"/><a:ext cx=\"10881360\" cy=\"603504\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"2300\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr><a:t>Three central banks aim at 2 percent, and in 2022 all three were far away</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Three central banks aim at 2 percent, and in 2022 all three were far away",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Three central banks aim at 2 percent, and in 2022 all three were far away",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"2300\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "picture",
+      "object_id": "7",
+      "name": "Picture 6",
+      "geometry": {
+        "x_emu": 2245281,
+        "y_emu": 1234440,
+        "width_emu": 7670958,
+        "height_emu": 4160519,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"2245281\" y=\"1234440\"/><a:ext cx=\"7670958\" cy=\"4160519\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": {
+        "embed_relationship": "rId2",
+        "linked_relationship": null,
+        "crop": {}
+      },
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "8",
+      "name": "TextBox 7",
+      "geometry": {
+        "x_emu": 640080,
+        "y_emu": 5522975,
+        "width_emu": 10881360,
+        "height_emu": 1051560,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"640080\" y=\"5522975\"/><a:ext cx=\"10881360\" cy=\"1051560\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"118000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1260\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"181E28\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>This is the gap that produced the fastest tightening cycle in four decades. US CPI inflation peaked at 9.1 percent in June 2022, a forty year high. Euro area HICP inflation reached an all time high of 10.6 percent that October, and UK CPI inflation hit 11.1 percent in the same month, which the Office for National Statistics puts at the highest rate since 1981. Against a 2 percent target these are not overshoots, they are multiples.</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "This is the gap that produced the fastest tightening cycle in four decades. US CPI inflation peaked at 9.1 percent in June 2022, a forty year high. Euro area HICP inflation reached an all time high of 10.6 percent that October, and UK CPI inflation hit 11.1 percent in the same month, which the Office for National Statistics puts at the highest rate since 1981. Against a 2 percent target these are not overshoots, they are multiples.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"118000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "This is the gap that produced the fastest tightening cycle in four decades. US CPI inflation peaked at 9.1 percent in June 2022, a forty year high. Euro area HICP inflation reached an all time high of 10.6 percent that October, and UK CPI inflation hit 11.1 percent in the same month, which the Office for National Statistics puts at the highest rate since 1981. Against a 2 percent target these are not overshoots, they are multiples.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1260\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"181E28\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "9",
+      "name": "TextBox 8",
+      "geometry": {
+        "x_emu": 502920,
+        "y_emu": 6528816,
+        "width_emu": 9692640,
+        "height_emu": 292608,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"502920\" y=\"6528816\"/><a:ext cx=\"9692640\" cy=\"292608\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"819\" b=\"0\" i=\"1\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>Sources: CBS News on the US CPI peak; Eurostat based euro area HICP series; UK Parliament Commons Library briefings CBP 11102 and CBP 11231 citing ONS estimates.</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Sources: CBS News on the US CPI peak; Eurostat based euro area HICP series; UK Parliament Commons Library briefings CBP 11102 and CBP 11231 citing ONS estimates.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Sources: CBS News on the US CPI peak; Eurostat based euro area HICP series; UK Parliament Commons Library briefings CBP 11102 and CBP 11231 citing ONS estimates.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"819\" b=\"0\" i=\"1\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "10",
+      "name": "TextBox 9",
+      "geometry": {
+        "x_emu": 11430000,
+        "y_emu": 6510528,
+        "width_emu": 594360,
+        "height_emu": 292608,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"11430000\" y=\"6510528\"/><a:ext cx=\"594360\" cy=\"292608\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"r\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1000\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>15</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "15",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"r\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "15",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1000\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"5C6774\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    }
+  ],
+  "fonts": {
+    "typefaces": [
+      "Calibri",
+      "Georgia"
+    ],
+    "sizes_hundredth_pt": [
+      "1000",
+      "1100",
+      "1260",
+      "2300",
+      "819"
+    ]
+  },
+  "colors": {
+    "srgb": [
+      "0E2A47",
+      "181E28",
+      "5C6774",
+      "B08D57",
+      "F6F6F4"
+    ],
+    "scheme": [
+      "accent1",
+      "lt1"
+    ]
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": null,
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide15.xml.rels",
+      "source_part": "ppt/slides/slide15.xml",
+      "id": "rId2",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+      "target": "../media/image13.png",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/media/image13.png",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide15.xml.rels",
+      "source_part": "ppt/slides/slide15.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "38d05dae0a3b877073cdb7f1a9e9b882b71ca0acb4b2f774df458153d328dbc2"
+}

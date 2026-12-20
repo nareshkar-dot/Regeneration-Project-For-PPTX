@@ -1,0 +1,33 @@
+{
+  "media_count": 4,
+  "media": [
+    {
+      "package_part": "ppt/media/image1.jpeg",
+      "output_path": "data/assets/media/image1.jpeg",
+      "size_bytes": 130954,
+      "sha256": "0dc4fffb486bd325c0b0e77ab3afc8dc736bc2daf53d295e67fb68217132552e",
+      "byte_identical_to_package_part": true
+    },
+    {
+      "package_part": "ppt/media/image2.jpeg",
+      "output_path": "data/assets/media/image2.jpeg",
+      "size_bytes": 27871,
+      "sha256": "2952b287a17f9871ba271d56b53f791b1281cebd2527a17aa3175d20d519ba56",
+      "byte_identical_to_package_part": true
+    },
+    {
+      "package_part": "ppt/media/image3.tmp",
+      "output_path": "data/assets/media/image3.tmp",
+      "size_bytes": 123718,
+      "sha256": "bc22f2caa942019765e903461607c623176d0d776afeebe3ce85c4f6608e6828",
+      "byte_identical_to_package_part": true
+    },
+    {
+      "package_part": "ppt/media/image4.jpeg",
+      "output_path": "data/assets/media/image4.jpeg",
+      "size_bytes": 369337,
+      "sha256": "6cdaa9f6bd8447b718ea6cef065003c67e404da653523391f81d32c881bae29f",
+      "byte_identical_to_package_part": true
+    }
+  ]
+}

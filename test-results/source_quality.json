@@ -1,0 +1,271 @@
+{
+  "passed": true,
+  "pptx_generated": false,
+  "slide_count": 27,
+  "slide_modules_verified": 27,
+  "objects_documented": 371,
+  "media_assets_verified": 19,
+  "source_package": {
+    "sha256": "195746b692f4308aa448e00d2c86f2b8fee57c49bc094226547e758db1561a08",
+    "member_count": 108,
+    "zip_integrity": true
+  },
+  "extractor_validation_passed": true,
+  "checks": {
+    "slide_metadata_complete": true,
+    "slide_modules_complete": true,
+    "original_slide_parts_present": true,
+    "original_relationship_parts_present": true,
+    "media_hashes_match": true,
+    "source_package_hash_matches_manifest": true,
+    "source_package_zip_integrity": true,
+    "phase2_validation_passed": true,
+    "pptx_generation_skipped_by_design": true
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "module": "pptx_regen.slides.slide_001",
+      "part": "ppt/slides/slide1.xml",
+      "relationships_part": "ppt/slides/_rels/slide1.xml.rels",
+      "object_count": 7,
+      "title_candidate": "SAMPLE TRAINING DECK  //  BUSINESS, FINANCE & ECONOMICS",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 2,
+      "module": "pptx_regen.slides.slide_002",
+      "part": "ppt/slides/slide2.xml",
+      "relationships_part": "ppt/slides/_rels/slide2.xml.rels",
+      "object_count": 27,
+      "title_candidate": "AGENDA",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 3,
+      "module": "pptx_regen.slides.slide_003",
+      "part": "ppt/slides/slide3.xml",
+      "relationships_part": "ppt/slides/_rels/slide3.xml.rels",
+      "object_count": 6,
+      "title_candidate": "THE MANDATE",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 4,
+      "module": "pptx_regen.slides.slide_004",
+      "part": "ppt/slides/slide4.xml",
+      "relationships_part": "ppt/slides/_rels/slide4.xml.rels",
+      "object_count": 22,
+      "title_candidate": "What a central bank actually does",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 5,
+      "module": "pptx_regen.slides.slide_005",
+      "part": "ppt/slides/slide5.xml",
+      "relationships_part": "ppt/slides/_rels/slide5.xml.rels",
+      "object_count": 13,
+      "title_candidate": "The four jobs, and the tool that sits behind each one",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 6,
+      "module": "pptx_regen.slides.slide_006",
+      "part": "ppt/slides/slide6.xml",
+      "relationships_part": "ppt/slides/_rels/slide6.xml.rels",
+      "object_count": 22,
+      "title_candidate": "Where the institution came from",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 7,
+      "module": "pptx_regen.slides.slide_007",
+      "part": "ppt/slides/slide7.xml",
+      "relationships_part": "ppt/slides/_rels/slide7.xml.rels",
+      "object_count": 32,
+      "title_candidate": "The system in numbers",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 8,
+      "module": "pptx_regen.slides.slide_008",
+      "part": "ppt/slides/slide8.xml",
+      "relationships_part": "ppt/slides/_rels/slide8.xml.rels",
+      "object_count": 6,
+      "title_candidate": "IN NORMAL TIMES",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 9,
+      "module": "pptx_regen.slides.slide_009",
+      "part": "ppt/slides/slide9.xml",
+      "relationships_part": "ppt/slides/_rels/slide9.xml.rels",
+      "object_count": 22,
+      "title_candidate": "Inflation targeting, and where 2 percent came from",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 10,
+      "module": "pptx_regen.slides.slide_010",
+      "part": "ppt/slides/slide10.xml",
+      "relationships_part": "ppt/slides/_rels/slide10.xml.rels",
+      "object_count": 9,
+      "title_candidate": "How one interest rate reaches the price of groceries",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 11,
+      "module": "pptx_regen.slides.slide_011",
+      "part": "ppt/slides/slide11.xml",
+      "relationships_part": "ppt/slides/_rels/slide11.xml.rels",
+      "object_count": 13,
+      "title_candidate": "Two jobs that only a central bank can do",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 12,
+      "module": "pptx_regen.slides.slide_012",
+      "part": "ppt/slides/slide12.xml",
+      "relationships_part": "ppt/slides/_rels/slide12.xml.rels",
+      "object_count": 10,
+      "title_candidate": "Supervision is the half of the job that never makes the news",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 13,
+      "module": "pptx_regen.slides.slide_013",
+      "part": "ppt/slides/slide13.xml",
+      "relationships_part": "ppt/slides/_rels/slide13.xml.rels",
+      "object_count": 22,
+      "title_candidate": "When the rate runs out of room",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 14,
+      "module": "pptx_regen.slides.slide_014",
+      "part": "ppt/slides/slide14.xml",
+      "relationships_part": "ppt/slides/_rels/slide14.xml.rels",
+      "object_count": 6,
+      "title_candidate": "THE INFLATION FIGHT",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 15,
+      "module": "pptx_regen.slides.slide_015",
+      "part": "ppt/slides/slide15.xml",
+      "relationships_part": "ppt/slides/_rels/slide15.xml.rels",
+      "object_count": 9,
+      "title_candidate": "Three central banks aim at 2 percent, and in 2022 all three were far away",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 16,
+      "module": "pptx_regen.slides.slide_016",
+      "part": "ppt/slides/slide16.xml",
+      "relationships_part": "ppt/slides/_rels/slide16.xml.rels",
+      "object_count": 22,
+      "title_candidate": "How the surge actually happened",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 17,
+      "module": "pptx_regen.slides.slide_017",
+      "part": "ppt/slides/slide17.xml",
+      "relationships_part": "ppt/slides/_rels/slide17.xml.rels",
+      "object_count": 10,
+      "title_candidate": "From near zero to 5.5 percent in sixteen months",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 18,
+      "module": "pptx_regen.slides.slide_018",
+      "part": "ppt/slides/slide18.xml",
+      "relationships_part": "ppt/slides/_rels/slide18.xml.rels",
+      "object_count": 9,
+      "title_candidate": "Same shock, three different peaks and three different starting points",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 19,
+      "module": "pptx_regen.slides.slide_019",
+      "part": "ppt/slides/slide19.xml",
+      "relationships_part": "ppt/slides/_rels/slide19.xml.rels",
+      "object_count": 13,
+      "title_candidate": "What the tightening cycle settled, and what it did not",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 20,
+      "module": "pptx_regen.slides.slide_020",
+      "part": "ppt/slides/slide20.xml",
+      "relationships_part": "ppt/slides/_rels/slide20.xml.rels",
+      "object_count": 6,
+      "title_candidate": "INDEPENDENCE",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 21,
+      "module": "pptx_regen.slides.slide_021",
+      "part": "ppt/slides/slide21.xml",
+      "relationships_part": "ppt/slides/_rels/slide21.xml.rels",
+      "object_count": 22,
+      "title_candidate": "Independence was granted, not discovered",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 22,
+      "module": "pptx_regen.slides.slide_022",
+      "part": "ppt/slides/slide22.xml",
+      "relationships_part": "ppt/slides/_rels/slide22.xml.rels",
+      "object_count": 13,
+      "title_candidate": "Why independence is under pressure, and what the evidence says about it",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 23,
+      "module": "pptx_regen.slides.slide_023",
+      "part": "ppt/slides/slide23.xml",
+      "relationships_part": "ppt/slides/_rels/slide23.xml.rels",
+      "object_count": 7,
+      "title_candidate": "\"The elected government sets the target. The independent committee chooses how to hit it. Remove either half and the arrangement stops working.\"",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 24,
+      "module": "pptx_regen.slides.slide_024",
+      "part": "ppt/slides/slide24.xml",
+      "relationships_part": "ppt/slides/_rels/slide24.xml.rels",
+      "object_count": 5,
+      "title_candidate": "WHAT COMES NEXT",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 25,
+      "module": "pptx_regen.slides.slide_025",
+      "part": "ppt/slides/slide25.xml",
+      "relationships_part": "ppt/slides/_rels/slide25.xml.rels",
+      "object_count": 9,
+      "title_candidate": "The balance sheet never went back, and that is the open question",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 26,
+      "module": "pptx_regen.slides.slide_026",
+      "part": "ppt/slides/slide26.xml",
+      "relationships_part": "ppt/slides/_rels/slide26.xml.rels",
+      "object_count": 22,
+      "title_candidate": "Digital central bank money is close, and still conditional",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    },
+    {
+      "slide": 27,
+      "module": "pptx_regen.slides.slide_027",
+      "part": "ppt/slides/slide27.xml",
+      "relationships_part": "ppt/slides/_rels/slide27.xml.rels",
+      "object_count": 7,
+      "title_candidate": "CLOSING TAKEAWAYS",
+      "preservation_strategy": "reuse original editable slide XML and relationship graph"
+    }
+  ],
+  "preservation_strategy": "Exact regeneration is source-package-first: copy the original OOXML package byte-for-byte. All source shapes, editable text, native objects, relationships, themes, layouts and unsupported parts therefore remain unchanged. Python-PPTX component helpers are available for explicit native reconstruction, but are not used by the exact-preservation path."
+}

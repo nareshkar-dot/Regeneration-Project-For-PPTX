@@ -1,0 +1,311 @@
+{
+  "slide_number": 1,
+  "package_part": "ppt/slides/slide1.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout7.xml",
+  "object_counts": {
+    "shape": 6,
+    "picture": 1,
+    "graphicFrame": 0,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 7,
+  "text_node_count": 6,
+  "text_content": [
+    "SAMPLE TRAINING DECK  //  BUSINESS, FINANCE & ECONOMICS",
+    "CENTRAL",
+    "BANKING",
+    "What these institutions do in ordinary weeks, how they fought the worst",
+    "inflation in forty years, and why their independence is being argued over again",
+    "Prepared for Datacluster Labs by InfoBayAI Limited · Sample deliverable · September 2026"
+  ],
+  "objects": [
+    {
+      "kind": "picture",
+      "object_id": "2",
+      "name": "Picture 1",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 0,
+        "width_emu": 12191695,
+        "height_emu": 6858000,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"12191695\" cy=\"6858000\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": {
+        "embed_relationship": "rId2",
+        "linked_relationship": null,
+        "crop": {
+          "l": "3375",
+          "r": "3375"
+        }
+      },
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "3",
+      "name": "Rectangle 2",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 0,
+        "width_emu": 12191695,
+        "height_emu": 6858000,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"0\"/><a:ext cx=\"12191695\" cy=\"6858000\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:gradFill rotWithShape=\"1\"><a:gsLst><a:gs pos=\"0\"><a:srgbClr val=\"0E2A47\"><a:alpha val=\"35000\"/></a:srgbClr></a:gs><a:gs pos=\"100000\"><a:srgbClr val=\"0E2A47\"><a:alpha val=\"92000\"/></a:srgbClr></a:gs></a:gsLst><a:lin ang=\"16200000\" scaled=\"0\"/></a:gradFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "4",
+      "name": "Rectangle 3",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 5806440,
+        "width_emu": 12191695,
+        "height_emu": 50800,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"5806440\"/><a:ext cx=\"12191695\" cy=\"50800\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:ln><a:noFill/></a:ln><a:effectLst/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "5",
+      "name": "TextBox 4",
+      "geometry": {
+        "x_emu": 658368,
+        "y_emu": 548640,
+        "width_emu": 8229600,
+        "height_emu": 365760,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"658368\" y=\"548640\"/><a:ext cx=\"8229600\" cy=\"365760\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1300\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>SAMPLE TRAINING DECK  //  BUSINESS, FINANCE &amp; ECONOMICS</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "SAMPLE TRAINING DECK  //  BUSINESS, FINANCE & ECONOMICS",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "SAMPLE TRAINING DECK  //  BUSINESS, FINANCE & ECONOMICS",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1300\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"B08D57\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "6",
+      "name": "TextBox 5",
+      "geometry": {
+        "x_emu": 658368,
+        "y_emu": 2194560,
+        "width_emu": 10789920,
+        "height_emu": 2011680,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"658368\" y=\"2194560\"/><a:ext cx=\"10789920\" cy=\"2011680\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"103000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"4400\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr><a:t>CENTRAL</a:t></a:r></a:p><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"103000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"4400\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr><a:t>BANKING</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "CENTRAL",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"103000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "CENTRAL",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"4400\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr>"
+            }
+          ]
+        },
+        {
+          "text": "BANKING",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"103000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "BANKING",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"4400\" b=\"1\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Georgia\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "7",
+      "name": "TextBox 6",
+      "geometry": {
+        "x_emu": 658368,
+        "y_emu": 4572000,
+        "width_emu": 10789920,
+        "height_emu": 1005840,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"658368\" y=\"4572000\"/><a:ext cx=\"10789920\" cy=\"1005840\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"115000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1700\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>What these institutions do in ordinary weeks, how they fought the worst</a:t></a:r></a:p><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"115000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1700\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>inflation in forty years, and why their independence is being argued over again</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "What these institutions do in ordinary weeks, how they fought the worst",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"115000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "What these institutions do in ordinary weeks, how they fought the worst",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1700\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        },
+        {
+          "text": "inflation in forty years, and why their independence is being argued over again",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"115000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "inflation in forty years, and why their independence is being argued over again",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1700\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "8",
+      "name": "TextBox 7",
+      "geometry": {
+        "x_emu": 658368,
+        "y_emu": 6309360,
+        "width_emu": 10515600,
+        "height_emu": 365760,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"658368\" y=\"6309360\"/><a:ext cx=\"10515600\" cy=\"365760\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\" anchor=\"t\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr><a:r><a:rPr sz=\"1050\" b=\"0\" i=\"1\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr><a:t>Prepared for Datacluster Labs by InfoBayAI Limited · Sample deliverable · September 2026</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Prepared for Datacluster Labs by InfoBayAI Limited · Sample deliverable · September 2026",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"l\"><a:lnSpc><a:spcPct val=\"100000\"/></a:lnSpc></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Prepared for Datacluster Labs by InfoBayAI Limited · Sample deliverable · September 2026",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" sz=\"1050\" b=\"0\" i=\"1\"><a:solidFill><a:srgbClr val=\"F6F6F4\"/></a:solidFill><a:latin typeface=\"Calibri\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    }
+  ],
+  "fonts": {
+    "typefaces": [
+      "Calibri",
+      "Georgia"
+    ],
+    "sizes_hundredth_pt": [
+      "1050",
+      "1300",
+      "1700",
+      "4400"
+    ]
+  },
+  "colors": {
+    "srgb": [
+      "0E2A47",
+      "B08D57",
+      "F6F6F4"
+    ],
+    "scheme": [
+      "accent1",
+      "lt1"
+    ]
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": null,
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide1.xml.rels",
+      "source_part": "ppt/slides/slide1.xml",
+      "id": "rId2",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+      "target": "../media/image1.jpg",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/media/image1.jpg",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide1.xml.rels",
+      "source_part": "ppt/slides/slide1.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "92b0796220485169d8ad37f66a4ac38608964a137e5217198241eb2cf840f3b4"
+}

@@ -1,0 +1,457 @@
+{
+  "source_sha256": "21f7af7a0b98ba0b0a04f3c581c46601e337e99fb3792a6039a75f5ab0f54935",
+  "package_part_count": 61,
+  "package_parts": [
+    {
+      "part_name": "[Content_Types].xml",
+      "size_bytes": 4635,
+      "sha256": "5530f50f89a6e0ff9bbc1652c693d1f50046aadaa2e550509dd4f212bcedeac0"
+    },
+    {
+      "part_name": "_rels/.rels",
+      "size_bytes": 596,
+      "sha256": "3736ebeb9f0774338f5ba847537ecc38582c48d58d61394b1b7087bcccae7093"
+    },
+    {
+      "part_name": "docProps/app.xml",
+      "size_bytes": 1495,
+      "sha256": "f93556f892299f90b5e1a245804489eae1b0ab62e45dcf6897bb3fb07d2171e8"
+    },
+    {
+      "part_name": "docProps/core.xml",
+      "size_bytes": 716,
+      "sha256": "d388970f5bb800a33be423521ad5243d28b018c5461ca60de9b97f9d877407aa"
+    },
+    {
+      "part_name": "ppt/_rels/presentation.xml.rels",
+      "size_bytes": 2348,
+      "sha256": "1e395287c7c85dd716f6503a2984f2602b32f439408c024b5d43d4a74772e0da"
+    },
+    {
+      "part_name": "ppt/media/image1.jpeg",
+      "size_bytes": 130954,
+      "sha256": "0dc4fffb486bd325c0b0e77ab3afc8dc736bc2daf53d295e67fb68217132552e"
+    },
+    {
+      "part_name": "ppt/media/image2.jpeg",
+      "size_bytes": 27871,
+      "sha256": "2952b287a17f9871ba271d56b53f791b1281cebd2527a17aa3175d20d519ba56"
+    },
+    {
+      "part_name": "ppt/media/image3.tmp",
+      "size_bytes": 123718,
+      "sha256": "bc22f2caa942019765e903461607c623176d0d776afeebe3ce85c4f6608e6828"
+    },
+    {
+      "part_name": "ppt/media/image4.jpeg",
+      "size_bytes": 369337,
+      "sha256": "6cdaa9f6bd8447b718ea6cef065003c67e404da653523391f81d32c881bae29f"
+    },
+    {
+      "part_name": "ppt/notesMasters/_rels/notesMaster1.xml.rels",
+      "size_bytes": 293,
+      "sha256": "cec6559c55a4ea6cfd90f24f3943ebbbf06b117c375837eb6b1bee53ed84f8b4"
+    },
+    {
+      "part_name": "ppt/notesMasters/notesMaster1.xml",
+      "size_bytes": 7651,
+      "sha256": "38e5535d253876af865eded53346e315b2496db126db6117ef90edf6e38927d2"
+    },
+    {
+      "part_name": "ppt/notesSlides/_rels/notesSlide1.xml.rels",
+      "size_bytes": 449,
+      "sha256": "b5cb16e494f329431c5923909ca422521d568f18acf038a36b19d36809665671"
+    },
+    {
+      "part_name": "ppt/notesSlides/_rels/notesSlide2.xml.rels",
+      "size_bytes": 449,
+      "sha256": "51585a434441349767a41034fe9a272d6c9e380d95eaef16d3617475846c5e31"
+    },
+    {
+      "part_name": "ppt/notesSlides/_rels/notesSlide3.xml.rels",
+      "size_bytes": 449,
+      "sha256": "58b4df383afc545228a399bfd980732bb0ed2dbe78ee99f34267fffec7449c69"
+    },
+    {
+      "part_name": "ppt/notesSlides/_rels/notesSlide4.xml.rels",
+      "size_bytes": 449,
+      "sha256": "22636efa84e9024db924fb4b965b0be4d5be7546463f14a7ebd7a02c2c6d490a"
+    },
+    {
+      "part_name": "ppt/notesSlides/_rels/notesSlide5.xml.rels",
+      "size_bytes": 449,
+      "sha256": "5f271873ce0f5a3b56e82b5d5085be81f2c186abaad99863154c7a1cba8db57e"
+    },
+    {
+      "part_name": "ppt/notesSlides/_rels/notesSlide6.xml.rels",
+      "size_bytes": 449,
+      "sha256": "37215f40243f010b8d4151494aee1cbe8b8fd0c04bb19675ca256855d2d33b62"
+    },
+    {
+      "part_name": "ppt/notesSlides/_rels/notesSlide7.xml.rels",
+      "size_bytes": 449,
+      "sha256": "5cfaa1dba32b9ac0de9e637f2e972b20b8b46e3a74e2dd2afe8d113017577e51"
+    },
+    {
+      "part_name": "ppt/notesSlides/_rels/notesSlide8.xml.rels",
+      "size_bytes": 450,
+      "sha256": "cc7e4ed6e611c17a2a67360cb91542a1cd505a71d0dfec71787aa545b18a5770"
+    },
+    {
+      "part_name": "ppt/notesSlides/notesSlide1.xml",
+      "size_bytes": 1655,
+      "sha256": "0aa5d683e289e20932bdc3e93065c9be63af150f041a47d1c73e3af9531bd899"
+    },
+    {
+      "part_name": "ppt/notesSlides/notesSlide2.xml",
+      "size_bytes": 1746,
+      "sha256": "9e1e2bd5b8933cdc5e356fe699e4f7bf152cc5d7798674e953aeb3514ec956fb"
+    },
+    {
+      "part_name": "ppt/notesSlides/notesSlide3.xml",
+      "size_bytes": 1719,
+      "sha256": "7523bada90855b3878f6be33e24cf691fe336a0feb75373f36eaa062cc80680e"
+    },
+    {
+      "part_name": "ppt/notesSlides/notesSlide4.xml",
+      "size_bytes": 1730,
+      "sha256": "97a324b730751879f3cd724cc807701cfa15d0f5bd19d73b9e9fcc5e859abb3f"
+    },
+    {
+      "part_name": "ppt/notesSlides/notesSlide5.xml",
+      "size_bytes": 1724,
+      "sha256": "53f013a2b5b95844fd179d1deb07324d7b6e6782fa7a051cb9f52cfe45a6f09a"
+    },
+    {
+      "part_name": "ppt/notesSlides/notesSlide6.xml",
+      "size_bytes": 1738,
+      "sha256": "b11e513ce8862d95bee07bd2dc477a1aefee112efeb9dc88e50de99aa642380e"
+    },
+    {
+      "part_name": "ppt/notesSlides/notesSlide7.xml",
+      "size_bytes": 1718,
+      "sha256": "c7249f7f92835d9545c826778ea88b65f6e74bd778077b6fc834da25c5a2a45a"
+    },
+    {
+      "part_name": "ppt/notesSlides/notesSlide8.xml",
+      "size_bytes": 1713,
+      "sha256": "110c0f3eb7cb92bc270e0ac816c3d9ada50ef69847d447ead3f826bc5d01ccca"
+    },
+    {
+      "part_name": "ppt/presProps.xml",
+      "size_bytes": 819,
+      "sha256": "e564ef71ce94b9ebe8c1506357b44ffd89164ab5aed8ca08f01c5c3535883563"
+    },
+    {
+      "part_name": "ppt/presentation.xml",
+      "size_bytes": 4274,
+      "sha256": "9fb505af9c228b4f81ddc63ec2f40375cbbc615731f7cb2ddbf88f20f362c531"
+    },
+    {
+      "part_name": "ppt/slideLayouts/_rels/slideLayout1.xml.rels",
+      "size_bytes": 312,
+      "sha256": "23e81c9cd4fc0e213fe185cfd0d85a8358c7e1618303fcfda8f08771a57a4b19"
+    },
+    {
+      "part_name": "ppt/slideLayouts/_rels/slideLayout2.xml.rels",
+      "size_bytes": 312,
+      "sha256": "23e81c9cd4fc0e213fe185cfd0d85a8358c7e1618303fcfda8f08771a57a4b19"
+    },
+    {
+      "part_name": "ppt/slideLayouts/_rels/slideLayout3.xml.rels",
+      "size_bytes": 312,
+      "sha256": "23e81c9cd4fc0e213fe185cfd0d85a8358c7e1618303fcfda8f08771a57a4b19"
+    },
+    {
+      "part_name": "ppt/slideLayouts/slideLayout1.xml",
+      "size_bytes": 689,
+      "sha256": "590737907c0d96d1dbd8ff3fea7c6885d9fc433c9d7bf3fedad95d4e6e57201f"
+    },
+    {
+      "part_name": "ppt/slideLayouts/slideLayout2.xml",
+      "size_bytes": 2059,
+      "sha256": "8356f96b2e738cc694f70ef7be71b81cadf4a3197003ea3bd1e07b05c687110a"
+    },
+    {
+      "part_name": "ppt/slideLayouts/slideLayout3.xml",
+      "size_bytes": 2235,
+      "sha256": "c19f7adf491c9cd423f64dd09a53534b697b4238ef5815e4edc5fe5f3afa7c68"
+    },
+    {
+      "part_name": "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+      "size_bytes": 758,
+      "sha256": "58cfd4211ee1c05e21b24189608066a317ebe5a543e5bb378cda725f39ba0b8e"
+    },
+    {
+      "part_name": "ppt/slideMasters/slideMaster1.xml",
+      "size_bytes": 8951,
+      "sha256": "f7acae7f15c0b4e98391cebbc23231f66f2863b7078fb6f713a6d78a003f7d03"
+    },
+    {
+      "part_name": "ppt/slides/_rels/slide1.xml.rels",
+      "size_bytes": 464,
+      "sha256": "cae040fe9f1e50e0748c9c0689d1ef3dd5829c970671de19f8c2c785e73f8511"
+    },
+    {
+      "part_name": "ppt/slides/_rels/slide10.xml.rels",
+      "size_bytes": 464,
+      "sha256": "03366444e4a48f0970d25d77c605c50d84131b2c76607f435c777b6e7250a477"
+    },
+    {
+      "part_name": "ppt/slides/_rels/slide2.xml.rels",
+      "size_bytes": 601,
+      "sha256": "37c7a47ff05bb8a50eebf04334e6b55e28c7a498de401f7f9cea1737b417bf98"
+    },
+    {
+      "part_name": "ppt/slides/_rels/slide3.xml.rels",
+      "size_bytes": 601,
+      "sha256": "046091347d401a189e3d730463e3a41a5bb7bdbd21a6fd0349154538166ec525"
+    },
+    {
+      "part_name": "ppt/slides/_rels/slide4.xml.rels",
+      "size_bytes": 464,
+      "sha256": "225b89a46174dda80dd3c0042c7f791ae44eb96e87315d9e21488fbbdae18f1c"
+    },
+    {
+      "part_name": "ppt/slides/_rels/slide5.xml.rels",
+      "size_bytes": 448,
+      "sha256": "9a6349768b118c0d1e2c1d9e378573b316d50a2496cc42fd7b53d2ff8b1f0e26"
+    },
+    {
+      "part_name": "ppt/slides/_rels/slide6.xml.rels",
+      "size_bytes": 464,
+      "sha256": "6addb41709de19a97d0af07238c76da3cf8772d9d8778c7bb79ac4d4f88a3c99"
+    },
+    {
+      "part_name": "ppt/slides/_rels/slide7.xml.rels",
+      "size_bytes": 464,
+      "sha256": "b1aec89881b13993c7972986c13cfe8ef2730c6696d87af23b45005e30afe8f8"
+    },
+    {
+      "part_name": "ppt/slides/_rels/slide8.xml.rels",
+      "size_bytes": 449,
+      "sha256": "59c46611f4b2ddc3c013bb5957801faa87b0318a6b8236bf58bf9fd349095474"
+    },
+    {
+      "part_name": "ppt/slides/_rels/slide9.xml.rels",
+      "size_bytes": 464,
+      "sha256": "8528a401feadabe5aaf65ba6619a56e26c608bbf8d191b359bbcb1d183af2a61"
+    },
+    {
+      "part_name": "ppt/slides/slide1.xml",
+      "size_bytes": 2091,
+      "sha256": "ecbe56561ff06b5ddf0857ef042b9a1962e7f1ebcc2caaed7a2bce4abcd3d067"
+    },
+    {
+      "part_name": "ppt/slides/slide10.xml",
+      "size_bytes": 4423,
+      "sha256": "494d4c63d9a202a37445143958ceb1b9d018326426016db1cb95439cafd81a23"
+    },
+    {
+      "part_name": "ppt/slides/slide2.xml",
+      "size_bytes": 5036,
+      "sha256": "f3038faeea2ef217f56c6bd742b2f2c1476ba3d0e77a4698696ace3920938a50"
+    },
+    {
+      "part_name": "ppt/slides/slide3.xml",
+      "size_bytes": 5359,
+      "sha256": "300500cd2fcb9c8d3954ca3efc6d9a7c8b6bf7491b41d93ea5b6b8a97d55a6e2"
+    },
+    {
+      "part_name": "ppt/slides/slide4.xml",
+      "size_bytes": 12131,
+      "sha256": "d5319781f5aca10f402bbe5e9d2581660255872c94b29ecbe22857fe29c5fe0d"
+    },
+    {
+      "part_name": "ppt/slides/slide5.xml",
+      "size_bytes": 1348,
+      "sha256": "29de5cec53227668450614608693609356b99f56ed96a626c466ba28c278673e"
+    },
+    {
+      "part_name": "ppt/slides/slide6.xml",
+      "size_bytes": 4768,
+      "sha256": "a8f313c1a0ed7d72ab9790554e198cb277c9fa45bce3c8de5356e9f223d01b0a"
+    },
+    {
+      "part_name": "ppt/slides/slide7.xml",
+      "size_bytes": 22888,
+      "sha256": "8ac70341241ec2f47ebdcc39357bda6f419ea325eaff995e00eeebbb85e1abd0"
+    },
+    {
+      "part_name": "ppt/slides/slide8.xml",
+      "size_bytes": 1354,
+      "sha256": "20eebc0def5e7d22b2501635419a3f7d92dc9bcd4121abf40bc5050e68d103c3"
+    },
+    {
+      "part_name": "ppt/slides/slide9.xml",
+      "size_bytes": 4472,
+      "sha256": "bab83727dd6a6d5c3775384804dd7da075b720dac3412b115c682e75e1b47462"
+    },
+    {
+      "part_name": "ppt/tableStyles.xml",
+      "size_bytes": 183,
+      "sha256": "008d380ae004e7920291677f0f5fe00d93d0bd39fa442c3c1913b05a126bc7fc"
+    },
+    {
+      "part_name": "ppt/theme/theme1.xml",
+      "size_bytes": 8455,
+      "sha256": "f77b32f9e48c722bd851be7156acaf98ba3186e76304b7ea3fe08e1367451753"
+    },
+    {
+      "part_name": "ppt/theme/theme2.xml",
+      "size_bytes": 8891,
+      "sha256": "d797b80e67dfa7841eb6cd7c68387cbd0f5d9d28ed95f4650882460bce9b111f"
+    },
+    {
+      "part_name": "ppt/viewProps.xml",
+      "size_bytes": 826,
+      "sha256": "c9b88a412483f33d87e84f82fdf4462333b7eca7be55cf5eb8a08fae237dfaa8"
+    }
+  ],
+  "content_types": {
+    "defaults": [
+      {
+        "extension": "jpeg",
+        "content_type": "image/jpeg"
+      },
+      {
+        "extension": "rels",
+        "content_type": "application/vnd.openxmlformats-package.relationships+xml"
+      },
+      {
+        "extension": "tmp",
+        "content_type": "image/jpeg"
+      },
+      {
+        "extension": "xml",
+        "content_type": "application/xml"
+      }
+    ],
+    "overrides": [
+      {
+        "part_name": "/ppt/presentation.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml"
+      },
+      {
+        "part_name": "/ppt/slideMasters/slideMaster1.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideMaster+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide1.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide2.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide3.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide4.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide5.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide6.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide7.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide8.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide9.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide10.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/notesMasters/notesMaster1.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.notesMaster+xml"
+      },
+      {
+        "part_name": "/ppt/presProps.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.presProps+xml"
+      },
+      {
+        "part_name": "/ppt/viewProps.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.viewProps+xml"
+      },
+      {
+        "part_name": "/ppt/theme/theme1.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.theme+xml"
+      },
+      {
+        "part_name": "/ppt/tableStyles.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.tableStyles+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout1.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout2.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout3.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/theme/theme2.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.theme+xml"
+      },
+      {
+        "part_name": "/ppt/notesSlides/notesSlide1.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml"
+      },
+      {
+        "part_name": "/ppt/notesSlides/notesSlide2.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml"
+      },
+      {
+        "part_name": "/ppt/notesSlides/notesSlide3.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml"
+      },
+      {
+        "part_name": "/ppt/notesSlides/notesSlide4.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml"
+      },
+      {
+        "part_name": "/ppt/notesSlides/notesSlide5.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml"
+      },
+      {
+        "part_name": "/ppt/notesSlides/notesSlide6.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml"
+      },
+      {
+        "part_name": "/ppt/notesSlides/notesSlide7.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml"
+      },
+      {
+        "part_name": "/ppt/notesSlides/notesSlide8.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml"
+      },
+      {
+        "part_name": "/docProps/core.xml",
+        "content_type": "application/vnd.openxmlformats-package.core-properties+xml"
+      },
+      {
+        "part_name": "/docProps/app.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.extended-properties+xml"
+      }
+    ]
+  }
+}

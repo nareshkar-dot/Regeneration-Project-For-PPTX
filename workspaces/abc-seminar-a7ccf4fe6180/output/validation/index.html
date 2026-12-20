@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>original.pptx — Slide Comparison</title>
+<style>
+:root{--ink:#172033;--muted:#566277;--line:#d9dfeb;--pass:#136b43;--bg:#f4f6fa;--card:#fff}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:28px max(24px,calc((100vw - 1440px)/2));background:#101c32;color:#fff} header h1{margin:0 0 8px;font-size:26px} header p{margin:4px 0;color:#d5dced}
+main{max-width:1480px;margin:24px auto;padding:0 20px} .summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:20px}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px} .metric b{display:block;font-size:21px} .metric span{color:var(--muted)}
+.notice{background:#fff;border-left:4px solid #26724d;padding:16px;margin:16px 0;border-radius:6px}
+.muted{color:var(--muted);font-style:italic}
+.slide-card{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:14px 0;padding:14px} summary{cursor:pointer} .slide-card>summary{font-size:18px}
+.images{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0} figure{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff} figcaption{font-weight:700;padding:8px 10px;background:#eef1f7} figure img{display:block;width:100%;height:auto}
+.metrics{display:flex;gap:8px 18px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:10px 0} pre{max-height:420px;overflow:auto;background:#101c32;color:#e8edf8;padding:12px;border-radius:6px;font-size:12px}
+footer{color:var(--muted);padding:20px 0 42px} @media(max-width:900px){.images{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>Original vs. Recreated PowerPoint</h1><p>Slide-by-slide visual and structural validation</p><p>Renderer: LibreOffice + pypdfium2 (PDFium) at 96 DPI. Metrics use unscaled source pixels.</p></header>
+<main><section class="summary">
+<div class="metric"><b>PASS</b><span>Overall QA status</span></div>
+<div class="metric"><b>7</b><span>Slides compared</span></div>
+<div class="metric"><b>105/105</b><span>OOXML parts byte-identical</span></div>
+<div class="metric"><b>1.00000000</b><span>Mean SSIM (all pages)</span></div>
+<div class="metric"><b>7/7</b><span>Pixel-identical slide renders</span></div>
+<div class="metric"><b>0</b><span>Missing relationship targets</span></div>
+</section>
+<div class="notice"><b>Interpretation:</b> Difference heatmaps show raw absolute channel differences without contrast stretching; black means zero difference. SSIM is calculated from the rendered source and output images with scikit-image. Structural checks parse original OOXML positions, dimensions, rotation, text runs, font attributes, color values, shape properties, picture crop and relationships. A score is never adjusted or normalized beyond SSIM's standard definition.</div>
+<details><summary><strong>Detected source features and preservation assessment</strong></summary><pre>{
+  &quot;counts&quot;: {
+    &quot;slide_count&quot;: 7,
+    &quot;chart_parts&quot;: 0,
+    &quot;tables&quot;: 0,
+    &quot;smartart_parts&quot;: 0,
+    &quot;media_parts&quot;: 18,
+    &quot;ole_object_relationships&quot;: 0,
+    &quot;embedding_parts&quot;: 0,
+    &quot;embedded_workbook_parts&quot;: 0,
+    &quot;notes_slide_parts&quot;: 1,
+    &quot;master_parts&quot;: 1,
+    &quot;layout_parts&quot;: 19,
+    &quot;theme_parts&quot;: 3,
+    &quot;animation_slides&quot;: 0,
+    &quot;transition_slides&quot;: 0,
+    &quot;external_relationships&quot;: 1,
+    &quot;custom_xml_parts&quot;: 9,
+    &quot;activex_parts&quot;: 0,
+    &quot;embedded_font_parts&quot;: 0
+  },
+  &quot;features&quot;: [
+    {
+      &quot;feature&quot;: &quot;slide_count&quot;,
+      &quot;count&quot;: 7,
+      &quot;detected&quot;: true,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;chart_parts&quot;,
+      &quot;count&quot;: 0,
+      &quot;detected&quot;: false,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;tables&quot;,
+      &quot;count&quot;: 0,
+      &quot;detected&quot;: false,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;smartart_parts&quot;,
+      &quot;count&quot;: 0,
+      &quot;detected&quot;: false,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;media_parts&quot;,
+      &quot;count&quot;: 18,
+      &quot;detected&quot;: true,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;ole_object_relationships&quot;,
+      &quot;count&quot;: 0,
+      &quot;detected&quot;: false,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;embedding_parts&quot;,
+      &quot;count&quot;: 0,
+      &quot;detected&quot;: false,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;embedded_workbook_parts&quot;,
+      &quot;count&quot;: 0,
+      &quot;detected&quot;: false,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;notes_slide_parts&quot;,
+      &quot;count&quot;: 1,
+      &quot;detected&quot;: true,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;master_parts&quot;,
+      &quot;count&quot;: 1,
+      &quot;detected&quot;: true,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;layout_parts&quot;,
+      &quot;count&quot;: 19,
+      &quot;detected&quot;: true,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;theme_parts&quot;,
+      &quot;count&quot;: 3,
+      &quot;detected&quot;: true,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;animation_slides&quot;,
+      &quot;count&quot;: 0,
+      &quot;detected&quot;: false,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;transition_slides&quot;,
+      &quot;count&quot;: 0,
+      &quot;detected&quot;: false,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;external_relationships&quot;,
+      &quot;count&quot;: 1,
+      &quot;detected&quot;: true,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;custom_xml_parts&quot;,
+      &quot;count&quot;: 9,
+      &quot;detected&quot;: true,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;activex_parts&quot;,
+      &quot;count&quot;: 0,
+      &quot;detected&quot;: false,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    },
+    {
+      &quot;feature&quot;: &quot;embedded_font_parts&quot;,
+      &quot;count&quot;: 0,
+      &quot;detected&quot;: false,
+      &quot;preservation&quot;: &quot;Retained in the original OOXML package; exact-copy mode preserves its part bytes and relationships.&quot;
+    }
+  ],
+  &quot;relationship_integrity&quot;: {
+    &quot;relationship_parts_checked&quot;: 35,
+    &quot;missing_targets&quot;: [],
+    &quot;external_relationship_count&quot;: 1,
+    &quot;ole_object_relationship_count&quot;: 0,
+    &quot;passed&quot;: true
+  }
+}</pre></details>
+<h2>Per-slide comparison</h2>
+
+        <details class="slide-card" open>
+          <summary><strong>Slide 01</strong> — PASS — SSIM 1.00000000</summary>
+          <div class="metrics">
+            <span>Original / recreated render size: [1281, 720] / [1281, 720] px</span>
+            <span>Changed pixels: 0</span>
+            <span>Mean absolute error (0–255): 0.000000</span>
+            <span>Structural checks: PASS</span>
+          </div>
+          <div class="images">
+            <figure><figcaption>Original slide</figcaption><a href="renders/original/slide_001.png"><img src="renders/original/slide_001.png" alt="Original slide 1"></a></figure>
+            <figure><figcaption>Recreated slide</figcaption><a href="renders/recreated/slide_001.png"><img src="renders/recreated/slide_001.png" alt="Recreated slide 1"></a></figure>
+            <figure><figcaption>Absolute difference heatmap</figcaption><a href="heatmaps/slide_001_difference.png"><img src="heatmaps/slide_001_difference.png" alt="Slide 1 absolute difference heatmap"></a></figure>
+          </div>
+          <p><b>Detected issues:</b> No differences detected.</p>
+          <p><b>Correction status:</b> No correction needed; exact source-package preservation produced no detectable difference.</p>
+          <details><summary>Structural inspection</summary><pre>{
+  &quot;slide&quot;: 1,
+  &quot;source_part&quot;: &quot;ppt/slides/slide1.xml&quot;,
+  &quot;recreated_part&quot;: &quot;ppt/slides/slide1.xml&quot;,
+  &quot;checks&quot;: {
+    &quot;object_positions_dimensions_rotation&quot;: true,
+    &quot;text_content_and_run_formatting&quot;: true,
+    &quot;font_families_sizes_weights&quot;: true,
+    &quot;colors_fills_lines_and_geometry&quot;: true,
+    &quot;image_placement_and_crop&quot;: true,
+    &quot;object_types_and_counts&quot;: true,
+    &quot;tables_animations_transitions&quot;: true,
+    &quot;slide_relationships&quot;: true
+  },
+  &quot;all_structural_checks_passed&quot;: true,
+  &quot;object_counts&quot;: {
+    &quot;connector&quot;: 0,
+    &quot;graphicFrame&quot;: 0,
+    &quot;group&quot;: 0,
+    &quot;picture&quot;: 0,
+    &quot;shape&quot;: 2
+  },
+  &quot;text_node_count&quot;: 11,
+  &quot;image_count&quot;: 0,
+  &quot;crop_data&quot;: [],
+  &quot;font_families&quot;: [
+    &quot;Times New Roman&quot;
+  ],
+  &quot;font_size_hundredth_pt_values&quot;: [
+    &quot;1800&quot;,
+    &quot;2000&quot;,
+    &quot;2400&quot;
+  ],
+  &quot;color_value_count&quot;: 7,
+  &quot;detected_issues&quot;: [],
+  &quot;correction_status&quot;: &quot;No correction needed; source OOXML structures match exactly&quot;
+}</pre></details>
+        </details>
+        <details class="slide-card" open>
+          <summary><strong>Slide 02</strong> — PASS — SSIM 1.00000000</summary>
+          <div class="metrics">
+            <span>Original / recreated render size: [1281, 720] / [1281, 720] px</span>
+            <span>Changed pixels: 0</span>
+            <span>Mean absolute error (0–255): 0.000000</span>
+            <span>Structural checks: PASS</span>
+          </div>
+          <div class="images">
+            <figure><figcaption>Original slide</figcaption><a href="renders/original/slide_002.png"><img src="renders/original/slide_002.png" alt="Original slide 2"></a></figure>
+            <figure><figcaption>Recreated slide</figcaption><a href="renders/recreated/slide_002.png"><img src="renders/recreated/slide_002.png" alt="Recreated slide 2"></a></figure>
+            <figure><figcaption>Absolute difference heatmap</figcaption><a href="heatmaps/slide_002_difference.png"><img src="heatmaps/slide_002_difference.png" alt="Slide 2 absolute difference heatmap"></a></figure>
+          </div>
+          <p><b>Detected issues:</b> No differences detected.</p>
+          <p><b>Correction status:</b> No correction needed; exact source-package preservation produced no detectable difference.</p>
+          <details><summary>Structural inspection</summary><pre>{
+  &quot;slide&quot;: 2,
+  &quot;source_part&quot;: &quot;ppt/slides/slide2.xml&quot;,
+  &quot;recreated_part&quot;: &quot;ppt/slides/slide2.xml&quot;,
+  &quot;checks&quot;: {
+    &quot;object_positions_dimensions_rotation&quot;: true,
+    &quot;text_content_and_run_formatting&quot;: true,
+    &quot;font_families_sizes_weights&quot;: true,
+    &quot;colors_fills_lines_and_geometry&quot;: true,
+    &quot;image_placement_and_crop&quot;: true,
+    &quot;object_types_and_counts&quot;: true,
+    &quot;tables_animations_transitions&quot;: true,
+    &quot;slide_relationships&quot;: true
+  },
+  &quot;all_structural_checks_passed&quot;: true,
+  &quot;object_counts&quot;: {
+    &quot;connector&quot;: 0,
+    &quot;graphicFrame&quot;: 0,
+    &quot;group&quot;: 0,
+    &quot;picture&quot;: 2,
+    &quot;shape&quot;: 6
+  },
+  &quot;text_node_count&quot;: 15,
+  &quot;image_count&quot;: 2,
+  &quot;crop_data&quot;: [
+    {
+      &quot;name&quot;: &quot;Picture 11&quot;,
+      &quot;id&quot;: &quot;12&quot;,
+      &quot;x_emu&quot;: 6176512,
+      &quot;y_emu&quot;: 271263,
+      &quot;cx_emu&quot;: 4980952,
+      &quot;cy_emu&quot;: 2904762,
+      &quot;rotation&quot;: null,
+      &quot;embed_relationship&quot;: &quot;rId2&quot;,
+      &quot;linked_relationship&quot;: null,
+      &quot;crop&quot;: {}
+    },
+    {
+      &quot;name&quot;: &quot;Picture 15&quot;,
+      &quot;id&quot;: &quot;16&quot;,
+      &quot;x_emu&quot;: 6377797,
+      &quot;y_emu&quot;: 3719374,
+      &quot;cx_emu&quot;: 4578381,
+      &quot;cy_emu&quot;: 2734311,
+      &quot;rotation&quot;: null,
+      &quot;embed_relationship&quot;: &quot;rId3&quot;,
+      &quot;linked_relationship&quot;: null,
+      &quot;crop&quot;: {}
+    }
+  ],
+  &quot;font_families&quot;: [
+    &quot;Times New Roman&quot;
+  ],
+  &quot;font_size_hundredth_pt_values&quot;: [
+    &quot;1600&quot;
+  ],
+  &quot;color_value_count&quot;: 12,
+  &quot;detected_issues&quot;: [],
+  &quot;correction_status&quot;: &quot;No correction needed; source OOXML structures match exactly&quot;
+}</pre></details>
+        </details>
+        <details class="slide-card" open>
+          <summary><strong>Slide 03</strong> — PASS — SSIM 1.00000000</summary>
+          <div class="metrics">
+            <span>Original / recreated render size: [1281, 720] / [1281, 720] px</span>
+            <span>Changed pixels: 0</span>
+            <span>Mean absolute error (0–255): 0.000000</span>
+            <span>Structural checks: PASS</span>
+          </div>
+          <div class="images">
+            <figure><figcaption>Original slide</figcaption><a href="renders/original/slide_003.png"><img src="renders/original/slide_003.png" alt="Original slide 3"></a></figure>
+            <figure><figcaption>Recreated slide</figcaption><a href="renders/recreated/slide_003.png"><img src="renders/recreated/slide_003.png" alt="Recreated slide 3"></a></figure>
+            <figure><figcaption>Absolute difference heatmap</figcaption><a href="heatmaps/slide_003_difference.png"><img src="heatmaps/slide_003_difference.png" alt="Slide 3 absolute difference heatmap"></a></figure>
+          </div>
+          <p><b>Detected issues:</b> No differences detected.</p>
+          <p><b>Correction status:</b> No correction needed; exact source-package preservation produced no detectable difference.</p>
+          <details><summary>Structural inspection</summary><pre>{
+  &quot;slide&quot;: 3,
+  &quot;source_part&quot;: &quot;ppt/slides/slide3.xml&quot;,
+  &quot;recreated_part&quot;: &quot;ppt/slides/slide3.xml&quot;,
+  &quot;checks&quot;: {
+    &quot;object_positions_dimensions_rotation&quot;: true,
+    &quot;text_content_and_run_formatting&quot;: true,
+    &quot;font_families_sizes_weights&quot;: true,
+    &quot;colors_fills_lines_and_geometry&quot;: true,
+    &quot;image_placement_and_crop&quot;: true,
+    &quot;object_types_and_counts&quot;: true,
+    &quot;tables_animations_transitions&quot;: true,
+    &quot;slide_relationships&quot;: true
+  },
+  &quot;all_structural_checks_passed&quot;: true,
+  &quot;object_counts&quot;: {
+    &quot;connector&quot;: 0,
+    &quot;graphicFrame&quot;: 0,
+    &quot;group&quot;: 0,
+    &quot;picture&quot;: 2,
+    &quot;shape&quot;: 7
+  },
+  &quot;text_node_count&quot;: 6,
+  &quot;image_count&quot;: 2,
+  &quot;crop_data&quot;: [
+    {
+      &quot;name&quot;: &quot;Picture 33&quot;,
+      &quot;id&quot;: &quot;34&quot;,
+      &quot;x_emu&quot;: 545592,
+      &quot;y_emu&quot;: 4238352,
+      &quot;cx_emu&quot;: 5447615,
+      &quot;cy_emu&quot;: 1891946,
+      &quot;rotation&quot;: null,
+      &quot;embed_relationship&quot;: &quot;rId2&quot;,
+      &quot;linked_relationship&quot;: null,
+      &quot;crop&quot;: {}
+    },
+    {
+      &quot;name&quot;: &quot;Picture 38&quot;,
+      &quot;id&quot;: &quot;39&quot;,
+      &quot;x_emu&quot;: 1090049,
+      &quot;y_emu&quot;: 1612392,
+      &quot;cx_emu&quot;: 4008800,
+      &quot;cy_emu&quot;: 1924224,
+      &quot;rotation&quot;: null,
+      &quot;embed_relationship&quot;: &quot;rId3&quot;,
+      &quot;linked_relationship&quot;: null,
+      &quot;crop&quot;: {}
+    }
+  ],
+  &quot;font_families&quot;: [
+    &quot;Times New Roman&quot;
+  ],
+  &quot;font_size_hundredth_pt_values&quot;: [
+    &quot;1200&quot;
+  ],
+  &quot;color_value_count&quot;: 22,
+  &quot;detected_issues&quot;: [],
+  &quot;correction_status&quot;: &quot;No correction needed; source OOXML structures match exactly&quot;
+}</pre></details>
+        </details>
+        <details class="slide-card" open>
+          <summary><strong>Slide 04</strong> — PASS — SSIM 1.00000000</summary>
+          <div class="metrics">
+            <span>Original / recreated render size: [1281, 720] / [1281, 720] px</span>
+            <span>Changed pixels: 0</span>
+            <span>Mean absolute error (0–255): 0.000000</span>
+            <span>Structural checks: PASS</span>
+          </div>
+          <div class="images">
+            <figure><figcaption>Original slide</figcaption><a href="renders/original/slide_004.png"><img src="renders/original/slide_004.png" alt="Original slide 4"></a></figure>
+            <figure><figcaption>Recreated slide</figcaption><a href="renders/recreated/slide_004.png"><img src="renders/recreated/slide_004.png" alt="Recreated slide 4"></a></figure>
+            <figure><figcaption>Absolute difference heatmap</figcaption><a href="heatmaps/slide_004_difference.png"><img src="heatmaps/slide_004_difference.png" alt="Slide 4 absolute difference heatmap"></a></figure>
+          </div>
+          <p><b>Detected issues:</b> No differences detected.</p>
+          <p><b>Correction status:</b> No correction needed; exact source-package preservation produced no detectable difference.</p>
+          <details><summary>Structural inspection</summary><pre>{
+  &quot;slide&quot;: 4,
+  &quot;source_part&quot;: &quot;ppt/slides/slide4.xml&quot;,
+  &quot;recreated_part&quot;: &quot;ppt/slides/slide4.xml&quot;,
+  &quot;checks&quot;: {
+    &quot;object_positions_dimensions_rotation&quot;: true,
+    &quot;text_content_and_run_formatting&quot;: true,
+    &quot;font_families_sizes_weights&quot;: true,
+    &quot;colors_fills_lines_and_geometry&quot;: true,
+    &quot;image_placement_and_crop&quot;: true,
+    &quot;object_types_and_counts&quot;: true,
+    &quot;tables_animations_transitions&quot;: true,
+    &quot;slide_relationships&quot;: true
+  },
+  &quot;all_structural_checks_passed&quot;: true,
+  &quot;object_counts&quot;: {
+    &quot;connector&quot;: 0,
+    &quot;graphicFrame&quot;: 0,
+    &quot;group&quot;: 0,
+    &quot;picture&quot;: 0,
+    &quot;shape&quot;: 2
+  },
+  &quot;text_node_count&quot;: 6,
+  &quot;image_count&quot;: 0,
+  &quot;crop_data&quot;: [],
+  &quot;font_families&quot;: [
+    &quot;Times New Roman&quot;
+  ],
+  &quot;font_size_hundredth_pt_values&quot;: [],
+  &quot;color_value_count&quot;: 6,
+  &quot;detected_issues&quot;: [],
+  &quot;correction_status&quot;: &quot;No correction needed; source OOXML structures match exactly&quot;
+}</pre></details>
+        </details>
+        <details class="slide-card" open>
+          <summary><strong>Slide 05</strong> — PASS — SSIM 1.00000000</summary>
+          <div class="metrics">
+            <span>Original / recreated render size: [1281, 720] / [1281, 720] px</span>
+            <span>Changed pixels: 0</span>
+            <span>Mean absolute error (0–255): 0.000000</span>
+            <span>Structural checks: PASS</span>
+          </div>
+          <div class="images">
+            <figure><figcaption>Original slide</figcaption><a href="renders/original/slide_005.png"><img src="renders/original/slide_005.png" alt="Original slide 5"></a></figure>
+            <figure><figcaption>Recreated slide</figcaption><a href="renders/recreated/slide_005.png"><img src="renders/recreated/slide_005.png" alt="Recreated slide 5"></a></figure>
+            <figure><figcaption>Absolute difference heatmap</figcaption><a href="heatmaps/slide_005_difference.png"><img src="heatmaps/slide_005_difference.png" alt="Slide 5 absolute difference heatmap"></a></figure>
+          </div>
+          <p><b>Detected issues:</b> No differences detected.</p>
+          <p><b>Correction status:</b> No correction needed; exact source-package preservation produced no detectable difference.</p>
+          <details><summary>Structural inspection</summary><pre>{
+  &quot;slide&quot;: 5,
+  &quot;source_part&quot;: &quot;ppt/slides/slide5.xml&quot;,
+  &quot;recreated_part&quot;: &quot;ppt/slides/slide5.xml&quot;,
+  &quot;checks&quot;: {
+    &quot;object_positions_dimensions_rotation&quot;: true,
+    &quot;text_content_and_run_formatting&quot;: true,
+    &quot;font_families_sizes_weights&quot;: true,
+    &quot;colors_fills_lines_and_geometry&quot;: true,
+    &quot;image_placement_and_crop&quot;: true,
+    &quot;object_types_and_counts&quot;: true,
+    &quot;tables_animations_transitions&quot;: true,
+    &quot;slide_relationships&quot;: true
+  },
+  &quot;all_structural_checks_passed&quot;: true,
+  &quot;object_counts&quot;: {
+    &quot;connector&quot;: 0,
+    &quot;graphicFrame&quot;: 0,
+    &quot;group&quot;: 0,
+    &quot;picture&quot;: 1,
+    &quot;shape&quot;: 9
+  },
+  &quot;text_node_count&quot;: 19,
+  &quot;image_count&quot;: 1,
+  &quot;crop_data&quot;: [
+    {
+      &quot;name&quot;: &quot;Picture 39&quot;,
+      &quot;id&quot;: &quot;40&quot;,
+      &quot;x_emu&quot;: 7888437,
+      &quot;y_emu&quot;: 1346502,
+      &quot;cx_emu&quot;: 3827847,
+      &quot;cy_emu&quot;: 1932238,
+      &quot;rotation&quot;: null,
+      &quot;embed_relationship&quot;: &quot;rId2&quot;,
+      &quot;linked_relationship&quot;: null,
+      &quot;crop&quot;: {}
+    }
+  ],
+  &quot;font_families&quot;: [
+    &quot;Times New Roman&quot;
+  ],
+  &quot;font_size_hundredth_pt_values&quot;: [
+    &quot;1400&quot;,
+    &quot;1600&quot;,
+    &quot;2000&quot;
+  ],
+  &quot;color_value_count&quot;: 50,
+  &quot;detected_issues&quot;: [],
+  &quot;correction_status&quot;: &quot;No correction needed; source OOXML structures match exactly&quot;
+}</pre></details>
+        </details>
+        <details class="slide-card" open>
+          <summary><strong>Slide 06</strong> — PASS — SSIM 1.00000000</summary>
+          <div class="metrics">
+            <span>Original / recreated render size: [1281, 720] / [1281, 720] px</span>
+            <span>Changed pixels: 0</span>
+            <span>Mean absolute error (0–255): 0.000000</span>
+            <span>Structural checks: PASS</span>
+          </div>
+          <div class="images">
+            <figure><figcaption>Original slide</figcaption><a href="renders/original/slide_006.png"><img src="renders/original/slide_006.png" alt="Original slide 6"></a></figure>
+            <figure><figcaption>Recreated slide</figcaption><a href="renders/recreated/slide_006.png"><img src="renders/recreated/slide_006.png" alt="Recreated slide 6"></a></figure>
+            <figure><figcaption>Absolute difference heatmap</figcaption><a href="heatmaps/slide_006_difference.png"><img src="heatmaps/slide_006_difference.png" alt="Slide 6 absolute difference heatmap"></a></figure>
+          </div>
+          <p><b>Detected issues:</b> No differences detected.</p>
+          <p><b>Correction status:</b> No correction needed; exact source-package preservation produced no detectable difference.</p>
+          <details><summary>Structural inspection</summary><pre>{
+  &quot;slide&quot;: 6,
+  &quot;source_part&quot;: &quot;ppt/slides/slide6.xml&quot;,
+  &quot;recreated_part&quot;: &quot;ppt/slides/slide6.xml&quot;,
+  &quot;checks&quot;: {
+    &quot;object_positions_dimensions_rotation&quot;: true,
+    &quot;text_content_and_run_formatting&quot;: true,
+    &quot;font_families_sizes_weights&quot;: true,
+    &quot;colors_fills_lines_and_geometry&quot;: true,
+    &quot;image_placement_and_crop&quot;: true,
+    &quot;object_types_and_counts&quot;: true,
+    &quot;tables_animations_transitions&quot;: true,
+    &quot;slide_relationships&quot;: true
+  },
+  &quot;all_structural_checks_passed&quot;: true,
+  &quot;object_counts&quot;: {
+    &quot;connector&quot;: 0,
+    &quot;graphicFrame&quot;: 0,
+    &quot;group&quot;: 0,
+    &quot;picture&quot;: 0,
+    &quot;shape&quot;: 7
+  },
+  &quot;text_node_count&quot;: 13,
+  &quot;image_count&quot;: 0,
+  &quot;crop_data&quot;: [],
+  &quot;font_families&quot;: [
+    &quot;Times New Roman&quot;
+  ],
+  &quot;font_size_hundredth_pt_values&quot;: [
+    &quot;2400&quot;
+  ],
+  &quot;color_value_count&quot;: 4,
+  &quot;detected_issues&quot;: [],
+  &quot;correction_status&quot;: &quot;No correction needed; source OOXML structures match exactly&quot;
+}</pre></details>
+        </details>
+        <details class="slide-card" open>
+          <summary><strong>Slide 07</strong> — PASS — SSIM 1.00000000</summary>
+          <div class="metrics">
+            <span>Original / recreated render size: [1281, 720] / [1281, 720] px</span>
+            <span>Changed pixels: 0</span>
+            <span>Mean absolute error (0–255): 0.000000</span>
+            <span>Structural checks: PASS</span>
+          </div>
+          <div class="images">
+            <figure><figcaption>Original slide</figcaption><a href="renders/original/slide_007.png"><img src="renders/original/slide_007.png" alt="Original slide 7"></a></figure>
+            <figure><figcaption>Recreated slide</figcaption><a href="renders/recreated/slide_007.png"><img src="renders/recreated/slide_007.png" alt="Recreated slide 7"></a></figure>
+            <figure><figcaption>Absolute difference heatmap</figcaption><a href="heatmaps/slide_007_difference.png"><img src="heatmaps/slide_007_difference.png" alt="Slide 7 absolute difference heatmap"></a></figure>
+          </div>
+          <p><b>Detected issues:</b> No differences detected.</p>
+          <p><b>Correction status:</b> No correction needed; exact source-package preservation produced no detectable difference.</p>
+          <details><summary>Structural inspection</summary><pre>{
+  &quot;slide&quot;: 7,
+  &quot;source_part&quot;: &quot;ppt/slides/slide7.xml&quot;,
+  &quot;recreated_part&quot;: &quot;ppt/slides/slide7.xml&quot;,
+  &quot;checks&quot;: {
+    &quot;object_positions_dimensions_rotation&quot;: true,
+    &quot;text_content_and_run_formatting&quot;: true,
+    &quot;font_families_sizes_weights&quot;: true,
+    &quot;colors_fills_lines_and_geometry&quot;: true,
+    &quot;image_placement_and_crop&quot;: true,
+    &quot;object_types_and_counts&quot;: true,
+    &quot;tables_animations_transitions&quot;: true,
+    &quot;slide_relationships&quot;: true
+  },
+  &quot;all_structural_checks_passed&quot;: true,
+  &quot;object_counts&quot;: {
+    &quot;connector&quot;: 0,
+    &quot;graphicFrame&quot;: 0,
+    &quot;group&quot;: 0,
+    &quot;picture&quot;: 0,
+    &quot;shape&quot;: 3
+  },
+  &quot;text_node_count&quot;: 3,
+  &quot;image_count&quot;: 0,
+  &quot;crop_data&quot;: [],
+  &quot;font_families&quot;: [],
+  &quot;font_size_hundredth_pt_values&quot;: [
+    &quot;4000&quot;
+  ],
+  &quot;color_value_count&quot;: 0,
+  &quot;detected_issues&quot;: [],
+  &quot;correction_status&quot;: &quot;No correction needed; source OOXML structures match exactly&quot;
+}</pre></details>
+        </details>
+<footer>Generated by the reusable PPTX engine. Original and recreated render PNGs, raw difference heatmaps, metrics JSON, and this HTML file are colocated in this workspace.</footer>
+</main></body></html>

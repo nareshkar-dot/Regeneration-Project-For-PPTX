@@ -1,0 +1,2298 @@
+{
+  "content": {
+    "background": null,
+    "background_note": "No explicit p:bg element",
+    "color_map_override": {
+      "children": [
+        {
+          "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}masterClrMapping"
+        }
+      ],
+      "tag": "{http://schemas.openxmlformats.org/presentationml/2006/main}clrMapOvr"
+    },
+    "common_slide_attributes": {},
+    "object_count_top_level": 7,
+    "object_type_counts_top_level": {
+      "pic": 1,
+      "sp": 6
+    },
+    "objects": [
+      {
+        "index": 1,
+        "name": "Picture 1",
+        "object_id": "2",
+        "object_type": "pic",
+        "parent_group_id": null,
+        "picture": {
+          "blip_fill": {
+            "children": [
+              {
+                "attributes": {
+                  "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}embed": "rId2"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}blip"
+              },
+              {
+                "attributes": {
+                  "b": "12408",
+                  "t": "12408"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srcRect"
+              },
+              {
+                "children": [
+                  {
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}fillRect"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}stretch"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/presentationml/2006/main}blipFill"
+          },
+          "blip_properties": {
+            "attributes": {
+              "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}embed": "rId2"
+            },
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}blip"
+          },
+          "crop_100000ths": {
+            "b": "12408",
+            "t": "12408"
+          },
+          "embedded_relationship": {
+            "attributes": {
+              "Id": "rId2",
+              "Target": "../media/image18.jpg",
+              "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+            },
+            "id": "rId2",
+            "relationship_type": "image",
+            "source_part": "ppt/slides/slide23.xml",
+            "source_relationship_part": "ppt/slides/_rels/slide23.xml.rels",
+            "target": "../media/image18.jpg",
+            "target_mode": "Internal",
+            "target_part": "ppt/media/image18.jpg",
+            "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+          },
+          "linked_relationship": null,
+          "media_part": "ppt/media/image18.jpg"
+        },
+        "placeholder": null,
+        "relationship_references": [
+          {
+            "attribute": "embed",
+            "relationship": {
+              "attributes": {
+                "Id": "rId2",
+                "Target": "../media/image18.jpg",
+                "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+              },
+              "id": "rId2",
+              "relationship_type": "image",
+              "source_part": "ppt/slides/slide23.xml",
+              "source_relationship_part": "ppt/slides/_rels/slide23.xml.rels",
+              "target": "../media/image18.jpg",
+              "target_mode": "Internal",
+              "target_part": "ppt/media/image18.jpg",
+              "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+            },
+            "relationship_id": "rId2"
+          }
+        ],
+        "shape_format": {
+          "fill": [],
+          "line": null,
+          "shape_properties_present": true,
+          "shape_properties_xml": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "x": "0",
+                      "y": "0"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+                  },
+                  {
+                    "attributes": {
+                      "cx": "12191695",
+                      "cy": "6858000"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+              },
+              {
+                "attributes": {
+                  "prst": "rect"
+                },
+                "children": [
+                  {
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr"
+          }
+        },
+        "style_reference": null,
+        "table": null,
+        "text_body": null,
+        "transform": {
+          "attributes": {},
+          "extent_emu": {
+            "cx": 12191695,
+            "cy": 6858000
+          },
+          "extent_inches": {
+            "cx": 13.333,
+            "cy": 7.5
+          },
+          "flip_horizontal": false,
+          "flip_vertical": false,
+          "offset_emu": {
+            "x": 0,
+            "y": 0
+          },
+          "offset_inches": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "raw_transform": {
+            "children": [
+              {
+                "attributes": {
+                  "x": "0",
+                  "y": "0"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+              },
+              {
+                "attributes": {
+                  "cx": "12191695",
+                  "cy": "6858000"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+          },
+          "rotation_degrees": 0.0
+        },
+        "xml_element_inventory": {
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}blip": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}ext": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}fillRect": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}off": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}picLocks": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}srcRect": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}stretch": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}blipFill": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvPicPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvPicPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}pic": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr": 1
+        }
+      },
+      {
+        "index": 2,
+        "name": "Rectangle 2",
+        "object_id": "3",
+        "object_type": "sp",
+        "parent_group_id": null,
+        "placeholder": null,
+        "relationship_references": [],
+        "shape_format": {
+          "fill": [
+            {
+              "attributes": {
+                "rotWithShape": "1"
+              },
+              "children": [
+                {
+                  "children": [
+                    {
+                      "attributes": {
+                        "pos": "0"
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "val": "0E2A47"
+                          },
+                          "children": [
+                            {
+                              "attributes": {
+                                "val": "72000"
+                              },
+                              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}alpha"
+                            }
+                          ],
+                          "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                        }
+                      ],
+                      "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}gs"
+                    },
+                    {
+                      "attributes": {
+                        "pos": "100000"
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "val": "0E2A47"
+                          },
+                          "children": [
+                            {
+                              "attributes": {
+                                "val": "92000"
+                              },
+                              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}alpha"
+                            }
+                          ],
+                          "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                        }
+                      ],
+                      "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}gs"
+                    }
+                  ],
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}gsLst"
+                },
+                {
+                  "attributes": {
+                    "ang": "16200000",
+                    "scaled": "0"
+                  },
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lin"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}gradFill"
+            }
+          ],
+          "line": {
+            "attributes": {},
+            "effects": null,
+            "fill": [
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+              }
+            ],
+            "head_end": null,
+            "raw_line": {
+              "children": [
+                {
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ln"
+            },
+            "tail_end": null
+          },
+          "shape_properties_present": true,
+          "shape_properties_xml": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "x": "0",
+                      "y": "0"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+                  },
+                  {
+                    "attributes": {
+                      "cx": "12191695",
+                      "cy": "6858000"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+              },
+              {
+                "attributes": {
+                  "prst": "rect"
+                },
+                "children": [
+                  {
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom"
+              },
+              {
+                "attributes": {
+                  "rotWithShape": "1"
+                },
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "pos": "0"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "val": "0E2A47"
+                            },
+                            "children": [
+                              {
+                                "attributes": {
+                                  "val": "72000"
+                                },
+                                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}alpha"
+                              }
+                            ],
+                            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                          }
+                        ],
+                        "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}gs"
+                      },
+                      {
+                        "attributes": {
+                          "pos": "100000"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "val": "0E2A47"
+                            },
+                            "children": [
+                              {
+                                "attributes": {
+                                  "val": "92000"
+                                },
+                                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}alpha"
+                              }
+                            ],
+                            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                          }
+                        ],
+                        "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}gs"
+                      }
+                    ],
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}gsLst"
+                  },
+                  {
+                    "attributes": {
+                      "ang": "16200000",
+                      "scaled": "0"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lin"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}gradFill"
+              },
+              {
+                "children": [
+                  {
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ln"
+              },
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}effectLst"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr"
+          }
+        },
+        "style_reference": {
+          "children": [
+            {
+              "attributes": {
+                "idx": "1"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "val": "accent1"
+                  },
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}schemeClr"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lnRef"
+            },
+            {
+              "attributes": {
+                "idx": "3"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "val": "accent1"
+                  },
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}schemeClr"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}fillRef"
+            },
+            {
+              "attributes": {
+                "idx": "2"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "val": "accent1"
+                  },
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}schemeClr"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}effectRef"
+            },
+            {
+              "attributes": {
+                "idx": "minor"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "val": "lt1"
+                  },
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}schemeClr"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}fontRef"
+            }
+          ],
+          "tag": "{http://schemas.openxmlformats.org/presentationml/2006/main}style"
+        },
+        "table": null,
+        "text_body": {
+          "body_layout": {
+            "autofit_children": [],
+            "insets_emu": {},
+            "insets_inches": {},
+            "vertical_anchor": "ctr",
+            "vertical_text_direction": null,
+            "wrap": null
+          },
+          "body_properties": {
+            "attributes": {
+              "anchor": "ctr",
+              "rtlCol": "0"
+            },
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr"
+          },
+          "body_property_attributes": {
+            "anchor": "ctr",
+            "rtlCol": "0"
+          },
+          "list_style": {
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle"
+          },
+          "paragraphs": [
+            {
+              "alignment": "ctr",
+              "bullet": null,
+              "default_run_properties": null,
+              "indent_emu": null,
+              "index": 1,
+              "level": null,
+              "line_spacing": null,
+              "margin_left_emu": null,
+              "paragraph_format": {
+                "alignment": "ctr",
+                "indent_emu": null,
+                "level": null,
+                "margin_left_emu": null,
+                "rtl": null,
+                "tab_list": null
+              },
+              "properties": {
+                "attributes": {
+                  "algn": "ctr"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr"
+              },
+              "right_to_left": null,
+              "segments": [
+                {
+                  "kind": "end_paragraph_properties",
+                  "properties": {
+                    "attributes": {},
+                    "baseline": null,
+                    "bold": null,
+                    "character_spacing": null,
+                    "effects": null,
+                    "fill": [],
+                    "font_color": [],
+                    "font_families": {},
+                    "font_size_hundredth_pt": null,
+                    "font_size_pt": null,
+                    "hyperlinks": [],
+                    "italic": null,
+                    "raw_properties": {
+                      "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}endParaRPr"
+                    },
+                    "strike": null,
+                    "underline": null
+                  }
+                }
+              ],
+              "space_after": null,
+              "space_before": null,
+              "text": "",
+              "unmodeled_child_count": 0
+            }
+          ],
+          "plain_text": "",
+          "run_count": 1,
+          "unmodeled_body_property_children": [],
+          "unmodeled_element_counts": {
+            "paragraph_children": 0
+          }
+        },
+        "transform": {
+          "attributes": {},
+          "extent_emu": {
+            "cx": 12191695,
+            "cy": 6858000
+          },
+          "extent_inches": {
+            "cx": 13.333,
+            "cy": 7.5
+          },
+          "flip_horizontal": false,
+          "flip_vertical": false,
+          "offset_emu": {
+            "x": 0,
+            "y": 0
+          },
+          "offset_inches": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "raw_transform": {
+            "children": [
+              {
+                "attributes": {
+                  "x": "0",
+                  "y": "0"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+              },
+              {
+                "attributes": {
+                  "cx": "12191695",
+                  "cy": "6858000"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+          },
+          "rotation_degrees": 0.0
+        },
+        "xml_element_inventory": {
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}alpha": 2,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}effectLst": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}effectRef": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}endParaRPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}ext": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}fillRef": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}fontRef": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}gradFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}gs": 2,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}gsLst": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lin": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}ln": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lnRef": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}off": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}p": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}schemeClr": 4,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr": 2,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}sp": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}style": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}txBody": 1
+        }
+      },
+      {
+        "index": 3,
+        "name": "Rectangle 3",
+        "object_id": "4",
+        "object_type": "sp",
+        "parent_group_id": null,
+        "placeholder": null,
+        "relationship_references": [],
+        "shape_format": {
+          "fill": [
+            {
+              "children": [
+                {
+                  "attributes": {
+                    "val": "B08D57"
+                  },
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill"
+            }
+          ],
+          "line": {
+            "attributes": {},
+            "effects": null,
+            "fill": [
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+              }
+            ],
+            "head_end": null,
+            "raw_line": {
+              "children": [
+                {
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ln"
+            },
+            "tail_end": null
+          },
+          "shape_properties_present": true,
+          "shape_properties_xml": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "x": "1005840",
+                      "y": "1874519"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+                  },
+                  {
+                    "attributes": {
+                      "cx": "1188720",
+                      "cy": "63500"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+              },
+              {
+                "attributes": {
+                  "prst": "rect"
+                },
+                "children": [
+                  {
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "val": "B08D57"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill"
+              },
+              {
+                "children": [
+                  {
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ln"
+              },
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}effectLst"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr"
+          }
+        },
+        "style_reference": {
+          "children": [
+            {
+              "attributes": {
+                "idx": "1"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "val": "accent1"
+                  },
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}schemeClr"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lnRef"
+            },
+            {
+              "attributes": {
+                "idx": "3"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "val": "accent1"
+                  },
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}schemeClr"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}fillRef"
+            },
+            {
+              "attributes": {
+                "idx": "2"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "val": "accent1"
+                  },
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}schemeClr"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}effectRef"
+            },
+            {
+              "attributes": {
+                "idx": "minor"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "val": "lt1"
+                  },
+                  "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}schemeClr"
+                }
+              ],
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}fontRef"
+            }
+          ],
+          "tag": "{http://schemas.openxmlformats.org/presentationml/2006/main}style"
+        },
+        "table": null,
+        "text_body": {
+          "body_layout": {
+            "autofit_children": [],
+            "insets_emu": {},
+            "insets_inches": {},
+            "vertical_anchor": "ctr",
+            "vertical_text_direction": null,
+            "wrap": null
+          },
+          "body_properties": {
+            "attributes": {
+              "anchor": "ctr",
+              "rtlCol": "0"
+            },
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr"
+          },
+          "body_property_attributes": {
+            "anchor": "ctr",
+            "rtlCol": "0"
+          },
+          "list_style": {
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle"
+          },
+          "paragraphs": [
+            {
+              "alignment": "ctr",
+              "bullet": null,
+              "default_run_properties": null,
+              "indent_emu": null,
+              "index": 1,
+              "level": null,
+              "line_spacing": null,
+              "margin_left_emu": null,
+              "paragraph_format": {
+                "alignment": "ctr",
+                "indent_emu": null,
+                "level": null,
+                "margin_left_emu": null,
+                "rtl": null,
+                "tab_list": null
+              },
+              "properties": {
+                "attributes": {
+                  "algn": "ctr"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr"
+              },
+              "right_to_left": null,
+              "segments": [
+                {
+                  "kind": "end_paragraph_properties",
+                  "properties": {
+                    "attributes": {},
+                    "baseline": null,
+                    "bold": null,
+                    "character_spacing": null,
+                    "effects": null,
+                    "fill": [],
+                    "font_color": [],
+                    "font_families": {},
+                    "font_size_hundredth_pt": null,
+                    "font_size_pt": null,
+                    "hyperlinks": [],
+                    "italic": null,
+                    "raw_properties": {
+                      "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}endParaRPr"
+                    },
+                    "strike": null,
+                    "underline": null
+                  }
+                }
+              ],
+              "space_after": null,
+              "space_before": null,
+              "text": "",
+              "unmodeled_child_count": 0
+            }
+          ],
+          "plain_text": "",
+          "run_count": 1,
+          "unmodeled_body_property_children": [],
+          "unmodeled_element_counts": {
+            "paragraph_children": 0
+          }
+        },
+        "transform": {
+          "attributes": {},
+          "extent_emu": {
+            "cx": 1188720,
+            "cy": 63500
+          },
+          "extent_inches": {
+            "cx": 1.3,
+            "cy": 0.069444
+          },
+          "flip_horizontal": false,
+          "flip_vertical": false,
+          "offset_emu": {
+            "x": 1005840,
+            "y": 1874519
+          },
+          "offset_inches": {
+            "x": 1.1,
+            "y": 2.049999
+          },
+          "raw_transform": {
+            "children": [
+              {
+                "attributes": {
+                  "x": "1005840",
+                  "y": "1874519"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+              },
+              {
+                "attributes": {
+                  "cx": "1188720",
+                  "cy": "63500"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+          },
+          "rotation_degrees": 0.0
+        },
+        "xml_element_inventory": {
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}effectLst": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}effectRef": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}endParaRPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}ext": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}fillRef": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}fontRef": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}ln": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lnRef": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}off": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}p": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}schemeClr": 4,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}sp": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}style": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}txBody": 1
+        }
+      },
+      {
+        "index": 4,
+        "name": "TextBox 4",
+        "object_id": "5",
+        "object_type": "sp",
+        "parent_group_id": null,
+        "placeholder": null,
+        "relationship_references": [],
+        "shape_format": {
+          "fill": [
+            {
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+            }
+          ],
+          "line": null,
+          "shape_properties_present": true,
+          "shape_properties_xml": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "x": "1005840",
+                      "y": "2286000"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+                  },
+                  {
+                    "attributes": {
+                      "cx": "10149840",
+                      "cy": "2377440"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+              },
+              {
+                "attributes": {
+                  "prst": "rect"
+                },
+                "children": [
+                  {
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom"
+              },
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr"
+          }
+        },
+        "style_reference": null,
+        "table": null,
+        "text_body": {
+          "body_layout": {
+            "autofit_children": [
+              "spAutoFit"
+            ],
+            "insets_emu": {
+              "bIns": 0,
+              "lIns": 0,
+              "rIns": 0,
+              "tIns": 0
+            },
+            "insets_inches": {
+              "bIns": 0.0,
+              "lIns": 0.0,
+              "rIns": 0.0,
+              "tIns": 0.0
+            },
+            "vertical_anchor": "t",
+            "vertical_text_direction": null,
+            "wrap": "square"
+          },
+          "body_properties": {
+            "attributes": {
+              "anchor": "t",
+              "bIns": "0",
+              "lIns": "0",
+              "rIns": "0",
+              "tIns": "0",
+              "wrap": "square"
+            },
+            "children": [
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spAutoFit"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr"
+          },
+          "body_property_attributes": {
+            "anchor": "t",
+            "bIns": "0",
+            "lIns": "0",
+            "rIns": "0",
+            "tIns": "0",
+            "wrap": "square"
+          },
+          "list_style": {
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle"
+          },
+          "paragraphs": [
+            {
+              "alignment": "l",
+              "bullet": null,
+              "default_run_properties": null,
+              "indent_emu": null,
+              "index": 1,
+              "level": null,
+              "line_spacing": {
+                "children": [
+                  {
+                    "attributes": {
+                      "val": "122000"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc"
+              },
+              "margin_left_emu": null,
+              "paragraph_format": {
+                "alignment": "l",
+                "indent_emu": null,
+                "level": null,
+                "margin_left_emu": null,
+                "rtl": null,
+                "tab_list": null
+              },
+              "properties": {
+                "attributes": {
+                  "algn": "l"
+                },
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "val": "122000"
+                        },
+                        "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct"
+                      }
+                    ],
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr"
+              },
+              "right_to_left": null,
+              "segments": [
+                {
+                  "kind": "run",
+                  "properties": {
+                    "attributes": {
+                      "b": "0",
+                      "i": "1",
+                      "sz": "2600"
+                    },
+                    "baseline": null,
+                    "bold": false,
+                    "character_spacing": null,
+                    "effects": null,
+                    "fill": [
+                      {
+                        "children": [
+                          {
+                            "attributes": {
+                              "val": "F6F6F4"
+                            },
+                            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                          }
+                        ],
+                        "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill"
+                      }
+                    ],
+                    "font_color": [
+                      {
+                        "attributes": {
+                          "val": "F6F6F4"
+                        },
+                        "color_type": "srgbClr",
+                        "value": "F6F6F4"
+                      }
+                    ],
+                    "font_families": {
+                      "latin": {
+                        "attributes": {
+                          "typeface": "Georgia"
+                        },
+                        "typeface": "Georgia"
+                      }
+                    },
+                    "font_size_hundredth_pt": 2600,
+                    "font_size_pt": 26.0,
+                    "hyperlinks": [],
+                    "italic": true,
+                    "raw_properties": {
+                      "attributes": {
+                        "b": "0",
+                        "i": "1",
+                        "sz": "2600"
+                      },
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "attributes": {
+                                "val": "F6F6F4"
+                              },
+                              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                            }
+                          ],
+                          "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill"
+                        },
+                        {
+                          "attributes": {
+                            "typeface": "Georgia"
+                          },
+                          "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}latin"
+                        }
+                      ],
+                      "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}rPr"
+                    },
+                    "strike": null,
+                    "underline": null
+                  },
+                  "text": "\"The elected government sets the target. The independent committee chooses how to hit it. Remove either half and the arrangement stops working.\""
+                }
+              ],
+              "space_after": null,
+              "space_before": null,
+              "text": "\"The elected government sets the target. The independent committee chooses how to hit it. Remove either half and the arrangement stops working.\"",
+              "unmodeled_child_count": 0
+            }
+          ],
+          "plain_text": "\"The elected government sets the target. The independent committee chooses how to hit it. Remove either half and the arrangement stops working.\"",
+          "run_count": 1,
+          "unmodeled_body_property_children": [],
+          "unmodeled_element_counts": {
+            "paragraph_children": 0
+          }
+        },
+        "transform": {
+          "attributes": {},
+          "extent_emu": {
+            "cx": 10149840,
+            "cy": 2377440
+          },
+          "extent_inches": {
+            "cx": 11.1,
+            "cy": 2.6
+          },
+          "flip_horizontal": false,
+          "flip_vertical": false,
+          "offset_emu": {
+            "x": 1005840,
+            "y": 2286000
+          },
+          "offset_inches": {
+            "x": 1.1,
+            "y": 2.5
+          },
+          "raw_transform": {
+            "children": [
+              {
+                "attributes": {
+                  "x": "1005840",
+                  "y": "2286000"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+              },
+              {
+                "attributes": {
+                  "cx": "10149840",
+                  "cy": "2377440"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+          },
+          "rotation_degrees": 0.0
+        },
+        "xml_element_inventory": {
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}ext": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}latin": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}off": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}p": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}r": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}rPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}spAutoFit": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}t": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}sp": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}txBody": 1
+        }
+      },
+      {
+        "index": 5,
+        "name": "TextBox 5",
+        "object_id": "6",
+        "object_type": "sp",
+        "parent_group_id": null,
+        "placeholder": null,
+        "relationship_references": [],
+        "shape_format": {
+          "fill": [
+            {
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+            }
+          ],
+          "line": null,
+          "shape_properties_present": true,
+          "shape_properties_xml": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "x": "1051560",
+                      "y": "4892040"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+                  },
+                  {
+                    "attributes": {
+                      "cx": "9601200",
+                      "cy": "457200"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+              },
+              {
+                "attributes": {
+                  "prst": "rect"
+                },
+                "children": [
+                  {
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom"
+              },
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr"
+          }
+        },
+        "style_reference": null,
+        "table": null,
+        "text_body": {
+          "body_layout": {
+            "autofit_children": [
+              "spAutoFit"
+            ],
+            "insets_emu": {
+              "bIns": 0,
+              "lIns": 0,
+              "rIns": 0,
+              "tIns": 0
+            },
+            "insets_inches": {
+              "bIns": 0.0,
+              "lIns": 0.0,
+              "rIns": 0.0,
+              "tIns": 0.0
+            },
+            "vertical_anchor": "t",
+            "vertical_text_direction": null,
+            "wrap": "square"
+          },
+          "body_properties": {
+            "attributes": {
+              "anchor": "t",
+              "bIns": "0",
+              "lIns": "0",
+              "rIns": "0",
+              "tIns": "0",
+              "wrap": "square"
+            },
+            "children": [
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spAutoFit"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr"
+          },
+          "body_property_attributes": {
+            "anchor": "t",
+            "bIns": "0",
+            "lIns": "0",
+            "rIns": "0",
+            "tIns": "0",
+            "wrap": "square"
+          },
+          "list_style": {
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle"
+          },
+          "paragraphs": [
+            {
+              "alignment": "l",
+              "bullet": null,
+              "default_run_properties": null,
+              "indent_emu": null,
+              "index": 1,
+              "level": null,
+              "line_spacing": {
+                "children": [
+                  {
+                    "attributes": {
+                      "val": "100000"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc"
+              },
+              "margin_left_emu": null,
+              "paragraph_format": {
+                "alignment": "l",
+                "indent_emu": null,
+                "level": null,
+                "margin_left_emu": null,
+                "rtl": null,
+                "tab_list": null
+              },
+              "properties": {
+                "attributes": {
+                  "algn": "l"
+                },
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "val": "100000"
+                        },
+                        "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct"
+                      }
+                    ],
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr"
+              },
+              "right_to_left": null,
+              "segments": [
+                {
+                  "kind": "run",
+                  "properties": {
+                    "attributes": {
+                      "b": "1",
+                      "i": "0",
+                      "sz": "1350"
+                    },
+                    "baseline": null,
+                    "bold": true,
+                    "character_spacing": null,
+                    "effects": null,
+                    "fill": [
+                      {
+                        "children": [
+                          {
+                            "attributes": {
+                              "val": "B08D57"
+                            },
+                            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                          }
+                        ],
+                        "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill"
+                      }
+                    ],
+                    "font_color": [
+                      {
+                        "attributes": {
+                          "val": "B08D57"
+                        },
+                        "color_type": "srgbClr",
+                        "value": "B08D57"
+                      }
+                    ],
+                    "font_families": {
+                      "latin": {
+                        "attributes": {
+                          "typeface": "Calibri"
+                        },
+                        "typeface": "Calibri"
+                      }
+                    },
+                    "font_size_hundredth_pt": 1350,
+                    "font_size_pt": 13.5,
+                    "hyperlinks": [],
+                    "italic": false,
+                    "raw_properties": {
+                      "attributes": {
+                        "b": "1",
+                        "i": "0",
+                        "sz": "1350"
+                      },
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "attributes": {
+                                "val": "B08D57"
+                              },
+                              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                            }
+                          ],
+                          "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill"
+                        },
+                        {
+                          "attributes": {
+                            "typeface": "Calibri"
+                          },
+                          "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}latin"
+                        }
+                      ],
+                      "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}rPr"
+                    },
+                    "strike": null,
+                    "underline": null
+                  },
+                  "text": "The 1997 UK settlement, summarised from the Chancellor's letter to the Governor of 6 May 1997 and the Bank of England Act 1998"
+                }
+              ],
+              "space_after": null,
+              "space_before": null,
+              "text": "The 1997 UK settlement, summarised from the Chancellor's letter to the Governor of 6 May 1997 and the Bank of England Act 1998",
+              "unmodeled_child_count": 0
+            }
+          ],
+          "plain_text": "The 1997 UK settlement, summarised from the Chancellor's letter to the Governor of 6 May 1997 and the Bank of England Act 1998",
+          "run_count": 1,
+          "unmodeled_body_property_children": [],
+          "unmodeled_element_counts": {
+            "paragraph_children": 0
+          }
+        },
+        "transform": {
+          "attributes": {},
+          "extent_emu": {
+            "cx": 9601200,
+            "cy": 457200
+          },
+          "extent_inches": {
+            "cx": 10.5,
+            "cy": 0.5
+          },
+          "flip_horizontal": false,
+          "flip_vertical": false,
+          "offset_emu": {
+            "x": 1051560,
+            "y": 4892040
+          },
+          "offset_inches": {
+            "x": 1.15,
+            "y": 5.35
+          },
+          "raw_transform": {
+            "children": [
+              {
+                "attributes": {
+                  "x": "1051560",
+                  "y": "4892040"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+              },
+              {
+                "attributes": {
+                  "cx": "9601200",
+                  "cy": "457200"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+          },
+          "rotation_degrees": 0.0
+        },
+        "xml_element_inventory": {
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}ext": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}latin": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}off": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}p": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}r": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}rPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}spAutoFit": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}t": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}sp": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}txBody": 1
+        }
+      },
+      {
+        "index": 6,
+        "name": "TextBox 6",
+        "object_id": "7",
+        "object_type": "sp",
+        "parent_group_id": null,
+        "placeholder": null,
+        "relationship_references": [],
+        "shape_format": {
+          "fill": [
+            {
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+            }
+          ],
+          "line": null,
+          "shape_properties_present": true,
+          "shape_properties_xml": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "x": "502920",
+                      "y": "6528816"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+                  },
+                  {
+                    "attributes": {
+                      "cx": "9692640",
+                      "cy": "292608"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+              },
+              {
+                "attributes": {
+                  "prst": "rect"
+                },
+                "children": [
+                  {
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom"
+              },
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr"
+          }
+        },
+        "style_reference": null,
+        "table": null,
+        "text_body": {
+          "body_layout": {
+            "autofit_children": [
+              "spAutoFit"
+            ],
+            "insets_emu": {
+              "bIns": 0,
+              "lIns": 0,
+              "rIns": 0,
+              "tIns": 0
+            },
+            "insets_inches": {
+              "bIns": 0.0,
+              "lIns": 0.0,
+              "rIns": 0.0,
+              "tIns": 0.0
+            },
+            "vertical_anchor": "t",
+            "vertical_text_direction": null,
+            "wrap": "square"
+          },
+          "body_properties": {
+            "attributes": {
+              "anchor": "t",
+              "bIns": "0",
+              "lIns": "0",
+              "rIns": "0",
+              "tIns": "0",
+              "wrap": "square"
+            },
+            "children": [
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spAutoFit"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr"
+          },
+          "body_property_attributes": {
+            "anchor": "t",
+            "bIns": "0",
+            "lIns": "0",
+            "rIns": "0",
+            "tIns": "0",
+            "wrap": "square"
+          },
+          "list_style": {
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle"
+          },
+          "paragraphs": [
+            {
+              "alignment": "l",
+              "bullet": null,
+              "default_run_properties": null,
+              "indent_emu": null,
+              "index": 1,
+              "level": null,
+              "line_spacing": {
+                "children": [
+                  {
+                    "attributes": {
+                      "val": "100000"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc"
+              },
+              "margin_left_emu": null,
+              "paragraph_format": {
+                "alignment": "l",
+                "indent_emu": null,
+                "level": null,
+                "margin_left_emu": null,
+                "rtl": null,
+                "tab_list": null
+              },
+              "properties": {
+                "attributes": {
+                  "algn": "l"
+                },
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "val": "100000"
+                        },
+                        "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct"
+                      }
+                    ],
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr"
+              },
+              "right_to_left": null,
+              "segments": [
+                {
+                  "kind": "run",
+                  "properties": {
+                    "attributes": {
+                      "b": "0",
+                      "i": "1",
+                      "sz": "819"
+                    },
+                    "baseline": null,
+                    "bold": false,
+                    "character_spacing": null,
+                    "effects": null,
+                    "fill": [
+                      {
+                        "children": [
+                          {
+                            "attributes": {
+                              "val": "F6F6F4"
+                            },
+                            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                          }
+                        ],
+                        "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill"
+                      }
+                    ],
+                    "font_color": [
+                      {
+                        "attributes": {
+                          "val": "F6F6F4"
+                        },
+                        "color_type": "srgbClr",
+                        "value": "F6F6F4"
+                      }
+                    ],
+                    "font_families": {
+                      "latin": {
+                        "attributes": {
+                          "typeface": "Calibri"
+                        },
+                        "typeface": "Calibri"
+                      }
+                    },
+                    "font_size_hundredth_pt": 819,
+                    "font_size_pt": 8.19,
+                    "hyperlinks": [],
+                    "italic": true,
+                    "raw_properties": {
+                      "attributes": {
+                        "b": "0",
+                        "i": "1",
+                        "sz": "819"
+                      },
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "attributes": {
+                                "val": "F6F6F4"
+                              },
+                              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                            }
+                          ],
+                          "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill"
+                        },
+                        {
+                          "attributes": {
+                            "typeface": "Calibri"
+                          },
+                          "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}latin"
+                        }
+                      ],
+                      "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}rPr"
+                    },
+                    "strike": null,
+                    "underline": null
+                  },
+                  "text": "Sources: Bank of England Quarterly Bulletin, May 1998; Bank of England speech, \"Twenty years of Bank of England independence\"."
+                }
+              ],
+              "space_after": null,
+              "space_before": null,
+              "text": "Sources: Bank of England Quarterly Bulletin, May 1998; Bank of England speech, \"Twenty years of Bank of England independence\".",
+              "unmodeled_child_count": 0
+            }
+          ],
+          "plain_text": "Sources: Bank of England Quarterly Bulletin, May 1998; Bank of England speech, \"Twenty years of Bank of England independence\".",
+          "run_count": 1,
+          "unmodeled_body_property_children": [],
+          "unmodeled_element_counts": {
+            "paragraph_children": 0
+          }
+        },
+        "transform": {
+          "attributes": {},
+          "extent_emu": {
+            "cx": 9692640,
+            "cy": 292608
+          },
+          "extent_inches": {
+            "cx": 10.6,
+            "cy": 0.32
+          },
+          "flip_horizontal": false,
+          "flip_vertical": false,
+          "offset_emu": {
+            "x": 502920,
+            "y": 6528816
+          },
+          "offset_inches": {
+            "x": 0.55,
+            "y": 7.14
+          },
+          "raw_transform": {
+            "children": [
+              {
+                "attributes": {
+                  "x": "502920",
+                  "y": "6528816"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+              },
+              {
+                "attributes": {
+                  "cx": "9692640",
+                  "cy": "292608"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+          },
+          "rotation_degrees": 0.0
+        },
+        "xml_element_inventory": {
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}ext": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}latin": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}off": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}p": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}r": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}rPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}spAutoFit": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}t": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}sp": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}txBody": 1
+        }
+      },
+      {
+        "index": 7,
+        "name": "TextBox 7",
+        "object_id": "8",
+        "object_type": "sp",
+        "parent_group_id": null,
+        "placeholder": null,
+        "relationship_references": [],
+        "shape_format": {
+          "fill": [
+            {
+              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+            }
+          ],
+          "line": null,
+          "shape_properties_present": true,
+          "shape_properties_xml": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "x": "11430000",
+                      "y": "6510528"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+                  },
+                  {
+                    "attributes": {
+                      "cx": "594360",
+                      "cy": "292608"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+              },
+              {
+                "attributes": {
+                  "prst": "rect"
+                },
+                "children": [
+                  {
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom"
+              },
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr"
+          }
+        },
+        "style_reference": null,
+        "table": null,
+        "text_body": {
+          "body_layout": {
+            "autofit_children": [
+              "spAutoFit"
+            ],
+            "insets_emu": {
+              "bIns": 0,
+              "lIns": 0,
+              "rIns": 0,
+              "tIns": 0
+            },
+            "insets_inches": {
+              "bIns": 0.0,
+              "lIns": 0.0,
+              "rIns": 0.0,
+              "tIns": 0.0
+            },
+            "vertical_anchor": "t",
+            "vertical_text_direction": null,
+            "wrap": "square"
+          },
+          "body_properties": {
+            "attributes": {
+              "anchor": "t",
+              "bIns": "0",
+              "lIns": "0",
+              "rIns": "0",
+              "tIns": "0",
+              "wrap": "square"
+            },
+            "children": [
+              {
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spAutoFit"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr"
+          },
+          "body_property_attributes": {
+            "anchor": "t",
+            "bIns": "0",
+            "lIns": "0",
+            "rIns": "0",
+            "tIns": "0",
+            "wrap": "square"
+          },
+          "list_style": {
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle"
+          },
+          "paragraphs": [
+            {
+              "alignment": "r",
+              "bullet": null,
+              "default_run_properties": null,
+              "indent_emu": null,
+              "index": 1,
+              "level": null,
+              "line_spacing": {
+                "children": [
+                  {
+                    "attributes": {
+                      "val": "100000"
+                    },
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc"
+              },
+              "margin_left_emu": null,
+              "paragraph_format": {
+                "alignment": "r",
+                "indent_emu": null,
+                "level": null,
+                "margin_left_emu": null,
+                "rtl": null,
+                "tab_list": null
+              },
+              "properties": {
+                "attributes": {
+                  "algn": "r"
+                },
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "val": "100000"
+                        },
+                        "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct"
+                      }
+                    ],
+                    "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc"
+                  }
+                ],
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr"
+              },
+              "right_to_left": null,
+              "segments": [
+                {
+                  "kind": "run",
+                  "properties": {
+                    "attributes": {
+                      "b": "1",
+                      "i": "0",
+                      "sz": "1000"
+                    },
+                    "baseline": null,
+                    "bold": true,
+                    "character_spacing": null,
+                    "effects": null,
+                    "fill": [
+                      {
+                        "children": [
+                          {
+                            "attributes": {
+                              "val": "F6F6F4"
+                            },
+                            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                          }
+                        ],
+                        "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill"
+                      }
+                    ],
+                    "font_color": [
+                      {
+                        "attributes": {
+                          "val": "F6F6F4"
+                        },
+                        "color_type": "srgbClr",
+                        "value": "F6F6F4"
+                      }
+                    ],
+                    "font_families": {
+                      "latin": {
+                        "attributes": {
+                          "typeface": "Calibri"
+                        },
+                        "typeface": "Calibri"
+                      }
+                    },
+                    "font_size_hundredth_pt": 1000,
+                    "font_size_pt": 10.0,
+                    "hyperlinks": [],
+                    "italic": false,
+                    "raw_properties": {
+                      "attributes": {
+                        "b": "1",
+                        "i": "0",
+                        "sz": "1000"
+                      },
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "attributes": {
+                                "val": "F6F6F4"
+                              },
+                              "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
+                            }
+                          ],
+                          "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill"
+                        },
+                        {
+                          "attributes": {
+                            "typeface": "Calibri"
+                          },
+                          "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}latin"
+                        }
+                      ],
+                      "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}rPr"
+                    },
+                    "strike": null,
+                    "underline": null
+                  },
+                  "text": "23"
+                }
+              ],
+              "space_after": null,
+              "space_before": null,
+              "text": "23",
+              "unmodeled_child_count": 0
+            }
+          ],
+          "plain_text": "23",
+          "run_count": 1,
+          "unmodeled_body_property_children": [],
+          "unmodeled_element_counts": {
+            "paragraph_children": 0
+          }
+        },
+        "transform": {
+          "attributes": {},
+          "extent_emu": {
+            "cx": 594360,
+            "cy": 292608
+          },
+          "extent_inches": {
+            "cx": 0.65,
+            "cy": 0.32
+          },
+          "flip_horizontal": false,
+          "flip_vertical": false,
+          "offset_emu": {
+            "x": 11430000,
+            "y": 6510528
+          },
+          "offset_inches": {
+            "x": 12.5,
+            "y": 7.12
+          },
+          "raw_transform": {
+            "children": [
+              {
+                "attributes": {
+                  "x": "11430000",
+                  "y": "6510528"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}off"
+              },
+              {
+                "attributes": {
+                  "cx": "594360",
+                  "cy": "292608"
+                },
+                "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"
+              }
+            ],
+            "tag": "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm"
+          },
+          "rotation_degrees": 0.0
+        },
+        "xml_element_inventory": {
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}avLst": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}bodyPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}ext": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}latin": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lnSpc": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}lstStyle": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}noFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}off": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}p": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}pPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}prstGeom": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}r": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}rPr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}solidFill": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}spAutoFit": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}spcPct": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}t": 1,
+          "{http://schemas.openxmlformats.org/drawingml/2006/main}xfrm": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}cNvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}nvSpPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}sp": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}spPr": 1,
+          "{http://schemas.openxmlformats.org/presentationml/2006/main}txBody": 1
+        }
+      }
+    ],
+    "raw_slide_xml_part": "ppt/slides/slide23.xml",
+    "slide_attributes": {},
+    "timing_xml": null,
+    "transition_xml": null
+  },
+  "hidden": false,
+  "layout_part": "ppt/slideLayouts/slideLayout7.xml",
+  "layout_relationship": {
+    "attributes": {
+      "Id": "rId1",
+      "Target": "../slideLayouts/slideLayout7.xml",
+      "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    },
+    "id": "rId1",
+    "relationship_type": "slideLayout",
+    "source_part": "ppt/slides/slide23.xml",
+    "source_relationship_part": "ppt/slides/_rels/slide23.xml.rels",
+    "target": "../slideLayouts/slideLayout7.xml",
+    "target_mode": "Internal",
+    "target_part": "ppt/slideLayouts/slideLayout7.xml",
+    "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+  },
+  "part": "ppt/slides/slide23.xml",
+  "part_sha256": "270cdfbf2b490aa97747bdfffa14ea38cc4e15813af133a90d89f81c91f85877",
+  "relationship_id": "rId24",
+  "show_master_shapes": null,
+  "slide_id": "278",
+  "slide_number": 23,
+  "slide_relationships": [
+    {
+      "attributes": {
+        "Id": "rId2",
+        "Target": "../media/image18.jpg",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+      },
+      "id": "rId2",
+      "relationship_type": "image",
+      "source_part": "ppt/slides/slide23.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide23.xml.rels",
+      "target": "../media/image18.jpg",
+      "target_mode": "Internal",
+      "target_part": "ppt/media/image18.jpg",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+    },
+    {
+      "attributes": {
+        "Id": "rId1",
+        "Target": "../slideLayouts/slideLayout7.xml",
+        "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+      },
+      "id": "rId1",
+      "relationship_type": "slideLayout",
+      "source_part": "ppt/slides/slide23.xml",
+      "source_relationship_part": "ppt/slides/_rels/slide23.xml.rels",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout"
+    }
+  ],
+  "summary": {
+    "object_count_all_levels": 7,
+    "object_type_counts_all_levels": {
+      "pic": 1,
+      "sp": 6
+    },
+    "picture_placement_count": 1,
+    "table_count": 0,
+    "text_object_count": 4,
+    "text_paragraph_count": 6
+  },
+  "text_validation": {
+    "extracted_character_count": 398,
+    "source_character_count": 398,
+    "source_text_node_count": 4,
+    "text_content_matches_source_xml": true
+  },
+  "title_candidate": "\"The elected government sets the target. The independent committee chooses how to hit it. Remove either half and the arrangement stops working.\""
+}

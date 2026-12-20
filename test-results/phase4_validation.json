@@ -1,0 +1,454 @@
+{
+  "validation_passed": true,
+  "rendered_successfully": true,
+  "package_byte_identical": true,
+  "missing_package_parts": [],
+  "extra_package_parts": [],
+  "mismatched_package_parts": [],
+  "source": {
+    "sha256": "195746b692f4308aa448e00d2c86f2b8fee57c49bc094226547e758db1561a08",
+    "package_part_count": 108,
+    "zip_integrity": true,
+    "slide_count_declared": 27,
+    "slide_parts_found": 27,
+    "slide_size_emu": {
+      "width": 12192000,
+      "height": 6858000
+    },
+    "slide_size_inches": {
+      "width": 13.333333,
+      "height": 7.5
+    },
+    "media_part_count": 19,
+    "counts": {
+      "shapes": 350,
+      "pictures": 21,
+      "graphic_frames": 0,
+      "tables": 0,
+      "text_nodes": 298,
+      "animations": 0,
+      "transitions": 0,
+      "external_relationships": 0
+    }
+  },
+  "recreated": {
+    "sha256": "195746b692f4308aa448e00d2c86f2b8fee57c49bc094226547e758db1561a08",
+    "package_part_count": 108,
+    "zip_integrity": true,
+    "slide_count_declared": 27,
+    "slide_parts_found": 27,
+    "slide_size_emu": {
+      "width": 12192000,
+      "height": 6858000
+    },
+    "slide_size_inches": {
+      "width": 13.333333,
+      "height": 7.5
+    },
+    "media_part_count": 19,
+    "counts": {
+      "shapes": 350,
+      "pictures": 21,
+      "graphic_frames": 0,
+      "tables": 0,
+      "text_nodes": 298,
+      "animations": 0,
+      "transitions": 0,
+      "external_relationships": 0
+    }
+  },
+  "slide_count_matches": true,
+  "dimensions_match": true,
+  "render_comparison": {
+    "source_pdf_pages": 27,
+    "output_pdf_pages": 27,
+    "page_images_compared": 27,
+    "all_pages_pixel_identical": true,
+    "pages": [
+      {
+        "slide": 1,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 2,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 3,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 4,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 5,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 6,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 7,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 8,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 9,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 10,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 11,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 12,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 13,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 14,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 15,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 16,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 17,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 18,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 19,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 20,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 21,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 22,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 23,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 24,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 25,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 26,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      },
+      {
+        "slide": 27,
+        "source_png_size": [
+          1281,
+          720
+        ],
+        "output_png_size": [
+          1281,
+          720
+        ],
+        "dimensions_match": true,
+        "pixel_identical": true,
+        "mean_absolute_channel_error": 0.0
+      }
+    ]
+  },
+  "known_content_notes": [
+    "The generated PPTX is a byte-for-byte copy of the original OOXML package; all source parts and relationships are retained.",
+    "No native tables, chart parts, or SmartArt parts were present in the source; six chart/diagram-like visuals remain raster pictures on slides 10, 12, 15, 17, 18, and 25.",
+    "No animations, transitions, or external relationships were present in the source package.",
+    "No source elements were changed or dropped by regeneration; this method preserves source editability but does not convert raster visuals into data-driven native charts."
+  ]
+}

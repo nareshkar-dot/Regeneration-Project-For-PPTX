@@ -1,0 +1,170 @@
+{
+  "slide_number": 4,
+  "package_part": "ppt/slides/slide4.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout4.xml",
+  "object_counts": {
+    "shape": 2,
+    "picture": 0,
+    "graphicFrame": 0,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 2,
+  "text_node_count": 6,
+  "text_content": [
+    "PROBLEM",
+    "Power amplifiers (PAs) distort wide signals: Pushing wide 5G ",
+    "millimetre",
+    "-wave signals through a PA can introduce distortion and waste power.",
+    "DPD fixes distortion in advance: Digital pre-distortion (DPD) intentionally shapes the incoming signal in the opposite way of the PA's distortion so the final output comes out clean.",
+    "Built-in sensors are limited: External lab receivers are high-precision but too big and costly for a phone, while a phone's compact internal receiver captures a lower-resolution (\"blurry\") view of the signal."
+  ],
+  "objects": [
+    {
+      "kind": "shape",
+      "object_id": "12",
+      "name": "Title 11",
+      "geometry": {
+        "x_emu": 531844,
+        "y_emu": 478891,
+        "width_emu": 2449100,
+        "height_emu": 1325563,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": null,
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"531844\" y=\"478891\"/><a:ext cx=\"2449100\" cy=\"1325563\"/></a:xfrm></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr/><a:lstStyle/><a:p><a:r><a:rPr lang=\"en-US\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"accent2\"><a:lumMod val=\"25000\"/></a:schemeClr></a:solidFill><a:latin typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/><a:cs typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/></a:rPr><a:t>PROBLEM</a:t></a:r><a:endParaRPr lang=\"en-IN\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"accent2\"><a:lumMod val=\"25000\"/></a:schemeClr></a:solidFill><a:latin typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/><a:cs typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/></a:endParaRPr></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "PROBLEM",
+          "paragraph_properties_xml": null,
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"accent2\"><a:lumMod val=\"25000\"/></a:schemeClr></a:solidFill><a:latin typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/><a:cs typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/></a:endParaRPr>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "PROBLEM",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" dirty=\"0\"><a:solidFill><a:schemeClr val=\"accent2\"><a:lumMod val=\"25000\"/></a:schemeClr></a:solidFill><a:latin typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/><a:cs typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "29",
+      "name": "Rectangle 28",
+      "geometry": {
+        "x_emu": 768842,
+        "y_emu": 1804454,
+        "width_emu": 10633726,
+        "height_emu": 3937661,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"768842\" y=\"1804454\"/><a:ext cx=\"10633726\" cy=\"3937661\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr marL=\"285750\" indent=\"-285750\"><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-US\" dirty=\"0\"/><a:t>Power amplifiers (PAs) distort wide signals: Pushing wide 5G </a:t></a:r><a:r><a:rPr lang=\"en-US\" dirty=\"0\" err=\"1\"/><a:t>millimetre</a:t></a:r><a:r><a:rPr lang=\"en-US\" dirty=\"0\"/><a:t>-wave signals through a PA can introduce distortion and waste power.</a:t></a:r></a:p><a:p><a:endParaRPr lang=\"en-US\" dirty=\"0\"/></a:p><a:p><a:pPr marL=\"285750\" indent=\"-285750\"><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-US\" dirty=\"0\"/><a:t>DPD fixes distortion in advance: Digital pre-distortion (DPD) intentionally shapes the incoming signal in the opposite way of the PA's distortion so the final output comes out clean.</a:t></a:r></a:p><a:p><a:endParaRPr lang=\"en-US\" dirty=\"0\"/></a:p><a:p><a:pPr marL=\"285750\" indent=\"-285750\"><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-US\" dirty=\"0\"/><a:t>Built-in sensors are limited: External lab receivers are high-precision but too big and costly for a phone, while a phone's compact internal receiver captures a lower-resolution (\"blurry\") view of the signal.</a:t></a:r><a:endParaRPr lang=\"en-IN\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Power amplifiers (PAs) distort wide signals: Pushing wide 5G millimetre-wave signals through a PA can introduce distortion and waste power.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"285750\" indent=\"-285750\"><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Power amplifiers (PAs) distort wide signals: Pushing wide 5G ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" dirty=\"0\"/>"
+            },
+            {
+              "kind": "r",
+              "text": "millimetre",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" dirty=\"0\" err=\"1\"/>"
+            },
+            {
+              "kind": "r",
+              "text": "-wave signals through a PA can introduce distortion and waste power.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" dirty=\"0\"/>"
+            }
+          ]
+        },
+        {
+          "text": "",
+          "paragraph_properties_xml": null,
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" dirty=\"0\"/>",
+          "runs": []
+        },
+        {
+          "text": "DPD fixes distortion in advance: Digital pre-distortion (DPD) intentionally shapes the incoming signal in the opposite way of the PA's distortion so the final output comes out clean.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"285750\" indent=\"-285750\"><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "DPD fixes distortion in advance: Digital pre-distortion (DPD) intentionally shapes the incoming signal in the opposite way of the PA's distortion so the final output comes out clean.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" dirty=\"0\"/>"
+            }
+          ]
+        },
+        {
+          "text": "",
+          "paragraph_properties_xml": null,
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" dirty=\"0\"/>",
+          "runs": []
+        },
+        {
+          "text": "Built-in sensors are limited: External lab receivers are high-precision but too big and costly for a phone, while a phone's compact internal receiver captures a lower-resolution (\"blurry\") view of the signal.",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"285750\" indent=\"-285750\"><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Built-in sensors are limited: External lab receivers are high-precision but too big and costly for a phone, while a phone's compact internal receiver captures a lower-resolution (\"blurry\") view of the signal.",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" dirty=\"0\"/>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    }
+  ],
+  "fonts": {
+    "typefaces": [
+      "Times New Roman"
+    ],
+    "sizes_hundredth_pt": []
+  },
+  "colors": {
+    "srgb": [],
+    "scheme": [
+      "accent2",
+      "accent6",
+      "dk1",
+      "lt1"
+    ]
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": null,
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide4.xml.rels",
+      "source_part": "ppt/slides/slide4.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout4.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout4.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "aa7aad06222673b04239239181c4b6e31bdf68c19713be11544515f2f9cea892"
+}

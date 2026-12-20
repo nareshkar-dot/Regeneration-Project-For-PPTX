@@ -1,0 +1,381 @@
+{
+  "source_filename": "original.pptx",
+  "source_sha256": "5e630178826c5f4c04cd2e353ae7d564b7df9f532f3c3457b3b3e97ad0e0f2a7",
+  "office_document_part": "ppt/presentation.xml",
+  "slide_count": 3,
+  "slide_order": [
+    "ppt/slides/slide1.xml",
+    "ppt/slides/slide2.xml",
+    "ppt/slides/slide3.xml"
+  ],
+  "slide_size": {
+    "width_emu": 9144000,
+    "height_emu": 6858000,
+    "width_inches": 10.0,
+    "height_inches": 7.5,
+    "aspect_ratio": 1.33333333,
+    "type": "screen4x3"
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "part": "ppt/slides/slide1.xml",
+      "layout_part": "ppt/slideLayouts/slideLayout7.xml",
+      "object_counts": {
+        "shape": 3,
+        "picture": 0,
+        "graphicFrame": 0,
+        "connector": 0,
+        "group": 0
+      },
+      "text_node_count": 2,
+      "table_count": 0
+    },
+    {
+      "slide_number": 2,
+      "part": "ppt/slides/slide2.xml",
+      "layout_part": "ppt/slideLayouts/slideLayout7.xml",
+      "object_counts": {
+        "shape": 2,
+        "picture": 1,
+        "graphicFrame": 1,
+        "connector": 0,
+        "group": 0
+      },
+      "text_node_count": 11,
+      "table_count": 1
+    },
+    {
+      "slide_number": 3,
+      "part": "ppt/slides/slide3.xml",
+      "layout_part": "ppt/slideLayouts/slideLayout7.xml",
+      "object_counts": {
+        "shape": 1,
+        "picture": 0,
+        "graphicFrame": 1,
+        "connector": 0,
+        "group": 0
+      },
+      "text_node_count": 1,
+      "table_count": 0
+    }
+  ],
+  "native_object_totals": {
+    "shape": 6,
+    "picture": 1,
+    "graphicFrame": 2,
+    "connector": 0,
+    "group": 0
+  },
+  "text_node_count": 14,
+  "unique_font_families": [
+    "DejaVu Sans",
+    "Liberation Sans"
+  ],
+  "font_sizes_hundredth_pt": [
+    "1300",
+    "1500",
+    "1600",
+    "1700",
+    "2300",
+    "2400",
+    "3100"
+  ],
+  "unique_srgb_colors": [
+    "182D43",
+    "253B53",
+    "2B5B66",
+    "9F3A2A",
+    "CBDDE2",
+    "E56B45",
+    "F4E9C8"
+  ],
+  "unique_scheme_colors": [
+    "accent1",
+    "lt1"
+  ],
+  "content_types": {
+    "defaults": [
+      {
+        "extension": "bin",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.printerSettings"
+      },
+      {
+        "extension": "jpeg",
+        "content_type": "image/jpeg"
+      },
+      {
+        "extension": "png",
+        "content_type": "image/png"
+      },
+      {
+        "extension": "rels",
+        "content_type": "application/vnd.openxmlformats-package.relationships+xml"
+      },
+      {
+        "extension": "xlsx",
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      },
+      {
+        "extension": "xml",
+        "content_type": "application/xml"
+      }
+    ],
+    "overrides": [
+      {
+        "part_name": "/docProps/app.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.extended-properties+xml"
+      },
+      {
+        "part_name": "/docProps/core.xml",
+        "content_type": "application/vnd.openxmlformats-package.core-properties+xml"
+      },
+      {
+        "part_name": "/ppt/charts/chart1.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.drawingml.chart+xml"
+      },
+      {
+        "part_name": "/ppt/presProps.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.presProps+xml"
+      },
+      {
+        "part_name": "/ppt/presentation.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout1.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout10.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout11.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout2.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout3.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout4.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout5.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout6.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout7.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout8.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideLayouts/slideLayout9.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"
+      },
+      {
+        "part_name": "/ppt/slideMasters/slideMaster1.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slideMaster+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide1.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide2.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/slides/slide3.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.slide+xml"
+      },
+      {
+        "part_name": "/ppt/tableStyles.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.tableStyles+xml"
+      },
+      {
+        "part_name": "/ppt/theme/theme1.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.theme+xml"
+      },
+      {
+        "part_name": "/ppt/viewProps.xml",
+        "content_type": "application/vnd.openxmlformats-officedocument.presentationml.viewProps+xml"
+      }
+    ]
+  },
+  "package_part_count": 46,
+  "features": {
+    "counts": {
+      "slides": 3,
+      "masters": 1,
+      "layouts": 11,
+      "themes": 1,
+      "media_parts": 1,
+      "chart_parts": 1,
+      "tables": 1,
+      "graphic_frames": 2,
+      "smartart_parts": 0,
+      "ole_parts": 0,
+      "embedding_parts": 1,
+      "embedded_workbook_parts": 1,
+      "notes_slides": 0,
+      "external_relationships": 0,
+      "animation_slides": 0,
+      "transition_slides": 0,
+      "embedded_fonts": 0,
+      "custom_xml_parts": 0,
+      "activex_parts": 0,
+      "vba_parts": 0,
+      "three_d_markup_present": true,
+      "ink_markup_present": false
+    },
+    "features": [
+      {
+        "feature": "slides",
+        "detected": true,
+        "count_or_flag": 3,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "masters",
+        "detected": true,
+        "count_or_flag": 1,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "layouts",
+        "detected": true,
+        "count_or_flag": 11,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "themes",
+        "detected": true,
+        "count_or_flag": 1,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "media_parts",
+        "detected": true,
+        "count_or_flag": 1,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "chart_parts",
+        "detected": true,
+        "count_or_flag": 1,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "tables",
+        "detected": true,
+        "count_or_flag": 1,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "graphic_frames",
+        "detected": true,
+        "count_or_flag": 2,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "smartart_parts",
+        "detected": false,
+        "count_or_flag": 0,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "ole_parts",
+        "detected": false,
+        "count_or_flag": 0,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "embedding_parts",
+        "detected": true,
+        "count_or_flag": 1,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "embedded_workbook_parts",
+        "detected": true,
+        "count_or_flag": 1,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "notes_slides",
+        "detected": false,
+        "count_or_flag": 0,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "external_relationships",
+        "detected": false,
+        "count_or_flag": 0,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "animation_slides",
+        "detected": false,
+        "count_or_flag": 0,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "transition_slides",
+        "detected": false,
+        "count_or_flag": 0,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "embedded_fonts",
+        "detected": false,
+        "count_or_flag": 0,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "custom_xml_parts",
+        "detected": false,
+        "count_or_flag": 0,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "activex_parts",
+        "detected": false,
+        "count_or_flag": 0,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "vba_parts",
+        "detected": false,
+        "count_or_flag": 0,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "three_d_markup_present",
+        "detected": true,
+        "count_or_flag": true,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      },
+      {
+        "feature": "ink_markup_present",
+        "detected": false,
+        "count_or_flag": false,
+        "strategy": "Original OOXML package is preserved byte-for-byte; native editability is retained where the source feature is natively editable."
+      }
+    ],
+    "all_detected_features_preserved_by_package_copy": true
+  }
+}

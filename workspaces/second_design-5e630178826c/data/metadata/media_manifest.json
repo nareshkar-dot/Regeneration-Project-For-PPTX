@@ -1,0 +1,12 @@
+{
+  "media_count": 1,
+  "media": [
+    {
+      "package_part": "ppt/media/image1.png",
+      "output_path": "data/assets/media/image1.png",
+      "size_bytes": 6113,
+      "sha256": "f0575f9356a4c7d6704335091c92dabd5565b4791522057b97c26da8fb17bb30",
+      "byte_identical_to_package_part": true
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slide_number": 3,
+  "package_part": "ppt/slides/slide3.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout7.xml",
+  "object_counts": {
+    "shape": 1,
+    "picture": 0,
+    "graphicFrame": 1,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 2,
+  "text_node_count": 1,
+  "text_content": [
+    "Quarterly activity — native chart"
+  ],
+  "objects": [
+    {
+      "kind": "shape",
+      "object_id": "2",
+      "name": "TextBox 1",
+      "geometry": {
+        "x_emu": 502920,
+        "y_emu": 274320,
+        "width_emu": 7863840,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"502920\" y=\"274320\"/><a:ext cx=\"7863840\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr><a:defRPr sz=\"2300\"><a:latin typeface=\"DejaVu Sans\"/></a:defRPr></a:pPr><a:r><a:t>Quarterly activity — native chart</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Quarterly activity — native chart",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:defRPr sz=\"2300\"><a:latin typeface=\"DejaVu Sans\"/></a:defRPr></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Quarterly activity — native chart",
+              "properties_xml": null
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "graphicFrame",
+      "object_id": "3",
+      "name": "Chart 2",
+      "geometry": {
+        "x_emu": 731520,
+        "y_emu": 1143000,
+        "width_emu": 7772400,
+        "height_emu": 4846320,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": null,
+      "shape_properties_xml": null,
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": null,
+      "graphic_data_uri": "http://schemas.openxmlformats.org/drawingml/2006/chart"
+    }
+  ],
+  "fonts": {
+    "typefaces": [
+      "DejaVu Sans"
+    ],
+    "sizes_hundredth_pt": [
+      "2300"
+    ]
+  },
+  "colors": {
+    "srgb": [],
+    "scheme": []
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": null,
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide3.xml.rels",
+      "source_part": "ppt/slides/slide3.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide3.xml.rels",
+      "source_part": "ppt/slides/slide3.xml",
+      "id": "rId2",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart",
+      "target": "../charts/chart1.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/charts/chart1.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "6e29f7c764061b67f2345a18d7066fa55326165e1441be95ea4818954d16fce6"
+}

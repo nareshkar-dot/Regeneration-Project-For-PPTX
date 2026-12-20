@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "engine": "pptx-reverse-engineering-engine",
+  "source": {
+    "filename": "demo-3.pptx",
+    "stored_path": "input/original.pptx",
+    "sha256": "21f7af7a0b98ba0b0a04f3c581c46601e337e99fb3792a6039a75f5ab0f54935"
+  },
+  "workspace": ".",
+  "extraction": {
+    "slide_count": 10,
+    "slide_size": {
+      "width_emu": 9144000,
+      "height_emu": 5143500,
+      "width_inches": 10.0,
+      "height_inches": 5.625,
+      "aspect_ratio": 1.77777778,
+      "type": "screen16x9"
+    },
+    "package_part_count": 61,
+    "media_count": 4,
+    "relationship_count": 65,
+    "missing_internal_relationships": 0,
+    "feature_counts": {
+      "slides": 10,
+      "masters": 1,
+      "layouts": 3,
+      "themes": 2,
+      "media_parts": 4,
+      "chart_parts": 0,
+      "tables": 1,
+      "graphic_frames": 1,
+      "smartart_parts": 0,
+      "ole_parts": 0,
+      "embedding_parts": 0,
+      "embedded_workbook_parts": 0,
+      "notes_slides": 8,
+      "external_relationships": 0,
+      "animation_slides": 0,
+      "transition_slides": 0,
+      "embedded_fonts": 0,
+      "custom_xml_parts": 0,
+      "activex_parts": 0,
+      "vba_parts": 0,
+      "three_d_markup_present": false,
+      "ink_markup_present": false
+    }
+  },
+  "generation": {
+    "generated_slide_modules": 10,
+    "source_project": ".",
+    "engine_copy": "src/pptx_engine",
+    "build": {
+      "status": "passed",
+      "output": "output/recreated.pptx",
+      "sha256": "21f7af7a0b98ba0b0a04f3c581c46601e337e99fb3792a6039a75f5ab0f54935",
+      "byte_identical_to_input": true,
+      "strategy": "exact OOXML package preservation; no unsupported parts are reserialized"
+    }
+  },
+  "validation": {
+    "status": "passed",
+    "validation_mode": "visual_and_structural",
+    "report": "output/validation/index.html",
+    "metrics": "output/validation/metrics.json",
+    "slide_count": 10,
+    "pixel_identical_pages": 10,
+    "ssim_mean": 1.0,
+    "package_byte_identical": true,
+    "renderer": {
+      "name": "LibreOffice",
+      "libreoffice_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+      "rasterizer": "pypdfium2 (PDFium)",
+      "rasterizer_version": "5.15.2",
+      "dpi": 96,
+      "opencv_version": "5.1.0",
+      "scikit_image_version": "0.26.0",
+      "numpy_version": "2.5.5"
+    }
+  }
+}

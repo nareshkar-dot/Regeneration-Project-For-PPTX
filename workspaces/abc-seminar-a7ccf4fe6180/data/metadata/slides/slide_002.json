@@ -1,0 +1,405 @@
+{
+  "slide_number": 2,
+  "package_part": "ppt/slides/slide2.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout2.xml",
+  "object_counts": {
+    "shape": 6,
+    "picture": 2,
+    "graphicFrame": 0,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 8,
+  "text_node_count": 15,
+  "text_content": [
+    "WHY DPD IS NEEDED?",
+    "Before mobile phone sends a signal, a power amplifier (PA) makes it strong. ",
+    "A ",
+    "perfect",
+    " PA would give an ",
+    "exact bigger ",
+    "copy. ",
+    "A ",
+    "real ",
+    "one ",
+    "flattens",
+    " the loudest peaks, like a speaker turned up too loud. ",
+    "You can run it gently, but then efficiency can fall below 10% and the rest becomes heat.  ",
+    "2025504502",
+    "2"
+  ],
+  "objects": [
+    {
+      "kind": "shape",
+      "object_id": "2",
+      "name": "Title 1",
+      "geometry": {
+        "x_emu": 734651,
+        "y_emu": 88899,
+        "width_emu": 4418077,
+        "height_emu": 1325563,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": null,
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"734651\" y=\"88899\"/><a:ext cx=\"4418077\" cy=\"1325563\"/></a:xfrm></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr/><a:lstStyle/><a:p><a:r><a:rPr lang=\"en-US\" dirty=\"0\"><a:latin typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/><a:cs typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/></a:rPr><a:t>WHY DPD IS NEEDED?</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "WHY DPD IS NEEDED?",
+          "paragraph_properties_xml": null,
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "WHY DPD IS NEEDED?",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" dirty=\"0\"><a:latin typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/><a:cs typeface=\"Times New Roman\" panose=\"02020603050405020304\" pitchFamily=\"18\" charset=\"0\"/></a:rPr>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "3",
+      "name": "Subtitle 2",
+      "geometry": {
+        "x_emu": 665785,
+        "y_emu": 1785270,
+        "width_emu": 4643928,
+        "height_emu": 4012026,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": null,
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"665785\" y=\"1785270\"/><a:ext cx=\"4643928\" cy=\"4012026\"/></a:xfrm></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr><a:noAutofit/></a:bodyPr><a:lstStyle/><a:p><a:pPr marL=\"285750\" indent=\"-285750\"><a:spcAft><a:spcPts val=\"1400\"/></a:spcAft><a:buClr><a:srgbClr val=\"4B5BD6\"/></a:buClr><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/><a:t>Before mobile phone sends a signal, a power amplifier (PA) makes it strong. </a:t></a:r></a:p><a:p><a:pPr marL=\"285750\" indent=\"-285750\"><a:spcAft><a:spcPts val=\"1400\"/></a:spcAft><a:buClr><a:srgbClr val=\"4B5BD6\"/></a:buClr><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/><a:t>A </a:t></a:r><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" b=\"1\" dirty=\"0\"/><a:t>perfect</a:t></a:r><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/><a:t> PA would give an </a:t></a:r><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" b=\"1\" dirty=\"0\"/><a:t>exact bigger </a:t></a:r><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/><a:t>copy. </a:t></a:r></a:p><a:p><a:pPr marL=\"285750\" indent=\"-285750\"><a:spcAft><a:spcPts val=\"1400\"/></a:spcAft><a:buClr><a:srgbClr val=\"4B5BD6\"/></a:buClr><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/><a:t>A </a:t></a:r><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" b=\"1\" dirty=\"0\"/><a:t>real </a:t></a:r><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/><a:t>one </a:t></a:r><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" b=\"1\" dirty=\"0\"/><a:t>flattens</a:t></a:r><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/><a:t> the loudest peaks, like a speaker turned up too loud. </a:t></a:r></a:p><a:p><a:pPr marL=\"285750\" indent=\"-285750\"><a:spcAft><a:spcPts val=\"1400\"/></a:spcAft><a:buClr><a:srgbClr val=\"4B5BD6\"/></a:buClr><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr><a:r><a:rPr lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/><a:t>You can run it gently, but then efficiency can fall below 10% and the rest becomes heat.  </a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Before mobile phone sends a signal, a power amplifier (PA) makes it strong. ",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"285750\" indent=\"-285750\"><a:spcAft><a:spcPts val=\"1400\"/></a:spcAft><a:buClr><a:srgbClr val=\"4B5BD6\"/></a:buClr><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Before mobile phone sends a signal, a power amplifier (PA) makes it strong. ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/>"
+            }
+          ]
+        },
+        {
+          "text": "A perfect PA would give an exact bigger copy. ",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"285750\" indent=\"-285750\"><a:spcAft><a:spcPts val=\"1400\"/></a:spcAft><a:buClr><a:srgbClr val=\"4B5BD6\"/></a:buClr><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "A ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/>"
+            },
+            {
+              "kind": "r",
+              "text": "perfect",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" b=\"1\" dirty=\"0\"/>"
+            },
+            {
+              "kind": "r",
+              "text": " PA would give an ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/>"
+            },
+            {
+              "kind": "r",
+              "text": "exact bigger ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" b=\"1\" dirty=\"0\"/>"
+            },
+            {
+              "kind": "r",
+              "text": "copy. ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/>"
+            }
+          ]
+        },
+        {
+          "text": "A real one flattens the loudest peaks, like a speaker turned up too loud. ",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"285750\" indent=\"-285750\"><a:spcAft><a:spcPts val=\"1400\"/></a:spcAft><a:buClr><a:srgbClr val=\"4B5BD6\"/></a:buClr><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "A ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/>"
+            },
+            {
+              "kind": "r",
+              "text": "real ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" b=\"1\" dirty=\"0\"/>"
+            },
+            {
+              "kind": "r",
+              "text": "one ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/>"
+            },
+            {
+              "kind": "r",
+              "text": "flattens",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" b=\"1\" dirty=\"0\"/>"
+            },
+            {
+              "kind": "r",
+              "text": " the loudest peaks, like a speaker turned up too loud. ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/>"
+            }
+          ]
+        },
+        {
+          "text": "You can run it gently, but then efficiency can fall below 10% and the rest becomes heat.  ",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" marL=\"285750\" indent=\"-285750\"><a:spcAft><a:spcPts val=\"1400\"/></a:spcAft><a:buClr><a:srgbClr val=\"4B5BD6\"/></a:buClr><a:buFont typeface=\"Arial\" panose=\"020B0604020202020204\" pitchFamily=\"34\" charset=\"0\"/><a:buChar char=\"•\"/></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "You can run it gently, but then efficiency can fall below 10% and the rest becomes heat.  ",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" sz=\"1600\" dirty=\"0\"/>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "6",
+      "name": "Date Placeholder 5",
+      "geometry": {
+        "x_emu": 1333500,
+        "y_emu": 6356350,
+        "width_emu": 985157,
+        "height_emu": 365125,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": null,
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"1333500\" y=\"6356350\"/><a:ext cx=\"985157\" cy=\"365125\"/></a:xfrm></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr/><a:lstStyle/><a:p><a:r><a:rPr lang=\"en-US\" dirty=\"0\"/><a:t>2025504502</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "2025504502",
+          "paragraph_properties_xml": null,
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "2025504502",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" dirty=\"0\"/>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "4",
+      "name": "Slide Number Placeholder 3",
+      "geometry": {
+        "x_emu": 5536305,
+        "y_emu": 6356350,
+        "width_emu": 987552,
+        "height_emu": 365125,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": null,
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"5536305\" y=\"6356350\"/><a:ext cx=\"987552\" cy=\"365125\"/></a:xfrm></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr/><a:lstStyle/><a:p><a:fld id=\"{19B51A1E-902D-48AF-9020-955120F399B6}\" type=\"slidenum\"><a:rPr lang=\"en-US\" smtClean=\"0\"/><a:pPr/><a:t>2</a:t></a:fld><a:endParaRPr lang=\"en-US\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "2",
+          "paragraph_properties_xml": null,
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" dirty=\"0\"/>",
+          "runs": [
+            {
+              "kind": "fld",
+              "text": "2",
+              "properties_xml": "<a:rPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-US\" smtClean=\"0\"/>"
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "10",
+      "name": "Rectangle 9",
+      "geometry": {
+        "x_emu": 6377796,
+        "y_emu": 338328,
+        "width_emu": 4779668,
+        "height_emu": 2800298,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"6377796\" y=\"338328\"/><a:ext cx=\"4779668\" cy=\"2800298\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr lang=\"en-IN\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" dirty=\"0\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "picture",
+      "object_id": "12",
+      "name": "Picture 11",
+      "geometry": {
+        "x_emu": 6176512,
+        "y_emu": 271263,
+        "width_emu": 4980952,
+        "height_emu": 2904762,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"6176512\" y=\"271263\"/><a:ext cx=\"4980952\" cy=\"2904762\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": {
+        "embed_relationship": "rId2",
+        "linked_relationship": null,
+        "crop": {}
+      },
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "14",
+      "name": "Rectangle 13",
+      "geometry": {
+        "x_emu": 6312250,
+        "y_emu": 3614910,
+        "width_emu": 4715414,
+        "height_emu": 2904761,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"6312250\" y=\"3614910\"/><a:ext cx=\"4715414\" cy=\"2904761\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/><a:endParaRPr lang=\"en-IN\" dirty=\"0\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": "<a:endParaRPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" lang=\"en-IN\" dirty=\"0\"/>",
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "table": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "picture",
+      "object_id": "16",
+      "name": "Picture 15",
+      "geometry": {
+        "x_emu": 6377797,
+        "y_emu": 3719374,
+        "width_emu": 4578381,
+        "height_emu": 2734311,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "roundRect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"6377797\" y=\"3719374\"/><a:ext cx=\"4578381\" cy=\"2734311\"/></a:xfrm><a:prstGeom prst=\"roundRect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": {
+        "embed_relationship": "rId3",
+        "linked_relationship": null,
+        "crop": {}
+      },
+      "table": null,
+      "graphic_data_uri": null
+    }
+  ],
+  "fonts": {
+    "typefaces": [
+      "Times New Roman"
+    ],
+    "sizes_hundredth_pt": [
+      "1600"
+    ]
+  },
+  "colors": {
+    "srgb": [
+      "4B5BD6"
+    ],
+    "scheme": [
+      "accent1",
+      "lt1"
+    ]
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": null,
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide2.xml.rels",
+      "source_part": "ppt/slides/slide2.xml",
+      "id": "rId3",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+      "target": "../media/image15.png",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/media/image15.png",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide2.xml.rels",
+      "source_part": "ppt/slides/slide2.xml",
+      "id": "rId2",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+      "target": "../media/image14.png",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/media/image14.png",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide2.xml.rels",
+      "source_part": "ppt/slides/slide2.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout2.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout2.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "01ff574e1646bfa37b1e6933014584e023e44d66bbd577b9d7c80b57a0fc01be"
+}

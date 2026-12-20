@@ -1,0 +1,152 @@
+{
+  "slide_number": 1,
+  "package_part": "ppt/slides/slide1.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout7.xml",
+  "object_counts": {
+    "shape": 3,
+    "picture": 0,
+    "graphicFrame": 0,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 3,
+  "text_node_count": 2,
+  "text_content": [
+    "A DIFFERENT PRESENTATION",
+    "Three slides • 4:3 canvas • native chart and table"
+  ],
+  "objects": [
+    {
+      "kind": "shape",
+      "object_id": "2",
+      "name": "Rectangle 1",
+      "geometry": {
+        "x_emu": 0,
+        "y_emu": 5303520,
+        "width_emu": 9144000,
+        "height_emu": 1554480,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"0\" y=\"5303520\"/><a:ext cx=\"9144000\" cy=\"1554480\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val=\"2B5B66\"/></a:solidFill><a:ln><a:noFill/></a:ln></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr rtlCol=\"0\" anchor=\"ctr\"/><a:lstStyle/><a:p><a:pPr algn=\"ctr\"/></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" algn=\"ctr\"/>",
+          "end_paragraph_properties_xml": null,
+          "runs": []
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "3",
+      "name": "TextBox 2",
+      "geometry": {
+        "x_emu": 731520,
+        "y_emu": 1280160,
+        "width_emu": 7589520,
+        "height_emu": 1097280,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"731520\" y=\"1280160\"/><a:ext cx=\"7589520\" cy=\"1097280\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr><a:defRPr sz=\"3100\" b=\"1\"><a:solidFill><a:srgbClr val=\"F4E9C8\"/></a:solidFill><a:latin typeface=\"DejaVu Sans\"/></a:defRPr></a:pPr><a:r><a:t>A DIFFERENT PRESENTATION</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "A DIFFERENT PRESENTATION",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:defRPr sz=\"3100\" b=\"1\"><a:solidFill><a:srgbClr val=\"F4E9C8\"/></a:solidFill><a:latin typeface=\"DejaVu Sans\"/></a:defRPr></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "A DIFFERENT PRESENTATION",
+              "properties_xml": null
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    },
+    {
+      "kind": "shape",
+      "object_id": "4",
+      "name": "TextBox 3",
+      "geometry": {
+        "x_emu": 777240,
+        "y_emu": 2514600,
+        "width_emu": 7040880,
+        "height_emu": 640080,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"777240\" y=\"2514600\"/><a:ext cx=\"7040880\" cy=\"640080\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom><a:noFill/></p:spPr>",
+      "text_body_xml": "<p:txBody xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:bodyPr wrap=\"none\"><a:spAutoFit/></a:bodyPr><a:lstStyle/><a:p><a:pPr><a:defRPr sz=\"1700\"><a:solidFill><a:srgbClr val=\"CBDDE2\"/></a:solidFill><a:latin typeface=\"Liberation Sans\"/></a:defRPr></a:pPr><a:r><a:t>Three slides • 4:3 canvas • native chart and table</a:t></a:r></a:p></p:txBody>",
+      "paragraphs": [
+        {
+          "text": "Three slides • 4:3 canvas • native chart and table",
+          "paragraph_properties_xml": "<a:pPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:defRPr sz=\"1700\"><a:solidFill><a:srgbClr val=\"CBDDE2\"/></a:solidFill><a:latin typeface=\"Liberation Sans\"/></a:defRPr></a:pPr>",
+          "end_paragraph_properties_xml": null,
+          "runs": [
+            {
+              "kind": "r",
+              "text": "Three slides • 4:3 canvas • native chart and table",
+              "properties_xml": null
+            }
+          ]
+        }
+      ],
+      "picture": null,
+      "graphic_data_uri": null
+    }
+  ],
+  "fonts": {
+    "typefaces": [
+      "DejaVu Sans",
+      "Liberation Sans"
+    ],
+    "sizes_hundredth_pt": [
+      "1700",
+      "3100"
+    ]
+  },
+  "colors": {
+    "srgb": [
+      "182D43",
+      "2B5B66",
+      "CBDDE2",
+      "F4E9C8"
+    ],
+    "scheme": [
+      "accent1",
+      "lt1"
+    ]
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": "<p:bg xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><p:bgPr><a:solidFill><a:srgbClr val=\"182D43\"/></a:solidFill><a:effectLst/></p:bgPr></p:bg>",
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide1.xml.rels",
+      "source_part": "ppt/slides/slide1.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout7.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout7.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "a3584432d45e73ed91c1cd4c2fdf94046b74f5a7d5853e99536f63eee4240122"
+}

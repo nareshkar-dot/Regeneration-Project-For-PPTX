@@ -1,0 +1,77 @@
+{
+  "slide_number": 8,
+  "package_part": "ppt/slides/slide8.xml",
+  "layout_part": "ppt/slideLayouts/slideLayout3.xml",
+  "object_counts": {
+    "shape": 0,
+    "picture": 1,
+    "graphicFrame": 0,
+    "connector": 0,
+    "group": 0
+  },
+  "object_count_total": 1,
+  "text_node_count": 0,
+  "text_content": [],
+  "objects": [
+    {
+      "kind": "picture",
+      "object_id": "4",
+      "name": "Picture 3",
+      "geometry": {
+        "x_emu": 1,
+        "y_emu": -63918,
+        "width_emu": 9033124,
+        "height_emu": 5207418,
+        "rotation": null,
+        "flip_h": null,
+        "flip_v": null
+      },
+      "preset_geometry": "rect",
+      "shape_properties_xml": "<p:spPr xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><a:xfrm><a:off x=\"1\" y=\"-63918\"/><a:ext cx=\"9033124\" cy=\"5207418\"/></a:xfrm><a:prstGeom prst=\"rect\"><a:avLst/></a:prstGeom></p:spPr>",
+      "text_body_xml": null,
+      "paragraphs": [],
+      "picture": {
+        "embed_relationship": "rId2",
+        "linked_relationship": null,
+        "crop": {}
+      },
+      "table": null,
+      "graphic_data_uri": null
+    }
+  ],
+  "fonts": {
+    "typefaces": [],
+    "sizes_hundredth_pt": []
+  },
+  "colors": {
+    "srgb": [],
+    "scheme": []
+  },
+  "table_count": 0,
+  "has_animation_markup": false,
+  "has_transition_markup": false,
+  "background_xml": null,
+  "relationships": [
+    {
+      "relationship_part": "ppt/slides/_rels/slide8.xml.rels",
+      "source_part": "ppt/slides/slide8.xml",
+      "id": "rId2",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+      "target": "../media/image4.jpeg",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/media/image4.jpeg",
+      "target_exists": true
+    },
+    {
+      "relationship_part": "ppt/slides/_rels/slide8.xml.rels",
+      "source_part": "ppt/slides/slide8.xml",
+      "id": "rId1",
+      "type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+      "target": "../slideLayouts/slideLayout3.xml",
+      "target_mode": "Internal",
+      "resolved_target_part": "ppt/slideLayouts/slideLayout3.xml",
+      "target_exists": true
+    }
+  ],
+  "slide_xml_sha256": "20eebc0def5e7d22b2501635419a3f7d92dc9bcd4121abf40bc5050e68d103c3"
+}
