@@ -2,3 +2,6 @@ __pycache__/
 *.py[cod]
 .venv/
 output/*.pptx
+input/
+.~lock.*#
+workspaces/
